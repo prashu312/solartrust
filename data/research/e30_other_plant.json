@@ -1,0 +1,633 @@
+{
+ "experiment": "e30_other_plant",
+ "title": "A model from another plant",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 16.6,
+ "result": {
+  "plants": {
+   "9068": {
+    "plant": "9068, Colorado, tracker",
+    "trained_elsewhere_on": "2107, California, fixed tilt",
+    "ac_limit_kw": 3820.0,
+    "training_hours": {
+     "own": 8799,
+     "other": 8841
+    },
+    "test": {
+     "hours": 4419,
+     "models": {
+      "Physics only": {
+       "mae_pct": 10.58492,
+       "bias_pct": 4.024443,
+       "change": null
+      },
+      "Trained at the other plant": {
+       "mae_pct": 10.683212,
+       "bias_pct": -1.011291,
+       "change": {
+        "difference": 0.098292,
+        "ci": [
+         -0.254091,
+         0.482029
+        ],
+        "upper_one_sided_95": 0.428148,
+        "p_value": 0.626687,
+        "standard_error": 0.195424,
+        "hours": 4419,
+        "days": 365,
+        "observed_days": 365,
+        "block_days": 7,
+        "blocks": 53,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at this plant": {
+       "mae_pct": 9.943453,
+       "bias_pct": 0.255017,
+       "change": {
+        "difference": -0.641467,
+        "ci": [
+         -1.183547,
+         -0.099892
+        ],
+        "upper_one_sided_95": -0.210184,
+        "p_value": 0.023488,
+        "standard_error": 0.275473,
+        "hours": 4419,
+        "days": 365,
+        "observed_days": 365,
+        "block_days": 7,
+        "blocks": 53,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at both": {
+       "mae_pct": 9.899209,
+       "bias_pct": 0.003487,
+       "change": {
+        "difference": -0.685711,
+        "ci": [
+         -1.106685,
+         -0.305046
+        ],
+        "upper_one_sided_95": -0.37142,
+        "p_value": 0.001,
+        "standard_error": 0.205169,
+        "hours": 4419,
+        "days": 365,
+        "observed_days": 365,
+        "block_days": 7,
+        "blocks": 53,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      }
+     }
+    },
+    "unseen": {
+     "hours": 3820,
+     "models": {
+      "Physics only": {
+       "mae_pct": 17.335206,
+       "bias_pct": 12.677463,
+       "change": null
+      },
+      "Trained at the other plant": {
+       "mae_pct": 16.282392,
+       "bias_pct": 7.733388,
+       "change": {
+        "difference": -1.052814,
+        "ci": [
+         -1.683146,
+         -0.281595
+        ],
+        "upper_one_sided_95": -0.372678,
+        "p_value": 0.002999,
+        "standard_error": 0.360627,
+        "hours": 3820,
+        "days": 304,
+        "observed_days": 304,
+        "block_days": 7,
+        "blocks": 44,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at this plant": {
+       "mae_pct": 15.908115,
+       "bias_pct": 8.878872,
+       "change": {
+        "difference": -1.427091,
+        "ci": [
+         -2.09557,
+         -0.8752
+        ],
+        "upper_one_sided_95": -0.952128,
+        "p_value": 0.0005,
+        "standard_error": 0.311406,
+        "hours": 3820,
+        "days": 304,
+        "observed_days": 304,
+        "block_days": 7,
+        "blocks": 44,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at both": {
+       "mae_pct": 15.809704,
+       "bias_pct": 8.757595,
+       "change": {
+        "difference": -1.525502,
+        "ci": [
+         -2.119356,
+         -1.00743
+        ],
+        "upper_one_sided_95": -1.077368,
+        "p_value": 0.0005,
+        "standard_error": 0.290863,
+        "hours": 3820,
+        "days": 304,
+        "observed_days": 304,
+        "block_days": 7,
+        "blocks": 44,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      }
+     }
+    }
+   },
+   "2107": {
+    "plant": "2107, California, fixed tilt",
+    "trained_elsewhere_on": "9068, Colorado, tracker",
+    "ac_limit_kw": 706.0,
+    "training_hours": {
+     "own": 8841,
+     "other": 8799
+    },
+    "test": {
+     "hours": 4441,
+     "models": {
+      "Physics only": {
+       "mae_pct": 10.577721,
+       "bias_pct": 6.827085,
+       "change": null
+      },
+      "Trained at the other plant": {
+       "mae_pct": 10.703618,
+       "bias_pct": 4.51481,
+       "change": {
+        "difference": 0.125897,
+        "ci": [
+         -0.2314,
+         0.376142
+        ],
+        "upper_one_sided_95": 0.337322,
+        "p_value": 0.435282,
+        "standard_error": 0.157089,
+        "hours": 4441,
+        "days": 365,
+        "observed_days": 365,
+        "block_days": 7,
+        "blocks": 53,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at this plant": {
+       "mae_pct": 9.255512,
+       "bias_pct": 2.054809,
+       "change": {
+        "difference": -1.322209,
+        "ci": [
+         -2.022708,
+         -0.676172
+        ],
+        "upper_one_sided_95": -0.760962,
+        "p_value": 0.0005,
+        "standard_error": 0.34171,
+        "hours": 4441,
+        "days": 365,
+        "observed_days": 365,
+        "block_days": 7,
+        "blocks": 53,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at both": {
+       "mae_pct": 9.448321,
+       "bias_pct": 2.403289,
+       "change": {
+        "difference": -1.1294,
+        "ci": [
+         -1.699102,
+         -0.577766
+        ],
+        "upper_one_sided_95": -0.685556,
+        "p_value": 0.0005,
+        "standard_error": 0.278002,
+        "hours": 4441,
+        "days": 365,
+        "observed_days": 365,
+        "block_days": 7,
+        "blocks": 53,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      }
+     }
+    },
+    "unseen": {
+     "hours": 3816,
+     "models": {
+      "Physics only": {
+       "mae_pct": 7.834004,
+       "bias_pct": 3.166995,
+       "change": null
+      },
+      "Trained at the other plant": {
+       "mae_pct": 8.5774,
+       "bias_pct": 0.950772,
+       "change": {
+        "difference": 0.743395,
+        "ci": [
+         0.329996,
+         1.151561
+        ],
+        "upper_one_sided_95": 1.074195,
+        "p_value": 0.0005,
+        "standard_error": 0.209192,
+        "hours": 3816,
+        "days": 304,
+        "observed_days": 303,
+        "block_days": 7,
+        "blocks": 44,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at this plant": {
+       "mae_pct": 8.005711,
+       "bias_pct": -1.672441,
+       "change": {
+        "difference": 0.171707,
+        "ci": [
+         -0.700121,
+         1.03011
+        ],
+        "upper_one_sided_95": 0.929262,
+        "p_value": 0.72014,
+        "standard_error": 0.454708,
+        "hours": 3816,
+        "days": 304,
+        "observed_days": 303,
+        "block_days": 7,
+        "blocks": 44,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      },
+      "Trained at both": {
+       "mae_pct": 7.769413,
+       "bias_pct": -1.009745,
+       "change": {
+        "difference": -0.064591,
+        "ci": [
+         -0.83554,
+         0.674048
+        ],
+        "upper_one_sided_95": 0.586867,
+        "p_value": 0.869065,
+        "standard_error": 0.390358,
+        "hours": 3816,
+        "days": 304,
+        "observed_days": 303,
+        "block_days": 7,
+        "blocks": 44,
+        "resamples": 2000,
+        "covers": "time",
+        "seeds": [
+         5,
+         1
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "input_source": "NASA POWER for both plants",
+  "seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "excluded_plants": {
+   "2105": "Its published meter does not follow its own light sensor (correlation -0.05), so it cannot be used.",
+   "7333": "Its yearly files are 1 to 3.7 GB each; not used on this laptop."
+  },
+  "note": "Two plants are enough to show that transfer can fail or work, not to estimate how it does in general."
+ },
+ "manifest": {
+  "experiment_id": "E30",
+  "experiment_name": "A model from another plant",
+  "run_id": "20261230T113638Z-51915799",
+  "created_at_utc": "2026-12-30T11:36:38+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E30",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "51915799cb50ef5a5cfc79730d1a16da9ab9bf222300815898552d3bb11b7921",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 16.6,
+  "result_sha256": "844000a3bd2fec8e747dd3a657fa159cd425cc5f41d27dc485a0f898d6330938",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "6a2f2b851944dfa683932874697e27244aa79a70c21a72d411ff6f19ed09b188",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "4714b972cd3f35dfd275a867db3b13a4c0b8739ec3ca0b4d13211b505cdf0a6d"
+  },
+  "experiment_code_hash": "69ae81554a5a11239454e026eb3ddcefc8e5b1fa185154a1706e1490dc684600",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

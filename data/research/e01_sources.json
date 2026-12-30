@@ -1,0 +1,604 @@
+{
+ "experiment": "e01_sources",
+ "title": "Irradiance of each source",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 0.3,
+ "result": {
+  "unit": "W/m2",
+  "quantity": "plane-of-array irradiance, hourly mean",
+  "sources": {
+   "nasa": {
+    "overall": {
+     "n": 20474,
+     "mae": 65.75166,
+     "rmse": 99.927146,
+     "bias": 24.533815,
+     "correlation": 0.957321
+    },
+    "by_year": {
+     "2019": {
+      "n": 4426,
+      "mae": 64.804429,
+      "rmse": 99.741827,
+      "bias": 21.220417,
+      "correlation": 0.958415
+     },
+     "2020": {
+      "n": 4183,
+      "mae": 71.416786,
+      "rmse": 104.833908,
+      "bias": 29.946577,
+      "correlation": 0.950893
+     },
+     "2021": {
+      "n": 4174,
+      "mae": 68.266491,
+      "rmse": 105.407408,
+      "bias": 26.115488,
+      "correlation": 0.953026
+     },
+     "2022": {
+      "n": 3977,
+      "mae": 61.018029,
+      "rmse": 94.370988,
+      "bias": 24.217271,
+      "correlation": 0.962092
+     },
+     "2023": {
+      "n": 3714,
+      "mae": 62.742498,
+      "rmse": 93.751159,
+      "bias": 20.947519,
+      "correlation": 0.962373
+     }
+    },
+    "by_season": {
+     "Autumn": {
+      "n": 4460,
+      "mae": 66.015624,
+      "rmse": 105.676702,
+      "bias": 21.016664,
+      "correlation": 0.944042
+     },
+     "Spring": {
+      "n": 5813,
+      "mae": 71.616467,
+      "rmse": 109.617728,
+      "bias": 16.874835,
+      "correlation": 0.950405
+     },
+     "Summer": {
+      "n": 6172,
+      "mae": 59.674157,
+      "rmse": 82.411409,
+      "bias": 47.007632,
+      "correlation": 0.980919
+     },
+     "Winter": {
+      "n": 4029,
+      "mae": 66.307865,
+      "rmse": 103.148695,
+      "bias": 5.050007,
+      "correlation": 0.93922
+     }
+    },
+    "by_irradiance": {
+     "0-200 W/m2": {
+      "n": 6146,
+      "mae": 47.184296,
+      "rmse": 76.467544,
+      "bias": 39.149158,
+      "correlation": 0.739156
+     },
+     "200-500 W/m2": {
+      "n": 4854,
+      "mae": 80.107546,
+      "rmse": 115.115489,
+      "bias": 42.41574,
+      "correlation": 0.608495
+     },
+     "500-800 W/m2": {
+      "n": 4487,
+      "mae": 79.215226,
+      "rmse": 115.131073,
+      "bias": 3.330214,
+      "correlation": 0.552702
+     },
+     "over 800 W/m2": {
+      "n": 4987,
+      "mae": 62.547436,
+      "rmse": 94.680345,
+      "bias": 8.194489,
+      "correlation": 0.563569
+     }
+    },
+    "by_temperature": {
+     "10-20 C": {
+      "n": 7149,
+      "mae": 74.450989,
+      "rmse": 115.163523,
+      "bias": 8.957067,
+      "correlation": 0.927948
+     },
+     "20-30 C": {
+      "n": 7785,
+      "mae": 64.31453,
+      "rmse": 95.707362,
+      "bias": 31.365459,
+      "correlation": 0.962274
+     },
+     "over 30 C": {
+      "n": 3500,
+      "mae": 53.287105,
+      "rmse": 75.755833,
+      "bias": 37.945202,
+      "correlation": 0.968841
+     },
+     "under 10 C": {
+      "n": 2040,
+      "mae": 62.135238,
+      "rmse": 94.534636,
+      "bias": 30.04066,
+      "correlation": 0.907021
+     }
+    },
+    "by_sky": {
+     "clear": {
+      "n": 15154,
+      "mae": 56.435955,
+      "rmse": 80.634155,
+      "bias": 22.877764,
+      "correlation": 0.97246
+     },
+     "cloudy": {
+      "n": 1895,
+      "mae": 89.244656,
+      "rmse": 144.895304,
+      "bias": 57.58203,
+      "correlation": 0.598385
+     },
+     "partly cloudy": {
+      "n": 3425,
+      "mae": 93.970922,
+      "rmse": 138.95085,
+      "bias": 13.575981,
+      "correlation": 0.844497
+     }
+    }
+   },
+   "nsrdb": {
+    "overall": {
+     "n": 20474,
+     "mae": 57.093357,
+     "rmse": 80.370245,
+     "bias": 38.187371,
+     "correlation": 0.977931
+    },
+    "by_year": {
+     "2019": {
+      "n": 4426,
+      "mae": 53.356101,
+      "rmse": 73.654307,
+      "bias": 35.022678,
+      "correlation": 0.982162
+     },
+     "2020": {
+      "n": 4183,
+      "mae": 59.469964,
+      "rmse": 81.625192,
+      "bias": 41.7663,
+      "correlation": 0.976749
+     },
+     "2021": {
+      "n": 4174,
+      "mae": 61.297731,
+      "rmse": 92.672201,
+      "bias": 37.545921,
+      "correlation": 0.968675
+     },
+     "2022": {
+      "n": 3977,
+      "mae": 53.873113,
+      "rmse": 75.974313,
+      "bias": 34.939686,
+      "correlation": 0.979769
+     },
+     "2023": {
+      "n": 3714,
+      "mae": 57.593517,
+      "rmse": 76.201457,
+      "bias": 42.126443,
+      "correlation": 0.982492
+     }
+    },
+    "by_season": {
+     "Autumn": {
+      "n": 4460,
+      "mae": 60.179487,
+      "rmse": 88.190034,
+      "bias": 39.806015,
+      "correlation": 0.968219
+     },
+     "Spring": {
+      "n": 5813,
+      "mae": 53.322733,
+      "rmse": 76.118886,
+      "bias": 31.474896,
+      "correlation": 0.980074
+     },
+     "Summer": {
+      "n": 6172,
+      "mae": 63.155251,
+      "rmse": 80.664594,
+      "bias": 58.514112,
+      "correlation": 0.988323
+     },
+     "Winter": {
+      "n": 4029,
+      "mae": 49.831128,
+      "rmse": 76.73024,
+      "bias": 14.941853,
+      "correlation": 0.967944
+     }
+    },
+    "by_irradiance": {
+     "0-200 W/m2": {
+      "n": 6146,
+      "mae": 40.864959,
+      "rmse": 65.508315,
+      "bias": 33.714236,
+      "correlation": 0.775118
+     },
+     "200-500 W/m2": {
+      "n": 4854,
+      "mae": 74.114869,
+      "rmse": 96.365749,
+      "bias": 52.890898,
+      "correlation": 0.757015
+     },
+     "500-800 W/m2": {
+      "n": 4487,
+      "mae": 65.637506,
+      "rmse": 90.664135,
+      "bias": 30.096636,
+      "correlation": 0.663724
+     },
+     "over 800 W/m2": {
+      "n": 4987,
+      "mae": 52.838236,
+      "rmse": 69.25025,
+      "bias": 36.668238,
+      "correlation": 0.737015
+     }
+    },
+    "by_temperature": {
+     "10-20 C": {
+      "n": 7149,
+      "mae": 56.305724,
+      "rmse": 84.622393,
+      "bias": 23.112395,
+      "correlation": 0.96439
+     },
+     "20-30 C": {
+      "n": 7785,
+      "mae": 58.759068,
+      "rmse": 79.004302,
+      "bias": 47.195415,
+      "correlation": 0.98212
+     },
+     "over 30 C": {
+      "n": 3500,
+      "mae": 55.688701,
+      "rmse": 73.045591,
+      "bias": 50.022378,
+      "correlation": 0.98106
+     },
+     "under 10 C": {
+      "n": 2040,
+      "mae": 55.906847,
+      "rmse": 82.216119,
+      "bias": 36.334846,
+      "correlation": 0.938433
+     }
+    },
+    "by_sky": {
+     "clear": {
+      "n": 15154,
+      "mae": 54.440078,
+      "rmse": 72.032946,
+      "bias": 46.875306,
+      "correlation": 0.986378
+     },
+     "cloudy": {
+      "n": 1895,
+      "mae": 46.619953,
+      "rmse": 90.640253,
+      "bias": -5.649266,
+      "correlation": 0.709836
+     },
+     "partly cloudy": {
+      "n": 3425,
+      "mae": 74.627629,
+      "rmse": 105.402054,
+      "bias": 24.001515,
+      "correlation": 0.91016
+     }
+    }
+   }
+  },
+  "nasa_minus_nsrdb": {
+   "difference": 8.658304,
+   "ci": [
+    6.408484,
+    11.097895
+   ],
+   "upper_one_sided_95": 10.692129,
+   "p_value": 0.0005,
+   "standard_error": 1.192075,
+   "hours": 20474,
+   "days": 1765,
+   "observed_days": 1719,
+   "block_days": 7,
+   "blocks": 253,
+   "resamples": 2000,
+   "covers": "time",
+   "seeds": [
+    1,
+    1
+   ]
+  },
+  "note": "Horizontal NASA and NSRDB values were converted to the 25 degree plane first. The ground sensor has no published calibration record, so differences are not all satellite error."
+ },
+ "manifest": {
+  "experiment_id": "E01",
+  "experiment_name": "Irradiance of each source",
+  "run_id": "20261230T113437Z-39f9c649",
+  "created_at_utc": "2026-12-30T11:34:37+00:00",
+  "git_commit": "8bed356f9f3e7998c19820f03f01def2d67382a0",
+  "git_dirty": true,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E01",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "39f9c649c9bcebbed6de2adfff2778f9ac2c1cd8d59dc444e5726bffb0b0a31d",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 0.3,
+  "result_sha256": "2097848bada6188f5bdcc98a3c031bd9df39cff5c18e19b0967981e441db264f",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "cc41c3ccff6e4d083e7e5957bacf8eabaa354cc92c4832f706fa59b7d4e0d936",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "7dc8f1f64d951dff5cddb86a017730dad4f0652bb54e964242f064e49f651e4a"
+  },
+  "experiment_code_hash": "9c54d3126acc6951b903c4b82ec8850d3386cebeaa003648234c3d340cda046b",
+  "experiment_code_hash_note": "calculated afterwards from commit 8bed356f, whose code matches source_code_hash"
+ }
+}

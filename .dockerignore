@@ -1,0 +1,12 @@
+node_modules
+frontend/dist
+.venv
+var
+.cache
+.git
+.env
+**/__pycache__
+tests
+docs/screenshots
+artifacts
+.github

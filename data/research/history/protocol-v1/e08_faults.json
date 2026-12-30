@@ -1,0 +1,751 @@
+{
+ "experiment": "e08_faults",
+ "code_version": "1.0.0+5bf5ccd3c8",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 20.5,
+ "result": {
+  "days": 609,
+  "alarm_budget_pct": 5.0,
+  "calibration_days": 153,
+  "baseline_alert_pct": {
+   "Shortfall against Ground sensors model": 5.254515599343185,
+   "Shortfall against NASA POWER model": 3.284072249589491,
+   "Shortfall against NSRDB model": 3.9408866995073892,
+   "Robust z-score": 0.8210180623973727,
+   "Worst three hours in a row": 3.1198686371100166,
+   "Isolation forest": 2.7914614121510675,
+   "Local outlier factor": 5.747126436781609,
+   "Autoencoder": 3.9408866995073892,
+   "Self-supervised masked autoencoder": 3.9408866995073892,
+   "Ground sensor against satellite": 1.477832512315271
+  },
+  "faults": {
+   "5% loss": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 8.538587848932677,
+     "ci": [
+      6.570722083324643,
+      11.026255667533002
+     ],
+     "roc_auc": 0.6481297235501414
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 3.776683087027915,
+     "ci": [
+      2.5295668036305776,
+      5.603301461186955
+     ],
+     "roc_auc": 0.5842116474017273
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 7.717569786535304,
+     "ci": [
+      5.85314460042352,
+      10.112090135599619
+     ],
+     "roc_auc": 0.6084323543131085
+    },
+    "Robust z-score": {
+     "detected_pct": 0.9852216748768473,
+     "ci": [
+      0.45228998336208237,
+      2.1326520310181425
+     ],
+     "roc_auc": 0.42639822476751305
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 3.9408866995073892,
+     "ci": [
+      2.6623327472208325,
+      5.796884120563601
+     ],
+     "roc_auc": 0.5974800542492066
+    },
+    "Isolation forest": {
+     "detected_pct": 2.134646962233169,
+     "ci": [
+      1.2516581563661424,
+      3.6177240787823854
+     ],
+     "roc_auc": 0.47181440947365866
+    },
+    "Local outlier factor": {
+     "detected_pct": 3.6124794745484397,
+     "ci": [
+      2.39752632851037,
+      5.408993333340262
+     ],
+     "roc_auc": 0.5122074196305554
+    },
+    "Autoencoder": {
+     "detected_pct": 2.955665024630542,
+     "ci": [
+      1.8776230726604706,
+      4.623502177322559
+     ],
+     "roc_auc": 0.5203258991241455
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 3.284072249589491,
+     "ci": [
+      2.1358109449329707,
+      5.018011510983859
+     ],
+     "roc_auc": 0.500974714756012
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "10% loss": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 13.30049261083744,
+     "ci": [
+      10.832132099267033,
+      16.228955137630724
+     ],
+     "roc_auc": 0.7554471649936233
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 4.433497536945813,
+     "ci": [
+      3.0645881179659598,
+      6.373674558719175
+     ],
+     "roc_auc": 0.6624038438205246
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 9.523809523809524,
+     "ci": [
+      7.439627832946869,
+      12.115441535712176
+     ],
+     "roc_auc": 0.6985798679360765
+    },
+    "Robust z-score": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.4105899196777403
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 5.747126436781609,
+     "ci": [
+      4.16106296553118,
+      7.887988534889157
+     ],
+     "roc_auc": 0.6993860564439807
+    },
+    "Isolation forest": {
+     "detected_pct": 2.4630541871921183,
+     "ci": [
+      1.4982122815212424,
+      4.023867159561085
+     ],
+     "roc_auc": 0.5117625329957588
+    },
+    "Local outlier factor": {
+     "detected_pct": 2.955665024630542,
+     "ci": [
+      1.8776230726604706,
+      4.623502177322559
+     ],
+     "roc_auc": 0.5818658815091633
+    },
+    "Autoencoder": {
+     "detected_pct": 2.7914614121510675,
+     "ci": [
+      1.7500194000781504,
+      4.424757246937979
+     ],
+     "roc_auc": 0.566003680229187
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 3.1198686371100166,
+     "ci": [
+      2.006244661079422,
+      4.821229191870508
+     ],
+     "roc_auc": 0.5477821826934814
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "20% loss": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 23.973727422003286,
+     "ci": [
+      20.752822448555154,
+      27.520923981191135
+     ],
+     "roc_auc": 0.8663991954292617
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 7.224958949096879,
+     "ci": [
+      5.4258138995906595,
+      9.560375027531778
+     ],
+     "roc_auc": 0.7852545695249958
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 20.361247947454846,
+     "ci": [
+      17.353423778219213,
+      23.74065338625526
+     ],
+     "roc_auc": 0.8188691251371734
+    },
+    "Robust z-score": {
+     "detected_pct": 3.1198686371100166,
+     "ci": [
+      2.006244661079422,
+      4.821229191870508
+     ],
+     "roc_auc": 0.6092223651252019
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 16.420361247947454,
+     "ci": [
+      13.690234343052875,
+      19.57147635021599
+     ],
+     "roc_auc": 0.8607855349829191
+    },
+    "Isolation forest": {
+     "detected_pct": 6.239737274220033,
+     "ci": [
+      4.57947671979672,
+      8.448620589524317
+     ],
+     "roc_auc": 0.6998713873183042
+    },
+    "Local outlier factor": {
+     "detected_pct": 2.2988505747126435,
+     "ci": [
+      1.3742159508169023,
+      3.821514887298525
+     ],
+     "roc_auc": 0.7198292713835435
+    },
+    "Autoencoder": {
+     "detected_pct": 1.9704433497536946,
+     "ci": [
+      1.130692535459427,
+      3.4123410967222005
+     ],
+     "roc_auc": 0.6714552640914917
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 2.955665024630542,
+     "ci": [
+      1.8776230726604706,
+      4.623502177322559
+     ],
+     "roc_auc": 0.6971535086631775
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "30% loss": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 56.15763546798029,
+     "ci": [
+      52.19028711044289,
+      60.04778550081586
+     ],
+     "roc_auc": 0.9446021769785996
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 15.435139573070607,
+     "ci": [
+      12.783179428993833,
+      18.520439646473633
+     ],
+     "roc_auc": 0.8711662231281732
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 33.16912972085386,
+     "ci": [
+      29.545470571989046,
+      37.00379762390366
+     ],
+     "roc_auc": 0.9081969688390615
+    },
+    "Robust z-score": {
+     "detected_pct": 8.70279146141215,
+     "ci": [
+      6.714977782869297,
+      11.208348570955248
+     ],
+     "roc_auc": 0.8395091687091008
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 38.25944170771757,
+     "ci": [
+      34.48432061676151,
+      42.181754271105106
+     ],
+     "roc_auc": 0.953176355758316
+    },
+    "Isolation forest": {
+     "detected_pct": 14.77832512315271,
+     "ci": [
+      12.180688725236552,
+      17.817535938363314
+     ],
+     "roc_auc": 0.8607612684392029
+    },
+    "Local outlier factor": {
+     "detected_pct": 1.8062397372742198,
+     "ci": [
+      1.0115028831908948,
+      3.2051821460238314
+     ],
+     "roc_auc": 0.7722207392667729
+    },
+    "Autoencoder": {
+     "detected_pct": 1.8062397372742198,
+     "ci": [
+      1.0115028831908948,
+      3.2051821460238314
+     ],
+     "roc_auc": 0.7581164836883545
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 2.955665024630542,
+     "ci": [
+      1.8776230726604706,
+      4.623502177322559
+     ],
+     "roc_auc": 0.8105726838111877
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "50% loss": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 99.67159277504105,
+     "ci": [
+      98.81055786446895,
+      99.90989453301842
+     ],
+     "roc_auc": 0.9959528797646684
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 59.11330049261084,
+     "ci": [
+      55.16337139357661,
+      62.948976071086385
+     ],
+     "roc_auc": 0.9607852653546556
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 97.04433497536947,
+     "ci": [
+      95.37649782267744,
+      98.12237692733953
+     ],
+     "roc_auc": 0.9889290635001523
+    },
+    "Robust z-score": {
+     "detected_pct": 39.24466338259442,
+     "ci": [
+      35.44547208098792,
+      43.17869442468011
+     ],
+     "roc_auc": 0.9813983461002316
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 98.68637110016421,
+     "ci": [
+      97.42945926203535,
+      99.33290151765064
+     ],
+     "roc_auc": 0.998374141571016
+    },
+    "Isolation forest": {
+     "detected_pct": 85.55008210180624,
+     "ci": [
+      82.5346151720143,
+      88.11985737031962
+     ],
+     "roc_auc": 0.9874622857466411
+    },
+    "Local outlier factor": {
+     "detected_pct": 2.955665024630542,
+     "ci": [
+      1.8776230726604706,
+      4.623502177322559
+     ],
+     "roc_auc": 0.8164640410266366
+    },
+    "Autoencoder": {
+     "detected_pct": 3.1198686371100166,
+     "ci": [
+      2.006244661079422,
+      4.821229191870508
+     ],
+     "roc_auc": 0.8699016571044922
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 16.420361247947454,
+     "ci": [
+      13.690234343052875,
+      19.57147635021599
+     ],
+     "roc_auc": 0.9426797032356262
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "complete shutdown": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 100.0,
+     "ci": [
+      99.37314960342117,
+      99.99999999999999
+     ],
+     "roc_auc": 0.9999919111520946
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 100.0,
+     "ci": [
+      99.37314960342117,
+      99.99999999999999
+     ],
+     "roc_auc": 0.9988594724453396
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 100.0,
+     "ci": [
+      99.37314960342117,
+      99.99999999999999
+     ],
+     "roc_auc": 0.9999865185868243
+    },
+    "Robust z-score": {
+     "detected_pct": 99.83579638752053,
+     "ci": [
+      99.07579210730275,
+      99.97100889315152
+     ],
+     "roc_auc": 0.9999730371736487
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 100.0,
+     "ci": [
+      99.37314960342117,
+      99.99999999999999
+     ],
+     "roc_auc": 1.0
+    },
+    "Isolation forest": {
+     "detected_pct": 100.0,
+     "ci": [
+      99.37314960342117,
+      99.99999999999999
+     ],
+     "roc_auc": 0.9999919111520946
+    },
+    "Local outlier factor": {
+     "detected_pct": 94.7454844006568,
+     "ci": [
+      92.6763117988033,
+      96.25368250967703
+     ],
+     "roc_auc": 0.9804195955036791
+    },
+    "Autoencoder": {
+     "detected_pct": 80.623973727422,
+     "ci": [
+      77.29683036145963,
+      83.56718409186729
+     ],
+     "roc_auc": 0.9741318821907043
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 99.83579638752053,
+     "ci": [
+      99.07579210730275,
+      99.97100889315152
+     ],
+     "roc_auc": 0.9990050792694092
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "intermittent": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 75.53366174055829,
+     "ci": [
+      71.96625664567955,
+      78.78095111567345
+     ],
+     "roc_auc": 0.9431043919747844
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 40.558292282430216,
+     "ci": [
+      36.729553830135664,
+      44.50540149926756
+     ],
+     "roc_auc": 0.8881608925774035
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 62.88998357963875,
+     "ci": [
+      58.98344531819619,
+      66.6349200147055
+     ],
+     "roc_auc": 0.918365998797458
+    },
+    "Robust z-score": {
+     "detected_pct": 32.34811165845649,
+     "ci": [
+      28.753319884804785,
+      36.164205296253414
+     ],
+     "roc_auc": 0.8513822492928999
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 84.07224958949097,
+     "ci": [
+      80.95355879777574,
+      86.76377631785608
+     ],
+     "roc_auc": 0.9730991881492985
+    },
+    "Isolation forest": {
+     "detected_pct": 57.635467980295566,
+     "ci": [
+      53.675048991397865,
+      61.50016104656299
+     ],
+     "roc_auc": 0.9398270604317827
+    },
+    "Local outlier factor": {
+     "detected_pct": 32.67651888341543,
+     "ci": [
+      29.07002635311992,
+      36.500196033872086
+     ],
+     "roc_auc": 0.9032708604646773
+    },
+    "Autoencoder": {
+     "detected_pct": 75.04105090311987,
+     "ci": [
+      71.45403614520497,
+      78.31412580724734
+     ],
+     "roc_auc": 0.9626011848449707
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 90.47619047619048,
+     "ci": [
+      87.88455846428782,
+      92.56037216705313
+     ],
+     "roc_auc": 0.9769697189331055
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "meter reads 15% high": {
+    "Shortfall against Ground sensors model": {
+     "detected_pct": 0.49261083743842365,
+     "ci": [
+      0.16766756015498646,
+      1.438228645324537
+     ],
+     "roc_auc": 0.1596495911087384
+    },
+    "Shortfall against NASA POWER model": {
+     "detected_pct": 2.134646962233169,
+     "ci": [
+      1.2516581563661424,
+      3.6177240787823854
+     ],
+     "roc_auc": 0.24588749491076653
+    },
+    "Shortfall against NSRDB model": {
+     "detected_pct": 0.9852216748768473,
+     "ci": [
+      0.45228998336208237,
+      2.1326520310181425
+     ],
+     "roc_auc": 0.2109787236337262
+    },
+    "Robust z-score": {
+     "detected_pct": 3.776683087027915,
+     "ci": [
+      2.5295668036305776,
+      5.603301461186955
+     ],
+     "roc_auc": 0.7453441939597877
+    },
+    "Worst three hours in a row": {
+     "detected_pct": 1.3136288998357963,
+     "ci": [
+      0.667098482349361,
+      2.5705407379646648
+     ],
+     "roc_auc": 0.30294083547013734
+    },
+    "Isolation forest": {
+     "detected_pct": 18.88341543513957,
+     "ci": [
+      15.973654517827873,
+      22.183285219944498
+     ],
+     "roc_auc": 0.7790773860079109
+    },
+    "Local outlier factor": {
+     "detected_pct": 24.46633825944171,
+     "ci": [
+      21.219048884326547,
+      28.03374335432044
+     ],
+     "roc_auc": 0.7789021276366274
+    },
+    "Autoencoder": {
+     "detected_pct": 5.911330049261084,
+     "ci": [
+      4.3001475435015495,
+      8.075252559885687
+     ],
+     "roc_auc": 0.6462045907974243
+    },
+    "Self-supervised masked autoencoder": {
+     "detected_pct": 6.896551724137931,
+     "ci": [
+      5.142402559507076,
+      9.191089161681562
+     ],
+     "roc_auc": 0.6865112781524658
+    },
+    "Ground sensor against satellite": {
+     "detected_pct": 1.477832512315271,
+     "ci": [
+      0.7793954327046086,
+      2.784592390576317
+     ],
+     "roc_auc": 0.5
+    }
+   },
+   "ground sensor stuck at zero": {
+    "Ground sensor against satellite": {
+     "detected_pct": 100.0,
+     "ci": [
+      99.37314960342117,
+      99.99999999999999
+     ]
+    }
+   }
+  },
+  "gradual_1pct_per_day": {
+   "Shortfall against Ground sensors model": {
+    "median_days": 16.0,
+    "found_pct": 100.0
+   },
+   "Shortfall against NASA POWER model": {
+    "median_days": 22.0,
+    "found_pct": 98.24561403508771
+   },
+   "Shortfall against NSRDB model": {
+    "median_days": 13.0,
+    "found_pct": 100.0
+   },
+   "Robust z-score": {
+    "median_days": 28.0,
+    "found_pct": 91.22807017543859
+   },
+   "Worst three hours in a row": {
+    "median_days": 20.0,
+    "found_pct": 100.0
+   },
+   "Isolation forest": {
+    "median_days": 23.0,
+    "found_pct": 94.73684210526315
+   },
+   "Local outlier factor": {
+    "median_days": 41.0,
+    "found_pct": 47.368421052631575
+   },
+   "Autoencoder": {
+    "median_days": 41.0,
+    "found_pct": 10.526315789473683
+   },
+   "Self-supervised masked autoencoder": {
+    "median_days": 41.0,
+    "found_pct": 12.280701754385964
+   }
+  },
+  "missing_readings": "Hours without a meter reading are never scored. They are listed as data gaps, so a missing reading cannot count as lost generation."
+ }
+}

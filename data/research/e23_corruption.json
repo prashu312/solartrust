@@ -1,0 +1,791 @@
+{
+ "experiment": "e23_corruption",
+ "title": "A wrong ground sensor",
+ "code_version": "1.0.0+4837feef08",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 6.5,
+ "result": {
+  "rules": {
+   "generation_low_if_below": 0.662045,
+   "sensor_wrong_if_outside": [
+    0.523599,
+    1.370184
+   ]
+  },
+  "results": {
+   "test": {
+    "Correct sensor": {
+     "mae": 37.65604,
+     "bias": 0.088363,
+     "change": null,
+     "days_noticed_pct": 0.593472
+    },
+    "Reads 2% low": {
+     "mae": 38.970022,
+     "bias": -5.657803,
+     "change": {
+      "difference": 1.313982,
+      "ci": [
+       0.454135,
+       2.168152
+      ],
+      "upper_one_sided_95": 2.041757,
+      "p_value": 0.003998,
+      "standard_error": 0.445452,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.593472
+    },
+    "Reads 5% low": {
+     "mae": 41.49078,
+     "bias": -14.434869,
+     "change": {
+      "difference": 3.834739,
+      "ci": [
+       1.685619,
+       5.922717
+      ],
+      "upper_one_sided_95": 5.629535,
+      "p_value": 0.001999,
+      "standard_error": 1.102763,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.593472
+    },
+    "Reads 10% low": {
+     "mae": 47.930621,
+     "bias": -29.563011,
+     "change": {
+      "difference": 10.274581,
+      "ci": [
+       6.447547,
+       14.296088
+      ],
+      "upper_one_sided_95": 13.681142,
+      "p_value": 0.0005,
+      "standard_error": 2.072313,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.593472
+    },
+    "Reads 20% low": {
+     "mae": 69.879618,
+     "bias": -60.968759,
+     "change": {
+      "difference": 32.223578,
+      "ci": [
+       26.138556,
+       38.759651
+      ],
+      "upper_one_sided_95": 37.711954,
+      "p_value": 0.0005,
+      "standard_error": 3.274611,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 1.780415
+    },
+    "Reads 10% high": {
+     "mae": 39.643007,
+     "bias": 25.162792,
+     "change": {
+      "difference": 1.986967,
+      "ci": [
+       -0.97927,
+       5.104727
+      ],
+      "upper_one_sided_95": 4.503131,
+      "p_value": 0.193403,
+      "standard_error": 1.527288,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.593472
+    },
+    "Drifts down 1% a month": {
+     "mae": 42.3159,
+     "bias": -17.660351,
+     "change": {
+      "difference": 4.65986,
+      "ci": [
+       1.517739,
+       7.891054
+      ],
+      "upper_one_sided_95": 7.440855,
+      "p_value": 0.006497,
+      "standard_error": 1.634264,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.593472
+    },
+    "Noise of 10%": {
+     "mae": 43.910753,
+     "bias": -2.703136,
+     "change": {
+      "difference": 6.254712,
+      "ci": [
+       5.174891,
+       7.338843
+      ],
+      "upper_one_sided_95": 7.189804,
+      "p_value": 0.0005,
+      "standard_error": 0.553822,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.593472
+    },
+    "Stuck at the first morning value": {
+     "mae": 298.361397,
+     "bias": -292.379663,
+     "change": {
+      "difference": 260.705357,
+      "ci": [
+       248.536376,
+       276.875054
+      ],
+      "upper_one_sided_95": 274.858427,
+      "p_value": 0.0005,
+      "standard_error": 7.359311,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 98.219585
+    }
+   },
+   "unseen": {
+    "Correct sensor": {
+     "mae": 36.625201,
+     "bias": -6.138252,
+     "change": null,
+     "days_noticed_pct": 0.330033
+    },
+    "Reads 2% low": {
+     "mae": 38.81434,
+     "bias": -11.568112,
+     "change": {
+      "difference": 2.189139,
+      "ci": [
+       1.147112,
+       3.130746
+      ],
+      "upper_one_sided_95": 2.968236,
+      "p_value": 0.0005,
+      "standard_error": 0.487779,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.330033
+    },
+    "Reads 5% low": {
+     "mae": 42.982692,
+     "bias": -20.096961,
+     "change": {
+      "difference": 6.35749,
+      "ci": [
+       3.878508,
+       8.645024
+      ],
+      "upper_one_sided_95": 8.24715,
+      "p_value": 0.0005,
+      "standard_error": 1.212735,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.330033
+    },
+    "Reads 10% low": {
+     "mae": 51.669155,
+     "bias": -34.714888,
+     "change": {
+      "difference": 15.043954,
+      "ci": [
+       10.144796,
+       19.429084
+      ],
+      "upper_one_sided_95": 18.641755,
+      "p_value": 0.0005,
+      "standard_error": 2.337471,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.660066
+    },
+    "Reads 20% low": {
+     "mae": 74.417096,
+     "bias": -65.401318,
+     "change": {
+      "difference": 37.791895,
+      "ci": [
+       28.695899,
+       45.664277
+      ],
+      "upper_one_sided_95": 44.507802,
+      "p_value": 0.0005,
+      "standard_error": 4.289266,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.990099
+    },
+    "Reads 10% high": {
+     "mae": 36.014098,
+     "bias": 17.929797,
+     "change": {
+      "difference": -0.611104,
+      "ci": [
+       -4.567984,
+       3.37405
+      ],
+      "upper_one_sided_95": 2.52039,
+      "p_value": 0.766117,
+      "standard_error": 1.99192,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.660066
+    },
+    "Drifts down 1% a month": {
+     "mae": 43.509103,
+     "bias": -21.50244,
+     "change": {
+      "difference": 6.883901,
+      "ci": [
+       3.263526,
+       10.276796
+      ],
+      "upper_one_sided_95": 9.673091,
+      "p_value": 0.0005,
+      "standard_error": 1.751296,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.330033
+    },
+    "Noise of 10%": {
+     "mae": 43.692661,
+     "bias": -9.059327,
+     "change": {
+      "difference": 7.06746,
+      "ci": [
+       5.65239,
+       8.298595
+      ],
+      "upper_one_sided_95": 8.092954,
+      "p_value": 0.0005,
+      "standard_error": 0.677729,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 0.330033
+    },
+    "Stuck at the first morning value": {
+     "mae": 296.712132,
+     "bias": -293.60697,
+     "change": {
+      "difference": 260.086931,
+      "ci": [
+       240.683426,
+       278.098125
+      ],
+      "upper_one_sided_95": 275.635823,
+      "p_value": 0.0005,
+      "standard_error": 9.449541,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ]
+     },
+     "days_noticed_pct": 97.689769
+    }
+   }
+  },
+  "confusion": {
+   "test": {
+    "Nothing wrong": {
+     "normal": 97.922849,
+     "generation": 1.48368,
+     "sensor": 0.0,
+     "both": 0.593472
+    },
+    "Sensor reads 20% low": {
+     "normal": 96.735905,
+     "generation": 1.48368,
+     "sensor": 1.186944,
+     "both": 0.593472
+    },
+    "Sensor stuck at zero": {
+     "normal": 0.0,
+     "generation": 0.0,
+     "sensor": 97.922849,
+     "both": 2.077151
+    },
+    "Plant loses 30%": {
+     "normal": 67.655786,
+     "generation": 31.750742,
+     "sensor": 0.0,
+     "both": 0.593472
+    },
+    "Plant loses 50%": {
+     "normal": 0.593472,
+     "generation": 98.813056,
+     "sensor": 0.0,
+     "both": 0.593472
+    },
+    "Both: sensor 20% low, plant loses 50%": {
+     "normal": 0.593472,
+     "generation": 97.626113,
+     "sensor": 0.0,
+     "both": 1.780415
+    }
+   },
+   "unseen": {
+    "Nothing wrong": {
+     "normal": 96.69967,
+     "generation": 2.970297,
+     "sensor": 0.0,
+     "both": 0.330033
+    },
+    "Sensor reads 20% low": {
+     "normal": 96.369637,
+     "generation": 2.640264,
+     "sensor": 0.330033,
+     "both": 0.660066
+    },
+    "Sensor stuck at zero": {
+     "normal": 0.0,
+     "generation": 0.0,
+     "sensor": 96.69967,
+     "both": 3.30033
+    },
+    "Plant loses 30%": {
+     "normal": 74.917492,
+     "generation": 24.752475,
+     "sensor": 0.0,
+     "both": 0.330033
+    },
+    "Plant loses 50%": {
+     "normal": 0.660066,
+     "generation": 99.009901,
+     "sensor": 0.0,
+     "both": 0.330033
+    },
+    "Both: sensor 20% low, plant loses 50%": {
+     "normal": 0.660066,
+     "generation": 98.349835,
+     "sensor": 0.0,
+     "both": 0.990099
+    }
+   }
+  },
+  "note": "The satellite is the witness for both the meter and the ground sensor. All errors are artificial."
+ },
+ "manifest": {
+  "experiment_id": "E23",
+  "experiment_name": "A wrong ground sensor",
+  "run_id": "20261230T121539Z-019b51d1",
+  "created_at_utc": "2026-12-30T12:15:39+00:00",
+  "git_commit": "8f087a4d76969caa0c8873b33f4ca458e05a6fd8",
+  "git_dirty": false,
+  "source_code_hash": "776ea7ab479dd2b853c4e4b7d65f8a1001e8f2d698d0710685e92916c8b2a321",
+  "experiment_code_hash": "bd4300ee1d184dd50370d023e620835c32b54551fd89f667222279f12470dcf6",
+  "program_version": "1.0.0+4837feef08",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E23",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "019b51d14de2b8eeacaa9aeaefc619c7503be919f857fb066ac05b906bf1a063",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 6.5,
+  "result_sha256": "69a24398bd7196b7f9c2189db6b63237c4cee30502323d433e2488030fc61ad1",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "684a3f8ce0705343275bbd6d2d222e9e3ee96c147e8308863db28dcb7d43dd2c",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "aa551628344850342add8d7fb389815a7411f5787c48652e4b2b2ed807877cac"
+  }
+ },
+ "reproduction": {
+  "result_sha256": "69a24398bd7196b7f9c2189db6b63237c4cee30502323d433e2488030fc61ad1",
+  "within_tolerance": true,
+  "at": "2026-12-30T13:19:20+00:00",
+  "comparison": {
+   "values_compared": 348,
+   "different": 0,
+   "largest": []
+  },
+  "source_code_hash": "776ea7ab479dd2b853c4e4b7d65f8a1001e8f2d698d0710685e92916c8b2a321",
+  "summary": "348 of 348 numbers equal within 0.01%"
+ }
+}

@@ -1,0 +1,4525 @@
+{
+ "experiment": "e13_forecasting",
+ "title": "Forecasts for seven horizons",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 152.7,
+ "result": {
+  "origins_every_hours": 6,
+  "history_hours": 48,
+  "horizons": [
+   1,
+   6,
+   12,
+   24,
+   48,
+   72,
+   168
+  ],
+  "scores": {
+   "test": {
+    "1": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 25.573362,
+      "rmse": 50.557356,
+      "bias": 3.674325,
+      "n": 687,
+      "skill_vs_naive_pct": 62.873779
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 68.882213,
+      "rmse": 132.802902,
+      "bias": 0.926696,
+      "n": 687,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 91.251936,
+      "rmse": 175.706892,
+      "bias": 2.278894,
+      "n": 687,
+      "skill_vs_naive_pct": -32.475327
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 41.839376,
+      "rmse": 70.463936,
+      "bias": 7.430649,
+      "n": 687,
+      "skill_vs_naive_pct": 39.259535
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.506212,
+      "rmse": 145.571146,
+      "bias": 47.253995,
+      "n": 687,
+      "skill_vs_naive_pct": -28.489212
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.241803,
+      "rmse": 143.855565,
+      "bias": 42.675212,
+      "n": 687,
+      "skill_vs_naive_pct": -29.557108
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 92.408872,
+      "rmse": 144.079084,
+      "bias": 47.847094,
+      "n": 687,
+      "skill_vs_naive_pct": -34.154913
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.12292,
+      "rmse": 146.652496,
+      "bias": 43.250534,
+      "n": 687,
+      "skill_vs_naive_pct": -35.191534
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 81.13246,
+      "rmse": 142.130593,
+      "bias": 26.162266,
+      "n": 687,
+      "skill_vs_naive_pct": -17.784341
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 88.815177,
+      "rmse": 143.453891,
+      "bias": 47.252189,
+      "n": 687,
+      "skill_vs_naive_pct": -28.937753
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 75.782167,
+      "rmse": 121.41705,
+      "bias": 19.70332,
+      "n": 687,
+      "skill_vs_naive_pct": -10.017033
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 55.64961,
+      "rmse": 93.798551,
+      "bias": 23.825997,
+      "n": 687,
+      "skill_vs_naive_pct": 19.210478
+     }
+    ],
+    "6": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 109.466119,
+      "rmse": 180.458607,
+      "bias": -58.130762,
+      "n": 4174,
+      "skill_vs_naive_pct": -39.323684
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 78.569641,
+      "rmse": 131.937407,
+      "bias": 0.794538,
+      "n": 4174,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 105.739111,
+      "rmse": 173.157187,
+      "bias": 1.323028,
+      "n": 4174,
+      "skill_vs_naive_pct": -34.580112
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 68.912472,
+      "rmse": 103.519994,
+      "bias": 0.022858,
+      "n": 4174,
+      "skill_vs_naive_pct": 12.291222
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.86947,
+      "rmse": 142.458968,
+      "bias": 21.521382,
+      "n": 4174,
+      "skill_vs_naive_pct": -27.109489
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.740405,
+      "rmse": 142.864033,
+      "bias": 25.164156,
+      "n": 4174,
+      "skill_vs_naive_pct": -28.217977
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.94237,
+      "rmse": 143.973385,
+      "bias": 40.528244,
+      "n": 4174,
+      "skill_vs_naive_pct": -29.747785
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.810052,
+      "rmse": 145.147161,
+      "bias": 42.423705,
+      "n": 4174,
+      "skill_vs_naive_pct": -28.306621
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.81737,
+      "rmse": 139.140114,
+      "bias": 25.991009,
+      "n": 4174,
+      "skill_vs_naive_pct": -15.588372
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 98.774585,
+      "rmse": 139.873727,
+      "bias": 24.126991,
+      "n": 4174,
+      "skill_vs_naive_pct": -25.715968
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 88.43177,
+      "rmse": 123.829412,
+      "bias": 2.371934,
+      "n": 4174,
+      "skill_vs_naive_pct": -12.552086
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 68.058413,
+      "rmse": 97.870349,
+      "bias": 4.200959,
+      "n": 4174,
+      "skill_vs_naive_pct": 13.378231
+     }
+    ],
+    "12": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 140.911169,
+      "rmse": 213.747328,
+      "bias": -98.328419,
+      "n": 8348,
+      "skill_vs_naive_pct": -79.345567
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 78.569641,
+      "rmse": 131.937407,
+      "bias": 0.794538,
+      "n": 8348,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 105.739111,
+      "rmse": 173.157187,
+      "bias": 1.323028,
+      "n": 8348,
+      "skill_vs_naive_pct": -34.580112
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 76.273779,
+      "rmse": 112.182742,
+      "bias": -1.030122,
+      "n": 8348,
+      "skill_vs_naive_pct": 2.922074
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.65577,
+      "rmse": 140.934288,
+      "bias": 10.58636,
+      "n": 8348,
+      "skill_vs_naive_pct": -26.837502
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.350032,
+      "rmse": 141.375942,
+      "bias": 17.444194,
+      "n": 8348,
+      "skill_vs_naive_pct": -27.721128
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.66287,
+      "rmse": 142.99846,
+      "bias": 35.355632,
+      "n": 8348,
+      "skill_vs_naive_pct": -29.39205
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.505541,
+      "rmse": 144.621076,
+      "bias": 40.452418,
+      "n": 8348,
+      "skill_vs_naive_pct": -27.919053
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.016823,
+      "rmse": 139.205391,
+      "bias": 25.714485,
+      "n": 8348,
+      "skill_vs_naive_pct": -15.842227
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 98.043485,
+      "rmse": 137.973094,
+      "bias": 15.719418,
+      "n": 8348,
+      "skill_vs_naive_pct": -24.785455
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 89.388451,
+      "rmse": 125.162079,
+      "bias": 2.638389,
+      "n": 8348,
+      "skill_vs_naive_pct": -13.769707
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 69.417714,
+      "rmse": 99.495526,
+      "bias": 3.80909,
+      "n": 8348,
+      "skill_vs_naive_pct": 11.648172
+     }
+    ],
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 139.37102,
+      "rmse": 208.3928,
+      "bias": -92.857927,
+      "n": 16672,
+      "skill_vs_naive_pct": -77.325847,
+      "versus_naive": {
+       "difference": 60.775021,
+       "ci": [
+        45.727704,
+        76.568737
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 78.595999,
+      "rmse": 131.989272,
+      "bias": 0.720489,
+      "n": 16672,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 105.413035,
+      "rmse": 172.681002,
+      "bias": 1.274472,
+      "n": 16672,
+      "skill_vs_naive_pct": -34.120103,
+      "versus_naive": {
+       "difference": 26.817036,
+       "ci": [
+        10.306768,
+        46.473849
+       ],
+       "p_value": 0.006993
+      }
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 78.985454,
+      "rmse": 115.830752,
+      "bias": 1.223782,
+      "n": 16672,
+      "skill_vs_naive_pct": -0.495516,
+      "versus_naive": {
+       "difference": 0.389455,
+       "ci": [
+        -9.708774,
+        13.95166
+       ],
+       "p_value": 0.94006
+      }
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.589395,
+      "rmse": 140.358191,
+      "bias": 17.089858,
+      "n": 16672,
+      "skill_vs_naive_pct": -25.438186,
+      "versus_naive": {
+       "difference": 19.993396,
+       "ci": [
+        3.385604,
+        38.882884
+       ],
+       "p_value": 0.028971
+      }
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.819946,
+      "rmse": 141.485576,
+      "bias": 24.748716,
+      "n": 16672,
+      "skill_vs_naive_pct": -27.003852,
+      "versus_naive": {
+       "difference": 21.223947,
+       "ci": [
+        4.674037,
+        40.516977
+       ],
+       "p_value": 0.01998
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.679907,
+      "rmse": 143.222019,
+      "bias": 38.721301,
+      "n": 16672,
+      "skill_vs_naive_pct": -29.370335,
+      "versus_naive": {
+       "difference": 23.083909,
+       "ci": [
+        6.468191,
+        42.265562
+       ],
+       "p_value": 0.015984
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.512873,
+      "rmse": 144.790968,
+      "bias": 41.842784,
+      "n": 16672,
+      "skill_vs_naive_pct": -27.885483,
+      "versus_naive": {
+       "difference": 21.916874,
+       "ci": [
+        5.219994,
+        41.578867
+       ],
+       "p_value": 0.020979
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.086591,
+      "rmse": 139.122561,
+      "bias": 25.680411,
+      "n": 16672,
+      "skill_vs_naive_pct": -15.892147,
+      "versus_naive": {
+       "difference": 12.490592,
+       "ci": [
+        -3.82251,
+        32.851094
+       ],
+       "p_value": 0.182817
+      }
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 97.340637,
+      "rmse": 137.978623,
+      "bias": 22.084604,
+      "n": 16672,
+      "skill_vs_naive_pct": -23.849355,
+      "versus_naive": {
+       "difference": 18.744639,
+       "ci": [
+        1.866336,
+        37.724242
+       ],
+       "p_value": 0.036963
+      }
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 89.105447,
+      "rmse": 124.672685,
+      "bias": 1.671472,
+      "n": 16672,
+      "skill_vs_naive_pct": -13.371479,
+      "versus_naive": {
+       "difference": 10.509448,
+       "ci": [
+        -6.76019,
+        29.865476
+       ],
+       "p_value": 0.258741
+      }
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 69.774293,
+      "rmse": 100.162658,
+      "bias": 3.872686,
+      "n": 16672,
+      "skill_vs_naive_pct": 11.224115,
+      "versus_naive": {
+       "difference": -8.821705,
+       "ci": [
+        -24.115743,
+        9.46096
+       ],
+       "p_value": 0.301698
+      }
+     }
+    ],
+    "48": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 146.206775,
+      "rmse": 216.35627,
+      "bias": -92.770523,
+      "n": 33280,
+      "skill_vs_naive_pct": -70.876617
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 85.562775,
+      "rmse": 141.082666,
+      "bias": 0.998139,
+      "n": 33280,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 105.130353,
+      "rmse": 172.315558,
+      "bias": 1.247476,
+      "n": 33280,
+      "skill_vs_naive_pct": -22.869266
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 83.604762,
+      "rmse": 120.65415,
+      "bias": 0.565541,
+      "n": 33280,
+      "skill_vs_naive_pct": 2.288393
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.585209,
+      "rmse": 140.41515,
+      "bias": 16.980152,
+      "n": 33280,
+      "skill_vs_naive_pct": -15.219742
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.797118,
+      "rmse": 141.540254,
+      "bias": 24.649484,
+      "n": 33280,
+      "skill_vs_naive_pct": -16.63614
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.719273,
+      "rmse": 143.355068,
+      "bias": 38.622356,
+      "n": 33280,
+      "skill_vs_naive_pct": -18.882625
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.29565,
+      "rmse": 144.561425,
+      "bias": 41.71464,
+      "n": 33280,
+      "skill_vs_naive_pct": -17.218791
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.437631,
+      "rmse": 139.390558,
+      "bias": 25.929422,
+      "n": 33280,
+      "skill_vs_naive_pct": -6.866136
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 97.316096,
+      "rmse": 138.011273,
+      "bias": 22.013768,
+      "n": 33280,
+      "skill_vs_naive_pct": -13.736489
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 89.314159,
+      "rmse": 124.910368,
+      "bias": 1.646808,
+      "n": 33280,
+      "skill_vs_naive_pct": -4.384365
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 70.811859,
+      "rmse": 101.552483,
+      "bias": 3.896846,
+      "n": 33280,
+      "skill_vs_naive_pct": 17.239875
+     }
+    ],
+    "72": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 149.987141,
+      "rmse": 220.79256,
+      "bias": -92.645159,
+      "n": 49823,
+      "skill_vs_naive_pct": -67.076543
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.771514,
+      "rmse": 146.950725,
+      "bias": 1.142785,
+      "n": 49823,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.960532,
+      "rmse": 172.120777,
+      "bias": 1.205885,
+      "n": 49823,
+      "skill_vs_naive_pct": -16.919642
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 85.67769,
+      "rmse": 122.972097,
+      "bias": -0.364627,
+      "n": 49823,
+      "skill_vs_naive_pct": 4.56027
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.530606,
+      "rmse": 140.439998,
+      "bias": 16.81767,
+      "n": 49823,
+      "skill_vs_naive_pct": -9.757095
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.736998,
+      "rmse": 141.573097,
+      "bias": 24.499705,
+      "n": 49823,
+      "skill_vs_naive_pct": -11.100943
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.696125,
+      "rmse": 143.448246,
+      "bias": 38.471213,
+      "n": 49823,
+      "skill_vs_naive_pct": -13.283291
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.090076,
+      "rmse": 144.378704,
+      "bias": 41.528029,
+      "n": 49823,
+      "skill_vs_naive_pct": -11.49425
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.765446,
+      "rmse": 139.75991,
+      "bias": 26.193446,
+      "n": 49823,
+      "skill_vs_naive_pct": -2.221119
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 97.258058,
+      "rmse": 138.026366,
+      "bias": 21.89154,
+      "n": 49823,
+      "skill_vs_naive_pct": -8.339554
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 89.459471,
+      "rmse": 125.069913,
+      "bias": 1.570265,
+      "n": 49823,
+      "skill_vs_naive_pct": 0.347597
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 71.522261,
+      "rmse": 102.67144,
+      "bias": 3.876792,
+      "n": 49823,
+      "skill_vs_naive_pct": 20.328556
+     }
+    ],
+    "168": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 158.63641,
+      "rmse": 230.346715,
+      "bias": -93.430718,
+      "n": 115315,
+      "skill_vs_naive_pct": -51.526725,
+      "versus_naive": {
+       "difference": 53.944377,
+       "ci": [
+        33.512605,
+        73.054816
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 98.698773,
+      "rmse": 160.59813,
+      "bias": 0.75831,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.724658,
+      "versus_naive": {
+       "difference": -5.993261,
+       "ci": [
+        -17.076117,
+        2.599418
+       ],
+       "p_value": 0.246753
+      }
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.692034,
+      "rmse": 171.886955,
+      "bias": 0.753095,
+      "n": 115315,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 90.462296,
+      "rmse": 129.765177,
+      "bias": -4.070693,
+      "n": 115315,
+      "skill_vs_naive_pct": 13.591997,
+      "versus_naive": {
+       "difference": -14.229738,
+       "ci": [
+        -23.230472,
+        -5.571206
+       ],
+       "p_value": 0.003996
+      }
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.0529,
+      "rmse": 140.103534,
+      "bias": 15.704112,
+      "n": 115315,
+      "skill_vs_naive_pct": 6.341585,
+      "versus_naive": {
+       "difference": -6.639134,
+       "ci": [
+        -20.59451,
+        7.270918
+       ],
+       "p_value": 0.344655
+      }
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.267562,
+      "rmse": 141.254531,
+      "bias": 23.432346,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.18136,
+      "versus_naive": {
+       "difference": -5.424472,
+       "ci": [
+        -19.563937,
+        8.634576
+       ],
+       "p_value": 0.444555
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.237884,
+      "rmse": 143.189031,
+      "bias": 37.3973,
+      "n": 115315,
+      "skill_vs_naive_pct": 3.299343,
+      "versus_naive": {
+       "difference": -3.45415,
+       "ci": [
+        -17.983878,
+        10.842468
+       ],
+       "p_value": 0.623377
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.218373,
+      "rmse": 143.427503,
+      "bias": 40.354539,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.228345,
+      "versus_naive": {
+       "difference": -5.473661,
+       "ci": [
+        -19.89958,
+        9.476
+       ],
+       "p_value": 0.466533
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.663284,
+      "rmse": 139.802279,
+      "bias": 26.506859,
+      "n": 115315,
+      "skill_vs_naive_pct": 12.444834,
+      "versus_naive": {
+       "difference": -13.02875,
+       "ci": [
+        -27.310554,
+        1.488062
+       ],
+       "p_value": 0.074925
+      }
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 96.84743,
+      "rmse": 137.762692,
+      "bias": 20.956116,
+      "n": 115315,
+      "skill_vs_naive_pct": 7.493028,
+      "versus_naive": {
+       "difference": -7.844604,
+       "ci": [
+        -21.839676,
+        6.260792
+       ],
+       "p_value": 0.27972
+      }
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 89.552187,
+      "rmse": 125.340052,
+      "bias": 0.879801,
+      "n": 115315,
+      "skill_vs_naive_pct": 14.461317,
+      "versus_naive": {
+       "difference": -15.139847,
+       "ci": [
+        -29.092845,
+        -1.296242
+       ],
+       "p_value": 0.038961
+      }
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 72.766555,
+      "rmse": 105.523873,
+      "bias": 3.472095,
+      "n": 115315,
+      "skill_vs_naive_pct": 30.49466,
+      "versus_naive": {
+       "difference": -31.925479,
+       "ci": [
+        -45.019958,
+        -19.389631
+       ],
+       "p_value": 0.000999
+      }
+     }
+    ]
+   },
+   "unseen": {
+    "1": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 28.13637,
+      "rmse": 57.041381,
+      "bias": -3.859607,
+      "n": 618,
+      "skill_vs_naive_pct": 59.149922
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 68.877152,
+      "rmse": 137.185518,
+      "bias": -1.272492,
+      "n": 618,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 83.226408,
+      "rmse": 153.123806,
+      "bias": -3.422654,
+      "n": 618,
+      "skill_vs_naive_pct": -20.833114
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 34.456644,
+      "rmse": 57.304657,
+      "bias": 0.114712,
+      "n": 618,
+      "skill_vs_naive_pct": 49.973767
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 68.76183,
+      "rmse": 121.460763,
+      "bias": 43.024166,
+      "n": 618,
+      "skill_vs_naive_pct": 0.167431
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 68.319057,
+      "rmse": 117.67948,
+      "bias": 38.931906,
+      "n": 618,
+      "skill_vs_naive_pct": 0.810276
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 72.388429,
+      "rmse": 118.902625,
+      "bias": 44.066429,
+      "n": 618,
+      "skill_vs_naive_pct": -5.097883
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 74.88521,
+      "rmse": 122.378405,
+      "bias": 39.340379,
+      "n": 618,
+      "skill_vs_naive_pct": -8.722861
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 67.03738,
+      "rmse": 115.930263,
+      "bias": 16.023557,
+      "n": 618,
+      "skill_vs_naive_pct": 2.671092
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 67.959325,
+      "rmse": 116.517079,
+      "bias": 42.145015,
+      "n": 618,
+      "skill_vs_naive_pct": 1.332556
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 53.57034,
+      "rmse": 86.994901,
+      "bias": 12.965869,
+      "n": 618,
+      "skill_vs_naive_pct": 22.223352
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 36.569137,
+      "rmse": 58.002384,
+      "bias": 11.519509,
+      "n": 618,
+      "skill_vs_naive_pct": 46.906723
+     }
+    ],
+    "6": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 98.472549,
+      "rmse": 160.572855,
+      "bias": -46.287413,
+      "n": 3596,
+      "skill_vs_naive_pct": -16.106354
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 84.812369,
+      "rmse": 148.94428,
+      "bias": -1.342558,
+      "n": 3596,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.071457,
+      "rmse": 166.858025,
+      "bias": -4.234527,
+      "n": 3596,
+      "skill_vs_naive_pct": -22.707876
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 66.890762,
+      "rmse": 102.608557,
+      "bias": -5.281341,
+      "n": 3596,
+      "skill_vs_naive_pct": 21.130889
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.381554,
+      "rmse": 128.710836,
+      "bias": 17.310747,
+      "n": 3596,
+      "skill_vs_naive_pct": -6.566477
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.008251,
+      "rmse": 127.985155,
+      "bias": 21.123132,
+      "n": 3596,
+      "skill_vs_naive_pct": -6.126326
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.446845,
+      "rmse": 129.375184,
+      "bias": 36.255648,
+      "n": 3596,
+      "skill_vs_naive_pct": -5.464387
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.419035,
+      "rmse": 131.375685,
+      "bias": 37.767817,
+      "n": 3596,
+      "skill_vs_naive_pct": -4.252523
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 84.973283,
+      "rmse": 125.321905,
+      "bias": 12.764595,
+      "n": 3596,
+      "skill_vs_naive_pct": -0.18973
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 87.691268,
+      "rmse": 123.705248,
+      "bias": 19.144784,
+      "n": 3596,
+      "skill_vs_naive_pct": -3.394433
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 77.105397,
+      "rmse": 103.634658,
+      "bias": -5.760443,
+      "n": 3596,
+      "skill_vs_naive_pct": 9.087085
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 57.904028,
+      "rmse": 76.698289,
+      "bias": -8.214147,
+      "n": 3596,
+      "skill_vs_naive_pct": 31.726907
+     }
+    ],
+    "12": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 125.014506,
+      "rmse": 188.641367,
+      "bias": -74.197987,
+      "n": 7187,
+      "skill_vs_naive_pct": -47.311928
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 84.863804,
+      "rmse": 148.995471,
+      "bias": -1.349013,
+      "n": 7187,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.135845,
+      "rmse": 166.915667,
+      "bias": -4.24059,
+      "n": 7187,
+      "skill_vs_naive_pct": -22.709377
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 73.576827,
+      "rmse": 110.020336,
+      "bias": -6.460404,
+      "n": 7187,
+      "skill_vs_naive_pct": 13.300107
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.543389,
+      "rmse": 127.584867,
+      "bias": 6.157463,
+      "n": 7187,
+      "skill_vs_naive_pct": -7.870947
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.488023,
+      "rmse": 127.090603,
+      "bias": 13.332078,
+      "n": 7187,
+      "skill_vs_naive_pct": -6.627347
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.372672,
+      "rmse": 128.824794,
+      "bias": 31.134358,
+      "n": 7187,
+      "skill_vs_naive_pct": -5.313064
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.375156,
+      "rmse": 130.926021,
+      "bias": 35.933377,
+      "n": 7187,
+      "skill_vs_naive_pct": -4.137632
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.145701,
+      "rmse": 125.497612,
+      "bias": 12.509839,
+      "n": 7187,
+      "skill_vs_naive_pct": -0.332176
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 87.404488,
+      "rmse": 122.14463,
+      "bias": 10.574588,
+      "n": 7187,
+      "skill_vs_naive_pct": -2.993837
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 77.997734,
+      "rmse": 104.961627,
+      "bias": -5.328273,
+      "n": 7187,
+      "skill_vs_naive_pct": 8.090693
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 59.207348,
+      "rmse": 78.285987,
+      "bias": -8.39708,
+      "n": 7187,
+      "skill_vs_naive_pct": 30.232507
+     }
+    ],
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 125.201705,
+      "rmse": 187.105001,
+      "bias": -69.387505,
+      "n": 14347,
+      "skill_vs_naive_pct": -48.049181,
+      "versus_naive": {
+       "difference": 40.63406,
+       "ci": [
+        26.206797,
+        55.171605
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 84.567645,
+      "rmse": 148.441746,
+      "bias": -1.077956,
+      "n": 14347,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.100024,
+      "rmse": 166.92545,
+      "bias": -4.172368,
+      "n": 14347,
+      "skill_vs_naive_pct": -23.096752,
+      "versus_naive": {
+       "difference": 19.532379,
+       "ci": [
+        10.257268,
+        31.204711
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 75.907739,
+      "rmse": 113.102299,
+      "bias": -3.992781,
+      "n": 14347,
+      "skill_vs_naive_pct": 10.240212,
+      "versus_naive": {
+       "difference": -8.659906,
+       "ci": [
+        -14.270741,
+        -3.130171
+       ],
+       "p_value": 0.002997
+      }
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.249348,
+      "rmse": 127.58406,
+      "bias": 13.208721,
+      "n": 14347,
+      "skill_vs_naive_pct": -5.536046,
+      "versus_naive": {
+       "difference": 4.681703,
+       "ci": [
+        -3.766087,
+        12.479307
+       ],
+       "p_value": 0.238761
+      }
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.791054,
+      "rmse": 127.698809,
+      "bias": 21.052785,
+      "n": 14347,
+      "skill_vs_naive_pct": -4.994119,
+      "versus_naive": {
+       "difference": 4.223409,
+       "ci": [
+        -4.483292,
+        12.213128
+       ],
+       "p_value": 0.301698
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.186429,
+      "rmse": 129.830048,
+      "bias": 34.876977,
+      "n": 14347,
+      "skill_vs_naive_pct": -5.461644,
+      "versus_naive": {
+       "difference": 4.618784,
+       "ci": [
+        -4.644568,
+        13.041278
+       ],
+       "p_value": 0.304695
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.352059,
+      "rmse": 131.341938,
+      "bias": 37.58666,
+      "n": 14347,
+      "skill_vs_naive_pct": -4.475014,
+      "versus_naive": {
+       "difference": 3.784414,
+       "ci": [
+        -5.555552,
+        12.159093
+       ],
+       "p_value": 0.386613
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.161608,
+      "rmse": 125.524637,
+      "bias": 12.706752,
+      "n": 14347,
+      "skill_vs_naive_pct": -0.702353,
+      "versus_naive": {
+       "difference": 0.593964,
+       "ci": [
+        -7.704927,
+        8.675404
+       ],
+       "p_value": 0.886114
+      }
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 85.673673,
+      "rmse": 122.57463,
+      "bias": 17.451995,
+      "n": 14347,
+      "skill_vs_naive_pct": -1.307862,
+      "versus_naive": {
+       "difference": 1.106028,
+       "ci": [
+        -8.076728,
+        9.426043
+       ],
+       "p_value": 0.802198
+      }
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 78.110853,
+      "rmse": 104.931015,
+      "bias": -5.99128,
+      "n": 14347,
+      "skill_vs_naive_pct": 7.635061,
+      "versus_naive": {
+       "difference": -6.456791,
+       "ci": [
+        -16.541821,
+        2.662743
+       ],
+       "p_value": 0.190809
+      }
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 59.596771,
+      "rmse": 78.751408,
+      "bias": -8.262141,
+      "n": 14347,
+      "skill_vs_naive_pct": 29.527692,
+      "versus_naive": {
+       "difference": -24.970873,
+       "ci": [
+        -37.128035,
+        -14.207709
+       ],
+       "p_value": 0.000999
+      }
+     }
+    ],
+    "48": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 131.905858,
+      "rmse": 194.381472,
+      "bias": -69.550324,
+      "n": 28622,
+      "skill_vs_naive_pct": -46.109919
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.27851,
+      "rmse": 154.176149,
+      "bias": -1.309052,
+      "n": 28622,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.318742,
+      "rmse": 167.186919,
+      "bias": -4.242415,
+      "n": 28622,
+      "skill_vs_naive_pct": -15.552131
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 80.289568,
+      "rmse": 117.952076,
+      "bias": -4.852152,
+      "n": 28622,
+      "skill_vs_naive_pct": 11.064585
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.422778,
+      "rmse": 127.903557,
+      "bias": 13.264348,
+      "n": 28622,
+      "skill_vs_naive_pct": 0.94788
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.006519,
+      "rmse": 128.059209,
+      "bias": 21.090545,
+      "n": 28622,
+      "skill_vs_naive_pct": 1.408964
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.474334,
+      "rmse": 130.298312,
+      "bias": 34.881453,
+      "n": 28622,
+      "skill_vs_naive_pct": 0.890773
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.26731,
+      "rmse": 131.267622,
+      "bias": 37.65219,
+      "n": 28622,
+      "skill_vs_naive_pct": 2.227773
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.091903,
+      "rmse": 125.460008,
+      "bias": 13.113569,
+      "n": 28622,
+      "skill_vs_naive_pct": 5.745118
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 85.801115,
+      "rmse": 122.819751,
+      "bias": 17.532472,
+      "n": 28622,
+      "skill_vs_naive_pct": 4.959536
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 78.374631,
+      "rmse": 105.294248,
+      "bias": -5.930292,
+      "n": 28622,
+      "skill_vs_naive_pct": 13.185728
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 60.11662,
+      "rmse": 79.370554,
+      "bias": -8.201148,
+      "n": 28622,
+      "skill_vs_naive_pct": 33.409823
+     }
+    ],
+    "72": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 134.407002,
+      "rmse": 196.688576,
+      "bias": -70.295842,
+      "n": 42824,
+      "skill_vs_naive_pct": -44.7679
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 92.843097,
+      "rmse": 156.50687,
+      "bias": -1.982952,
+      "n": 42824,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.287394,
+      "rmse": 167.075053,
+      "bias": -4.148937,
+      "n": 42824,
+      "skill_vs_naive_pct": -12.326492
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 82.22181,
+      "rmse": 119.470947,
+      "bias": -5.840853,
+      "n": 42824,
+      "skill_vs_naive_pct": 11.44004
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.381486,
+      "rmse": 127.857194,
+      "bias": 13.094842,
+      "n": 42824,
+      "skill_vs_naive_pct": 3.728453
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.97475,
+      "rmse": 128.029399,
+      "bias": 20.919415,
+      "n": 42824,
+      "skill_vs_naive_pct": 4.166543
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.445109,
+      "rmse": 130.28617,
+      "bias": 34.694909,
+      "n": 42824,
+      "skill_vs_naive_pct": 3.659925
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.062396,
+      "rmse": 131.018826,
+      "bias": 37.485982,
+      "n": 42824,
+      "skill_vs_naive_pct": 5.149227
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 84.956015,
+      "rmse": 125.458398,
+      "bias": 13.325632,
+      "n": 42824,
+      "skill_vs_naive_pct": 8.495066
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 85.738884,
+      "rmse": 122.772161,
+      "bias": 17.396295,
+      "n": 42824,
+      "skill_vs_naive_pct": 7.651849
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 78.445153,
+      "rmse": 105.413249,
+      "bias": -6.04477,
+      "n": 42824,
+      "skill_vs_naive_pct": 15.507824
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 60.496483,
+      "rmse": 79.892271,
+      "bias": -8.311199,
+      "n": 42824,
+      "skill_vs_naive_pct": 34.840086
+     }
+    ],
+    "168": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 141.969064,
+      "rmse": 205.472068,
+      "bias": -71.731553,
+      "n": 98928,
+      "skill_vs_naive_pct": -36.312416,
+      "versus_naive": {
+       "difference": 37.819297,
+       "ci": [
+        23.96018,
+        51.000167
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 100.112718,
+      "rmse": 164.18621,
+      "bias": -2.746993,
+      "n": 98928,
+      "skill_vs_naive_pct": 3.876196,
+      "versus_naive": {
+       "difference": -4.037049,
+       "ci": [
+        -11.377606,
+        1.723847
+       ],
+       "p_value": 0.242757
+      }
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.149767,
+      "rmse": 166.646508,
+      "bias": -4.084592,
+      "n": 98928,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 86.36794,
+      "rmse": 124.176196,
+      "bias": -8.760952,
+      "n": 98928,
+      "skill_vs_naive_pct": 17.073324,
+      "versus_naive": {
+       "difference": -17.781827,
+       "ci": [
+        -24.005672,
+        -13.085542
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.906217,
+      "rmse": 127.291522,
+      "bias": 12.6625,
+      "n": 98928,
+      "skill_vs_naive_pct": 14.636183,
+      "versus_naive": {
+       "difference": -15.243551,
+       "ci": [
+        -24.077728,
+        -8.6164
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.561765,
+      "rmse": 127.531831,
+      "bias": 20.513565,
+      "n": 98928,
+      "skill_vs_naive_pct": 14.96691,
+      "versus_naive": {
+       "difference": -15.588002,
+       "ci": [
+        -24.924415,
+        -8.148212
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.117642,
+      "rmse": 129.884907,
+      "bias": 34.269665,
+      "n": 98928,
+      "skill_vs_naive_pct": 14.433182,
+      "versus_naive": {
+       "difference": -15.032126,
+       "ci": [
+        -25.771774,
+        -6.459697
+       ],
+       "p_value": 0.002997
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.237604,
+      "rmse": 129.911389,
+      "bias": 37.026192,
+      "n": 98928,
+      "skill_vs_naive_pct": 16.238311,
+      "versus_naive": {
+       "difference": -16.912163,
+       "ci": [
+        -27.78228,
+        -8.135645
+       ],
+       "p_value": 0.001998
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.313162,
+      "rmse": 126.179794,
+      "bias": 14.266763,
+      "n": 98928,
+      "skill_vs_naive_pct": 18.086075,
+      "versus_naive": {
+       "difference": -18.836605,
+       "ci": [
+        -27.035332,
+        -12.660158
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 85.270671,
+      "rmse": 122.275378,
+      "bias": 17.100601,
+      "n": 98928,
+      "skill_vs_naive_pct": 18.126873,
+      "versus_naive": {
+       "difference": -18.879096,
+       "ci": [
+        -28.298212,
+        -11.268531
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 78.070618,
+      "rmse": 105.175415,
+      "bias": -6.203962,
+      "n": 98928,
+      "skill_vs_naive_pct": 25.040045,
+      "versus_naive": {
+       "difference": -26.079149,
+       "ci": [
+        -35.453396,
+        -18.750541
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 61.20216,
+      "rmse": 80.834972,
+      "bias": -8.245002,
+      "n": 98928,
+      "skill_vs_naive_pct": 41.236393,
+      "versus_naive": {
+       "difference": -42.947607,
+       "ci": [
+        -54.941921,
+        -32.856864
+       ],
+       "p_value": 0.000999
+      }
+     }
+    ]
+   }
+  },
+  "exact": {
+   "test": {
+    "1": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 25.573362,
+      "rmse": 50.557356,
+      "bias": 3.674325,
+      "n": 687,
+      "skill_vs_naive_pct": 62.873779
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 68.882213,
+      "rmse": 132.802902,
+      "bias": 0.926696,
+      "n": 687,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 91.251936,
+      "rmse": 175.706892,
+      "bias": 2.278894,
+      "n": 687,
+      "skill_vs_naive_pct": -32.475327
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 41.839376,
+      "rmse": 70.463936,
+      "bias": 7.430649,
+      "n": 687,
+      "skill_vs_naive_pct": 39.259535
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.506212,
+      "rmse": 145.571146,
+      "bias": 47.253995,
+      "n": 687,
+      "skill_vs_naive_pct": -28.489212
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.241803,
+      "rmse": 143.855565,
+      "bias": 42.675212,
+      "n": 687,
+      "skill_vs_naive_pct": -29.557108
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 92.408872,
+      "rmse": 144.079084,
+      "bias": 47.847094,
+      "n": 687,
+      "skill_vs_naive_pct": -34.154913
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.12292,
+      "rmse": 146.652496,
+      "bias": 43.250534,
+      "n": 687,
+      "skill_vs_naive_pct": -35.191534
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 81.13246,
+      "rmse": 142.130593,
+      "bias": 26.162266,
+      "n": 687,
+      "skill_vs_naive_pct": -17.784341
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 88.815177,
+      "rmse": 143.453891,
+      "bias": 47.252189,
+      "n": 687,
+      "skill_vs_naive_pct": -28.937753
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 75.782167,
+      "rmse": 121.41705,
+      "bias": 19.70332,
+      "n": 687,
+      "skill_vs_naive_pct": -10.017033
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 55.64961,
+      "rmse": 93.798551,
+      "bias": 23.825997,
+      "n": 687,
+      "skill_vs_naive_pct": 19.210478
+     }
+    ],
+    "6": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 165.251673,
+      "rmse": 248.925513,
+      "bias": -112.771645,
+      "n": 677,
+      "skill_vs_naive_pct": -136.016048
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 70.017134,
+      "rmse": 129.912687,
+      "bias": 0.860739,
+      "n": 677,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 91.247976,
+      "rmse": 170.370481,
+      "bias": 0.643072,
+      "n": 677,
+      "skill_vs_naive_pct": -30.322352
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 72.29261,
+      "rmse": 116.791578,
+      "bias": 0.835022,
+      "n": 677,
+      "skill_vs_naive_pct": -3.249884
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.99375,
+      "rmse": 143.444334,
+      "bias": 8.722471,
+      "n": 677,
+      "skill_vs_naive_pct": -34.243926
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 97.354633,
+      "rmse": 144.870147,
+      "bias": 10.654221,
+      "n": 677,
+      "skill_vs_naive_pct": -39.044012
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.43476,
+      "rmse": 145.23281,
+      "bias": 24.359281,
+      "n": 677,
+      "skill_vs_naive_pct": -40.586672
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 94.032075,
+      "rmse": 145.537514,
+      "bias": 33.946279,
+      "n": 677,
+      "skill_vs_naive_pct": -34.298662
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 83.869454,
+      "rmse": 142.126448,
+      "bias": 25.286915,
+      "n": 677,
+      "skill_vs_naive_pct": -19.784186
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 92.209126,
+      "rmse": 139.96868,
+      "bias": 15.431143,
+      "n": 677,
+      "skill_vs_naive_pct": -31.695087
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 81.925,
+      "rmse": 128.515083,
+      "bias": 16.174972,
+      "n": 677,
+      "skill_vs_naive_pct": -17.007074
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 62.690866,
+      "rmse": 100.95229,
+      "bias": 19.580918,
+      "n": 677,
+      "skill_vs_naive_pct": 10.463536
+     }
+    ],
+    "12": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 160.811351,
+      "rmse": 247.856383,
+      "bias": -132.969655,
+      "n": 677,
+      "skill_vs_naive_pct": -129.674283
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 70.017134,
+      "rmse": 129.912687,
+      "bias": 0.860739,
+      "n": 677,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 91.247976,
+      "rmse": 170.370481,
+      "bias": 0.643072,
+      "n": 677,
+      "skill_vs_naive_pct": -30.322352
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 73.945908,
+      "rmse": 116.366231,
+      "bias": 2.291528,
+      "n": 677,
+      "skill_vs_naive_pct": -5.61116
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.146747,
+      "rmse": 141.426404,
+      "bias": 6.471487,
+      "n": 677,
+      "skill_vs_naive_pct": -30.177774
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.331973,
+      "rmse": 142.473275,
+      "bias": 12.296753,
+      "n": 677,
+      "skill_vs_naive_pct": -33.298761
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 95.03123,
+      "rmse": 143.471818,
+      "bias": 27.418913,
+      "n": 677,
+      "skill_vs_naive_pct": -35.725678
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.025331,
+      "rmse": 145.007186,
+      "bias": 33.603847,
+      "n": 677,
+      "skill_vs_naive_pct": -32.860808
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 83.972519,
+      "rmse": 142.27534,
+      "bias": 25.623975,
+      "n": 677,
+      "skill_vs_naive_pct": -19.931385
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 89.613696,
+      "rmse": 138.528811,
+      "bias": 14.691035,
+      "n": 677,
+      "skill_vs_naive_pct": -27.988236
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 81.980398,
+      "rmse": 128.201692,
+      "bias": 15.717664,
+      "n": 677,
+      "skill_vs_naive_pct": -17.086194
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 62.852844,
+      "rmse": 101.20477,
+      "bias": 18.897729,
+      "n": 677,
+      "skill_vs_naive_pct": 10.232196
+     }
+    ],
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 70.096939,
+      "rmse": 129.654161,
+      "bias": 0.22386,
+      "n": 676,
+      "skill_vs_naive_pct": 0.027827
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 70.11645,
+      "rmse": 130.008694,
+      "bias": 0.866272,
+      "n": 676,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.533254,
+      "rmse": 169.059069,
+      "bias": 1.493728,
+      "n": 676,
+      "skill_vs_naive_pct": -29.118423
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 74.542961,
+      "rmse": 118.632908,
+      "bias": 3.214045,
+      "n": 676,
+      "skill_vs_naive_pct": -6.313086
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.335396,
+      "rmse": 146.728331,
+      "bias": 44.541472,
+      "n": 676,
+      "skill_vs_naive_pct": -28.836238
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.510474,
+      "rmse": 146.296403,
+      "bias": 40.852636,
+      "n": 676,
+      "skill_vs_naive_pct": -33.36453
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 95.400818,
+      "rmse": 146.958765,
+      "bias": 45.965856,
+      "n": 676,
+      "skill_vs_naive_pct": -36.060537
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.66373,
+      "rmse": 146.558232,
+      "bias": 40.832149,
+      "n": 676,
+      "skill_vs_naive_pct": -33.583104
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 84.634556,
+      "rmse": 142.806002,
+      "bias": 26.052126,
+      "n": 676,
+      "skill_vs_naive_pct": -20.705707
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 90.812853,
+      "rmse": 144.570559,
+      "bias": 44.861374,
+      "n": 676,
+      "skill_vs_naive_pct": -29.517187
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 79.66625,
+      "rmse": 124.45301,
+      "bias": 15.3636,
+      "n": 676,
+      "skill_vs_naive_pct": -13.619914
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 62.11576,
+      "rmse": 99.854093,
+      "bias": 20.008993,
+      "n": 676,
+      "skill_vs_naive_pct": 11.410574
+     }
+    ],
+    "48": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 81.231038,
+      "rmse": 146.742343,
+      "bias": 0.885046,
+      "n": 675,
+      "skill_vs_naive_pct": 0.396896
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 81.554726,
+      "rmse": 147.208222,
+      "bias": 1.533393,
+      "n": 675,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.263941,
+      "rmse": 168.859252,
+      "bias": 1.899378,
+      "n": 675,
+      "skill_vs_naive_pct": -10.678982
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 79.96949,
+      "rmse": 124.945794,
+      "bias": 0.031246,
+      "n": 675,
+      "skill_vs_naive_pct": 1.94377
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.821577,
+      "rmse": 147.466853,
+      "bias": 44.862635,
+      "n": 675,
+      "skill_vs_naive_pct": -11.362739
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.791745,
+      "rmse": 146.842772,
+      "bias": 41.185104,
+      "n": 675,
+      "skill_vs_naive_pct": -15.004672
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 95.807521,
+      "rmse": 147.592637,
+      "bias": 46.282486,
+      "n": 675,
+      "skill_vs_naive_pct": -17.476357
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.497298,
+      "rmse": 146.544051,
+      "bias": 41.123559,
+      "n": 675,
+      "skill_vs_naive_pct": -14.64363
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.438021,
+      "rmse": 143.845647,
+      "bias": 27.286427,
+      "n": 675,
+      "skill_vs_naive_pct": -4.761582
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 91.125513,
+      "rmse": 145.100392,
+      "bias": 45.20594,
+      "n": 675,
+      "skill_vs_naive_pct": -11.735416
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 80.390288,
+      "rmse": 125.275348,
+      "bias": 15.719037,
+      "n": 675,
+      "skill_vs_naive_pct": 1.427799
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 63.739298,
+      "rmse": 102.573684,
+      "bias": 20.318495,
+      "n": 675,
+      "skill_vs_naive_pct": 21.844752
+     }
+    ],
+    "72": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 88.867175,
+      "rmse": 159.99315,
+      "bias": 1.028443,
+      "n": 674,
+      "skill_vs_naive_pct": 0.392209
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.217092,
+      "rmse": 160.4438,
+      "bias": 1.683798,
+      "n": 674,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.682137,
+      "rmse": 167.959772,
+      "bias": 1.186469,
+      "n": 674,
+      "skill_vs_naive_pct": -0.52125
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 81.365466,
+      "rmse": 128.879045,
+      "bias": -0.80396,
+      "n": 674,
+      "skill_vs_naive_pct": 8.800586
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.035587,
+      "rmse": 147.968256,
+      "bias": 44.538207,
+      "n": 674,
+      "skill_vs_naive_pct": -2.038281
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 94.030413,
+      "rmse": 147.301006,
+      "bias": 40.874755,
+      "n": 674,
+      "skill_vs_naive_pct": -5.395066
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 96.035422,
+      "rmse": 148.076004,
+      "bias": 45.953394,
+      "n": 674,
+      "skill_vs_naive_pct": -7.642404
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.197326,
+      "rmse": 146.310668,
+      "bias": 40.759275,
+      "n": 674,
+      "skill_vs_naive_pct": -4.461291
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.86408,
+      "rmse": 144.668877,
+      "bias": 27.740712,
+      "n": 674,
+      "skill_vs_naive_pct": 3.758262
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 91.325355,
+      "rmse": 145.514334,
+      "bias": 44.932928,
+      "n": 674,
+      "skill_vs_naive_pct": -2.363071
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 80.709448,
+      "rmse": 125.96399,
+      "bias": 15.535173,
+      "n": 674,
+      "skill_vs_naive_pct": 9.53589
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 64.846585,
+      "rmse": 104.970065,
+      "bias": 20.274864,
+      "n": 674,
+      "skill_vs_naive_pct": 27.315962
+     }
+    ],
+    "168": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 88.507157,
+      "rmse": 167.593958,
+      "bias": -0.309913,
+      "n": 670,
+      "skill_vs_naive_pct": 0.643732
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.080597,
+      "rmse": 167.763764,
+      "bias": 0.380418,
+      "n": 670,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.080597,
+      "rmse": 167.763764,
+      "bias": 0.380418,
+      "n": 670,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 83.787883,
+      "rmse": 135.912058,
+      "bias": -2.860426,
+      "n": 670,
+      "skill_vs_naive_pct": 5.94149
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.500237,
+      "rmse": 147.420714,
+      "bias": 43.301963,
+      "n": 670,
+      "skill_vs_naive_pct": -1.593658
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.438907,
+      "rmse": 146.639638,
+      "bias": 39.702018,
+      "n": 670,
+      "skill_vs_naive_pct": -4.892547
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 95.258588,
+      "rmse": 147.377618,
+      "bias": 44.704056,
+      "n": 670,
+      "skill_vs_naive_pct": -6.935282
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 92.32949,
+      "rmse": 145.17996,
+      "bias": 39.445543,
+      "n": 670,
+      "skill_vs_naive_pct": -3.647138
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.365643,
+      "rmse": 144.048083,
+      "bias": 28.920159,
+      "n": 670,
+      "skill_vs_naive_pct": 4.170329
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 90.787967,
+      "rmse": 145.027367,
+      "bias": 43.8589,
+      "n": 670,
+      "skill_vs_naive_pct": -1.916658
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 80.479731,
+      "rmse": 126.224631,
+      "bias": 14.783753,
+      "n": 670,
+      "skill_vs_naive_pct": 9.65515
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 66.217959,
+      "rmse": 109.931247,
+      "bias": 19.691414,
+      "n": 670,
+      "skill_vs_naive_pct": 25.665116
+     }
+    ]
+   },
+   "unseen": {
+    "1": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 28.13637,
+      "rmse": 57.041381,
+      "bias": -3.859607,
+      "n": 618,
+      "skill_vs_naive_pct": 59.149922
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 68.877152,
+      "rmse": 137.185518,
+      "bias": -1.272492,
+      "n": 618,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 83.226408,
+      "rmse": 153.123806,
+      "bias": -3.422654,
+      "n": 618,
+      "skill_vs_naive_pct": -20.833114
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 34.456644,
+      "rmse": 57.304657,
+      "bias": 0.114712,
+      "n": 618,
+      "skill_vs_naive_pct": 49.973767
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 68.76183,
+      "rmse": 121.460763,
+      "bias": 43.024166,
+      "n": 618,
+      "skill_vs_naive_pct": 0.167431
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 68.319057,
+      "rmse": 117.67948,
+      "bias": 38.931906,
+      "n": 618,
+      "skill_vs_naive_pct": 0.810276
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 72.388429,
+      "rmse": 118.902625,
+      "bias": 44.066429,
+      "n": 618,
+      "skill_vs_naive_pct": -5.097883
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 74.88521,
+      "rmse": 122.378405,
+      "bias": 39.340379,
+      "n": 618,
+      "skill_vs_naive_pct": -8.722861
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 67.03738,
+      "rmse": 115.930263,
+      "bias": 16.023557,
+      "n": 618,
+      "skill_vs_naive_pct": 2.671092
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 67.959325,
+      "rmse": 116.517079,
+      "bias": 42.145015,
+      "n": 618,
+      "skill_vs_naive_pct": 1.332556
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 53.57034,
+      "rmse": 86.994901,
+      "bias": 12.965869,
+      "n": 618,
+      "skill_vs_naive_pct": 22.223352
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 36.569137,
+      "rmse": 58.002384,
+      "bias": 11.519509,
+      "n": 618,
+      "skill_vs_naive_pct": 46.906723
+     }
+    ],
+    "6": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 134.985006,
+      "rmse": 211.368215,
+      "bias": -69.712967,
+      "n": 605,
+      "skill_vs_naive_pct": -75.341523
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 76.98405,
+      "rmse": 151.769501,
+      "bias": -1.342413,
+      "n": 605,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.668678,
+      "rmse": 164.56655,
+      "bias": -3.043174,
+      "n": 605,
+      "skill_vs_naive_pct": -17.775926
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 69.296749,
+      "rmse": 115.792482,
+      "bias": 0.036082,
+      "n": 605,
+      "skill_vs_naive_pct": 9.985577
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 80.80578,
+      "rmse": 126.930287,
+      "bias": 13.843206,
+      "n": 605,
+      "skill_vs_naive_pct": -4.964314
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 84.447706,
+      "rmse": 128.063279,
+      "bias": 16.128815,
+      "n": 605,
+      "skill_vs_naive_pct": -9.695068
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 84.915668,
+      "rmse": 129.702859,
+      "bias": 28.999043,
+      "n": 605,
+      "skill_vs_naive_pct": -10.302936
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 81.04235,
+      "rmse": 132.05179,
+      "bias": 37.749029,
+      "n": 605,
+      "skill_vs_naive_pct": -5.271611
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 73.830969,
+      "rmse": 127.512124,
+      "bias": 21.721836,
+      "n": 605,
+      "skill_vs_naive_pct": 4.095759
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 76.182073,
+      "rmse": 120.695756,
+      "bias": 19.152079,
+      "n": 605,
+      "skill_vs_naive_pct": 1.041745
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 63.818099,
+      "rmse": 102.699161,
+      "bias": 15.352087,
+      "n": 605,
+      "skill_vs_naive_pct": 17.102181
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 46.18194,
+      "rmse": 73.036858,
+      "bias": 12.465607,
+      "n": 605,
+      "skill_vs_naive_pct": 40.011029
+     }
+    ],
+    "12": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 133.264648,
+      "rmse": 211.136302,
+      "bias": -86.332887,
+      "n": 605,
+      "skill_vs_naive_pct": -73.106828
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 76.98405,
+      "rmse": 151.769501,
+      "bias": -1.342413,
+      "n": 605,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.668678,
+      "rmse": 164.56655,
+      "bias": -3.043174,
+      "n": 605,
+      "skill_vs_naive_pct": -17.775926
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 69.044322,
+      "rmse": 114.100536,
+      "bias": 0.825152,
+      "n": 605,
+      "skill_vs_naive_pct": 10.313472
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 77.474416,
+      "rmse": 125.496204,
+      "bias": 10.906178,
+      "n": 605,
+      "skill_vs_naive_pct": -0.636971
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.320227,
+      "rmse": 126.401356,
+      "bias": 17.119018,
+      "n": 605,
+      "skill_vs_naive_pct": -3.034625
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 80.597342,
+      "rmse": 129.147696,
+      "bias": 31.885549,
+      "n": 605,
+      "skill_vs_naive_pct": -4.693559
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.997345,
+      "rmse": 131.590252,
+      "bias": 37.230771,
+      "n": 605,
+      "skill_vs_naive_pct": -3.914181
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 73.782808,
+      "rmse": 127.557211,
+      "bias": 22.11135,
+      "n": 605,
+      "skill_vs_naive_pct": 4.158319
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 72.948075,
+      "rmse": 119.776066,
+      "bias": 17.841616,
+      "n": 605,
+      "skill_vs_naive_pct": 5.242613
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 63.925893,
+      "rmse": 102.643346,
+      "bias": 15.181042,
+      "n": 605,
+      "skill_vs_naive_pct": 16.96216
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 46.345084,
+      "rmse": 72.716354,
+      "bias": 11.483484,
+      "n": 605,
+      "skill_vs_naive_pct": 39.79911
+     }
+    ],
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 76.242061,
+      "rmse": 149.401585,
+      "bias": -1.265179,
+      "n": 604,
+      "skill_vs_naive_pct": -0.279375
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 76.029653,
+      "rmse": 149.54996,
+      "bias": -0.262781,
+      "n": 604,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.722103,
+      "rmse": 164.685582,
+      "bias": -2.951523,
+      "n": 604,
+      "skill_vs_naive_pct": -19.324632
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 71.840873,
+      "rmse": 118.282038,
+      "bias": 0.31936,
+      "n": 604,
+      "skill_vs_naive_pct": 5.509403
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 76.582789,
+      "rmse": 135.980183,
+      "bias": 47.81626,
+      "n": 604,
+      "skill_vs_naive_pct": -0.727527
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.190999,
+      "rmse": 133.160955,
+      "bias": 44.659722,
+      "n": 604,
+      "skill_vs_naive_pct": -4.158043
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 81.768651,
+      "rmse": 135.066137,
+      "bias": 49.416429,
+      "n": 604,
+      "skill_vs_naive_pct": -7.548367
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 80.447695,
+      "rmse": 133.811989,
+      "bias": 43.991808,
+      "n": 604,
+      "skill_vs_naive_pct": -5.810945
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 73.969213,
+      "rmse": 127.460228,
+      "bias": 22.677183,
+      "n": 604,
+      "skill_vs_naive_pct": 2.710048
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 75.793315,
+      "rmse": 129.869891,
+      "bias": 47.170413,
+      "n": 604,
+      "skill_vs_naive_pct": 0.310849
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 62.354407,
+      "rmse": 100.042436,
+      "bias": 14.435454,
+      "n": 604,
+      "skill_vs_naive_pct": 17.986727
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 46.358702,
+      "rmse": 72.806533,
+      "bias": 11.746579,
+      "n": 604,
+      "skill_vs_naive_pct": 39.025498
+     }
+    ],
+    "48": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 84.250503,
+      "rmse": 159.815094,
+      "bias": -1.846797,
+      "n": 603,
+      "skill_vs_naive_pct": -0.036277
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 84.219951,
+      "rmse": 159.916108,
+      "bias": -0.929751,
+      "n": 603,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.97471,
+      "rmse": 165.092533,
+      "bias": -3.119071,
+      "n": 603,
+      "skill_vs_naive_pct": -8.020379
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 76.379747,
+      "rmse": 122.773841,
+      "bias": -2.150181,
+      "n": 603,
+      "skill_vs_naive_pct": 9.3092
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 76.516701,
+      "rmse": 136.174235,
+      "bias": 47.264235,
+      "n": 603,
+      "skill_vs_naive_pct": 9.146586
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.17923,
+      "rmse": 133.242589,
+      "bias": 44.116466,
+      "n": 603,
+      "skill_vs_naive_pct": 5.985186
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 81.546095,
+      "rmse": 135.18464,
+      "bias": 48.866738,
+      "n": 603,
+      "skill_vs_naive_pct": 3.174849
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.974691,
+      "rmse": 133.171355,
+      "bias": 43.448331,
+      "n": 603,
+      "skill_vs_naive_pct": 5.040682
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 73.480055,
+      "rmse": 127.116295,
+      "bias": 23.054155,
+      "n": 603,
+      "skill_vs_naive_pct": 12.7522
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 75.718675,
+      "rmse": 129.970016,
+      "bias": 46.699046,
+      "n": 603,
+      "skill_vs_naive_pct": 10.094136
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 62.738445,
+      "rmse": 100.592685,
+      "bias": 14.132435,
+      "n": 603,
+      "skill_vs_naive_pct": 25.506433
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 47.055677,
+      "rmse": 73.768271,
+      "bias": 11.66777,
+      "n": 603,
+      "skill_vs_naive_pct": 44.127637
+     }
+    ],
+    "72": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 86.526177,
+      "rmse": 162.165346,
+      "bias": -3.272466,
+      "n": 602,
+      "skill_vs_naive_pct": -0.025422
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 86.504186,
+      "rmse": 162.229737,
+      "bias": -2.479734,
+      "n": 602,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.540051,
+      "rmse": 164.770811,
+      "bias": -3.775415,
+      "n": 602,
+      "skill_vs_naive_pct": -4.665513
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 75.819499,
+      "rmse": 122.061683,
+      "bias": -2.38922,
+      "n": 602,
+      "skill_vs_naive_pct": 12.351642
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 76.175633,
+      "rmse": 135.487544,
+      "bias": 46.363612,
+      "n": 602,
+      "skill_vs_naive_pct": 11.939946
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 78.917063,
+      "rmse": 132.74872,
+      "bias": 43.237279,
+      "n": 602,
+      "skill_vs_naive_pct": 8.770816
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 81.356247,
+      "rmse": 134.403065,
+      "bias": 47.96976,
+      "n": 602,
+      "skill_vs_naive_pct": 5.951086
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.405569,
+      "rmse": 132.254947,
+      "bias": 42.579798,
+      "n": 602,
+      "skill_vs_naive_pct": 8.206096
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 73.246804,
+      "rmse": 126.949661,
+      "bias": 22.949009,
+      "n": 602,
+      "skill_vs_naive_pct": 15.325712
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 75.350807,
+      "rmse": 129.45953,
+      "bias": 45.879067,
+      "n": 602,
+      "skill_vs_naive_pct": 12.893456
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 62.695463,
+      "rmse": 100.757811,
+      "bias": 13.479136,
+      "n": 602,
+      "skill_vs_naive_pct": 27.523203
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 48.305028,
+      "rmse": 75.082859,
+      "bias": 11.179343,
+      "n": 602,
+      "skill_vs_naive_pct": 44.15874
+     }
+    ],
+    "168": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.859649,
+      "rmse": 163.738136,
+      "bias": -5.020653,
+      "n": 601,
+      "skill_vs_naive_pct": 0.238408
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.074393,
+      "rmse": 163.69147,
+      "bias": -4.550815,
+      "n": 601,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.074393,
+      "rmse": 163.69147,
+      "bias": -4.550815,
+      "n": 601,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 78.830834,
+      "rmse": 125.787302,
+      "bias": -5.441618,
+      "n": 601,
+      "skill_vs_naive_pct": 12.482526
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 74.651974,
+      "rmse": 132.474135,
+      "bias": 44.136981,
+      "n": 601,
+      "skill_vs_naive_pct": 17.121869
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 77.077921,
+      "rmse": 129.652541,
+      "bias": 41.088651,
+      "n": 601,
+      "skill_vs_naive_pct": 14.428599
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 79.628044,
+      "rmse": 131.375148,
+      "bias": 45.763676,
+      "n": 601,
+      "skill_vs_naive_pct": 11.597468
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 77.317498,
+      "rmse": 128.96324,
+      "bias": 40.34646,
+      "n": 601,
+      "skill_vs_naive_pct": 14.162621
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 72.36803,
+      "rmse": 125.721653,
+      "bias": 23.302291,
+      "n": 601,
+      "skill_vs_naive_pct": 19.657488
+     },
+     {
+      "model": "LSTM with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 73.837685,
+      "rmse": 126.793677,
+      "bias": 43.937662,
+      "n": 601,
+      "skill_vs_naive_pct": 18.025887
+     },
+     {
+      "model": "GRU with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 61.424718,
+      "rmse": 98.741703,
+      "bias": 12.258189,
+      "n": 601,
+      "skill_vs_naive_pct": 31.806681
+     },
+     {
+      "model": "Temporal transformer (small) with future weather",
+      "group": "deep learning",
+      "weather": "observed future weather (oracle, not a forecast)",
+      "mae": 47.478106,
+      "rmse": 74.06622,
+      "bias": 10.838694,
+      "n": 601,
+      "skill_vs_naive_pct": 47.290118
+     }
+    ]
+   }
+  },
+  "origins": {
+   "test": {
+    "1": {
+     "origins": 1460,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2023-01-01T02:00:00+00:00",
+     "last_target": "2023-01-01T02:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 687,
+     "targets_scored": 687
+    },
+    "6": {
+     "origins": 1460,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2023-01-01T02:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 4174,
+     "targets_scored": 4174
+    },
+    "12": {
+     "origins": 1459,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-31T20:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 8348,
+     "targets_scored": 8348
+    },
+    "24": {
+     "origins": 1457,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-31T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 16672,
+     "targets_scored": 16672
+    },
+    "48": {
+     "origins": 1453,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-30T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 33280,
+     "targets_scored": 33280
+    },
+    "72": {
+     "origins": 1449,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-29T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 49823,
+     "targets_scored": 49823
+    },
+    "168": {
+     "origins": 1433,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-25T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 115315,
+     "targets_scored": 115315
+    }
+   },
+   "unseen": {
+    "1": {
+     "origins": 1216,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-11-01T02:00:00+00:00",
+     "last_target": "2023-11-01T02:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 624,
+     "targets_scored": 618
+    },
+    "6": {
+     "origins": 1215,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-31T20:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 3624,
+     "targets_scored": 3596
+    },
+    "12": {
+     "origins": 1214,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-31T14:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 7243,
+     "targets_scored": 7187
+    },
+    "24": {
+     "origins": 1212,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-31T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 14459,
+     "targets_scored": 14347
+    },
+    "48": {
+     "origins": 1208,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-30T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 28846,
+     "targets_scored": 28622
+    },
+    "72": {
+     "origins": 1204,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-29T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 43160,
+     "targets_scored": 42824
+    },
+    "168": {
+     "origins": 1188,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-25T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 99656,
+     "targets_scored": 98928
+    }
+   }
+  },
+  "daylight_only": true,
+  "nrmse_denominator_kw": 706.0,
+  "seeds": [
+   20240611
+  ],
+  "window_definition": "window h: mean error over all leads 1 to h. exact h: error at lead h only.",
+  "training_curves": {
+   "LSTM": [
+    {
+     "epoch": 1,
+     "train": 0.12316,
+     "validation": 0.038272
+    },
+    {
+     "epoch": 2,
+     "train": 0.034818,
+     "validation": 0.033913
+    },
+    {
+     "epoch": 3,
+     "train": 0.029425,
+     "validation": 0.022561
+    },
+    {
+     "epoch": 4,
+     "train": 0.028111,
+     "validation": 0.025369
+    },
+    {
+     "epoch": 5,
+     "train": 0.027795,
+     "validation": 0.023162
+    },
+    {
+     "epoch": 6,
+     "train": 0.027519,
+     "validation": 0.023439
+    },
+    {
+     "epoch": 7,
+     "train": 0.027641,
+     "validation": 0.023735
+    }
+   ],
+   "GRU": [
+    {
+     "epoch": 1,
+     "train": 0.116824,
+     "validation": 0.036208
+    },
+    {
+     "epoch": 2,
+     "train": 0.036138,
+     "validation": 0.036329
+    },
+    {
+     "epoch": 3,
+     "train": 0.029858,
+     "validation": 0.022245
+    },
+    {
+     "epoch": 4,
+     "train": 0.028164,
+     "validation": 0.025529
+    },
+    {
+     "epoch": 5,
+     "train": 0.02782,
+     "validation": 0.023142
+    },
+    {
+     "epoch": 6,
+     "train": 0.027555,
+     "validation": 0.023283
+    },
+    {
+     "epoch": 7,
+     "train": 0.027661,
+     "validation": 0.023833
+    }
+   ],
+   "Temporal convolution": [
+    {
+     "epoch": 1,
+     "train": 0.059366,
+     "validation": 0.02235
+    },
+    {
+     "epoch": 2,
+     "train": 0.029603,
+     "validation": 0.022725
+    },
+    {
+     "epoch": 3,
+     "train": 0.028134,
+     "validation": 0.022883
+    },
+    {
+     "epoch": 4,
+     "train": 0.027573,
+     "validation": 0.022802
+    },
+    {
+     "epoch": 5,
+     "train": 0.027413,
+     "validation": 0.023639
+    }
+   ],
+   "Temporal transformer (small)": [
+    {
+     "epoch": 1,
+     "train": 0.05353,
+     "validation": 0.022104
+    },
+    {
+     "epoch": 2,
+     "train": 0.028937,
+     "validation": 0.022723
+    },
+    {
+     "epoch": 3,
+     "train": 0.028289,
+     "validation": 0.023074
+    },
+    {
+     "epoch": 4,
+     "train": 0.027853,
+     "validation": 0.023558
+    },
+    {
+     "epoch": 5,
+     "train": 0.027681,
+     "validation": 0.024158
+    }
+   ],
+   "Temporal Fusion Transformer": [
+    {
+     "epoch": 1,
+     "train": 0.130496,
+     "validation": 0.106758
+    },
+    {
+     "epoch": 2,
+     "train": 0.113636,
+     "validation": 0.105417
+    },
+    {
+     "epoch": 3,
+     "train": 0.10858,
+     "validation": 0.09584
+    },
+    {
+     "epoch": 4,
+     "train": 0.10364,
+     "validation": 0.092693
+    },
+    {
+     "epoch": 5,
+     "train": 0.102199,
+     "validation": 0.089859
+    },
+    {
+     "epoch": 6,
+     "train": 0.101351,
+     "validation": 0.088603
+    }
+   ],
+   "LSTM with future weather": [
+    {
+     "epoch": 1,
+     "train": 0.17505,
+     "validation": 0.04518
+    },
+    {
+     "epoch": 2,
+     "train": 0.036418,
+     "validation": 0.034212
+    },
+    {
+     "epoch": 3,
+     "train": 0.027208,
+     "validation": 0.020459
+    },
+    {
+     "epoch": 4,
+     "train": 0.025304,
+     "validation": 0.023127
+    },
+    {
+     "epoch": 5,
+     "train": 0.024627,
+     "validation": 0.02068
+    },
+    {
+     "epoch": 6,
+     "train": 0.024005,
+     "validation": 0.020631
+    },
+    {
+     "epoch": 7,
+     "train": 0.023674,
+     "validation": 0.020599
+    }
+   ],
+   "GRU with future weather": [
+    {
+     "epoch": 1,
+     "train": 0.115124,
+     "validation": 0.032619
+    },
+    {
+     "epoch": 2,
+     "train": 0.03346,
+     "validation": 0.033475
+    },
+    {
+     "epoch": 3,
+     "train": 0.026438,
+     "validation": 0.020292
+    },
+    {
+     "epoch": 4,
+     "train": 0.024323,
+     "validation": 0.022715
+    },
+    {
+     "epoch": 5,
+     "train": 0.023539,
+     "validation": 0.020061
+    },
+    {
+     "epoch": 6,
+     "train": 0.022878,
+     "validation": 0.020169
+    },
+    {
+     "epoch": 7,
+     "train": 0.022464,
+     "validation": 0.019928
+    },
+    {
+     "epoch": 8,
+     "train": 0.02187,
+     "validation": 0.018954
+    },
+    {
+     "epoch": 9,
+     "train": 0.021285,
+     "validation": 0.01874
+    },
+    {
+     "epoch": 10,
+     "train": 0.020594,
+     "validation": 0.018394
+    },
+    {
+     "epoch": 11,
+     "train": 0.019847,
+     "validation": 0.01752
+    },
+    {
+     "epoch": 12,
+     "train": 0.01918,
+     "validation": 0.017067
+    }
+   ],
+   "Temporal transformer (small) with future weather": [
+    {
+     "epoch": 1,
+     "train": 0.041641,
+     "validation": 0.031155
+    },
+    {
+     "epoch": 2,
+     "train": 0.027928,
+     "validation": 0.022006
+    },
+    {
+     "epoch": 3,
+     "train": 0.025726,
+     "validation": 0.020319
+    },
+    {
+     "epoch": 4,
+     "train": 0.023958,
+     "validation": 0.020548
+    },
+    {
+     "epoch": 5,
+     "train": 0.022373,
+     "validation": 0.019009
+    },
+    {
+     "epoch": 6,
+     "train": 0.020432,
+     "validation": 0.016775
+    },
+    {
+     "epoch": 7,
+     "train": 0.01847,
+     "validation": 0.01516
+    },
+    {
+     "epoch": 8,
+     "train": 0.016781,
+     "validation": 0.014228
+    },
+    {
+     "epoch": 9,
+     "train": 0.015324,
+     "validation": 0.013573
+    },
+    {
+     "epoch": 10,
+     "train": 0.013654,
+     "validation": 0.013612
+    },
+    {
+     "epoch": 11,
+     "train": 0.012514,
+     "validation": 0.012656
+    },
+    {
+     "epoch": 12,
+     "train": 0.011911,
+     "validation": 0.011526
+    }
+   ]
+  },
+  "tft_interval": {
+   "test": {
+    "nominal_pct": 80,
+    "coverage_pct": 67.820298,
+    "mean_width_kw": 247.207413
+   },
+   "unseen": {
+    "nominal_pct": 80,
+    "coverage_pct": 78.656892,
+    "mean_width_kw": 260.281067
+   }
+  },
+  "note": "Rows marked as oracle were given weather that nobody could have known in advance. They show the most a perfect weather forecast could add. Past satellite values are assumed to be available at once; the real archive arrives later."
+ },
+ "manifest": {
+  "experiment_id": "E13",
+  "experiment_name": "Forecasts for seven horizons",
+  "run_id": "20261230T120555Z-9494d78e",
+  "created_at_utc": "2026-12-30T12:05:55+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E13",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "9494d78eb84faba70c149266b0765adf66a19c2893aea1a4e1ab938b28c0720f",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 152.7,
+  "result_sha256": "630d75fff0379c0b136a8cd7549646699bac9803b054d25cf1c7d37d8b1722cc",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "03c4ad631b1b87bae70b99e53457cd4753d1c3413d828839bf813f2c3d972adf",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "06904aed5267dc2b2893cb4ce8efda363379455ff832d6f31a8e20acfd88d101"
+  },
+  "experiment_code_hash": "7ce0ad0de38ec5ddc4a2aae2f7d58327894e786e9c5d910b037e97230b0b38d1",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+.venv/
+var/
+.cache/
+.env
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+artifacts/
+docker/certs/*.crt

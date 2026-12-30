@@ -1,0 +1,405 @@
+{
+ "test_period": [
+  "2022-01-01",
+  "2023-01-01"
+ ],
+ "all_daylight": {
+  "physics": {
+   "n": 8859,
+   "mae_kw": 67.6897809647286,
+   "rmse_kw": 117.53437972352123,
+   "bias_kw": 48.27177290975751,
+   "mean_measured_kw": 311.00213850615194,
+   "coverage_pct": 84.50163675358394,
+   "mean_band_width_kw": 173.33370435691657
+  },
+  "ml": {
+   "n": 8859,
+   "mae_kw": 60.373493922412585,
+   "rmse_kw": 105.50653326651232,
+   "bias_kw": 16.74673221469948,
+   "mean_measured_kw": 311.00213850615194,
+   "coverage_pct": 86.02551077999775,
+   "mean_band_width_kw": 187.4621369953873
+  }
+ },
+ "excluding_labelled_outage": {
+  "physics": {
+   "n": 8455,
+   "mae_kw": 53.950362753773014,
+   "rmse_kw": 75.21238310164986,
+   "bias_kw": 33.67947741700746,
+   "mean_measured_kw": 324.39680485251324,
+   "coverage_pct": 87.72324068598462,
+   "mean_band_width_kw": 173.100575892415
+  },
+  "ml": {
+   "n": 8455,
+   "mae_kw": 48.03210204285093,
+   "rmse_kw": 67.13497662621668,
+   "bias_kw": 2.5456946457751206,
+   "mean_measured_kw": 324.39680485251324,
+   "coverage_pct": 89.41454760496748,
+   "mean_band_width_kw": 187.03976893878752
+  }
+ },
+ "by_quarter": {
+  "Q1": {
+   "physics": {
+    "n": 1538,
+    "mae_kw": 46.065920360499724,
+    "rmse_kw": 68.69499742858599,
+    "bias_kw": 11.80629403333749,
+    "mean_measured_kw": 362.49591671261373,
+    "coverage_pct": 86.34590377113133,
+    "mean_band_width_kw": 183.5928608494634
+   },
+   "ml": {
+    "n": 1538,
+    "mae_kw": 45.95828623839462,
+    "rmse_kw": 68.29212690181896,
+    "bias_kw": -16.05282974317307,
+    "mean_measured_kw": 362.49591671261373,
+    "coverage_pct": 89.66189856957088,
+    "mean_band_width_kw": 196.21744986790387
+   }
+  },
+  "Q2": {
+   "physics": {
+    "n": 2559,
+    "mae_kw": 56.74574679446962,
+    "rmse_kw": 76.7652393604852,
+    "bias_kw": 40.97584299273347,
+    "mean_measured_kw": 323.2797185767878,
+    "coverage_pct": 86.04923798358733,
+    "mean_band_width_kw": 167.07280923315932
+   },
+   "ml": {
+    "n": 2559,
+    "mae_kw": 50.86289740554466,
+    "rmse_kw": 70.78871676199198,
+    "bias_kw": 10.009064447663375,
+    "mean_measured_kw": 323.2797185767878,
+    "coverage_pct": 86.55724892536148,
+    "mean_band_width_kw": 187.74266110265046
+   }
+  },
+  "Q3": {
+   "physics": {
+    "n": 2482,
+    "mae_kw": 55.992534931109944,
+    "rmse_kw": 75.23087253067675,
+    "bias_kw": 46.325936501955916,
+    "mean_measured_kw": 317.0401288517325,
+    "coverage_pct": 90.81385979049153,
+    "mean_band_width_kw": 168.52049819025592
+   },
+   "ml": {
+    "n": 2482,
+    "mae_kw": 46.33068715828472,
+    "rmse_kw": 60.33429562802261,
+    "bias_kw": 15.881256300569065,
+    "mean_measured_kw": 317.0401288517325,
+    "coverage_pct": 92.50604351329574,
+    "mean_band_width_kw": 182.11337445050353
+   }
+  },
+  "Q4": {
+   "physics": {
+    "n": 1876,
+    "mae_kw": 53.89930374341131,
+    "rmse_kw": 78.10390557868311,
+    "bias_kw": 24.927369254405924,
+    "mean_measured_kw": 304.4189048379531,
+    "coverage_pct": 87.04690831556503,
+    "mean_band_width_kw": 178.78057241365906
+   },
+   "ml": {
+    "n": 1876,
+    "mae_kw": 48.12188622068348,
+    "rmse_kw": 69.55664164381022,
+    "bias_kw": -10.030582987502223,
+    "mean_measured_kw": 304.4189048379531,
+    "coverage_pct": 89.01918976545842,
+    "mean_band_width_kw": 185.07459665926447
+   }
+  }
+ },
+ "observed_alert_frequency": {
+  "fixed_pct": {
+   "events": 253,
+   "days_with_alert": 244,
+   "alert_days_per_100": 66.84931506849315
+  },
+  "physics_band": {
+   "events": 30,
+   "days_with_alert": 41,
+   "alert_days_per_100": 11.232876712328768
+  },
+  "ml_band": {
+   "events": 46,
+   "days_with_alert": 59,
+   "alert_days_per_100": 16.164383561643834
+  }
+ },
+ "injection": {
+  "healthy_days_available": 244,
+  "days_tested": 80,
+  "window": "10:00-16:00 local",
+  "selection_seed": 20240611,
+  "cases": {
+   "reduction_30pct": {
+    "fixed_pct": {
+     "flagged_pct": 98.75,
+     "median_delay_min": 90.0
+    },
+    "physics_band": {
+     "flagged_pct": 88.75,
+     "median_delay_min": 120.0
+    },
+    "ml_band": {
+     "flagged_pct": 85.0,
+     "median_delay_min": 105.0
+    }
+   },
+   "complete_outage": {
+    "fixed_pct": {
+     "flagged_pct": 100.0,
+     "median_delay_min": 90.0
+    },
+    "physics_band": {
+     "flagged_pct": 100.0,
+     "median_delay_min": 90.0
+    },
+    "ml_band": {
+     "flagged_pct": 100.0,
+     "median_delay_min": 90.0
+    }
+   },
+   "missing_readings": {
+    "fixed_pct": {
+     "flagged_pct": 0.0,
+     "median_delay_min": null
+    },
+    "physics_band": {
+     "flagged_pct": 0.0,
+     "median_delay_min": null
+    },
+    "ml_band": {
+     "flagged_pct": 0.0,
+     "median_delay_min": null
+    },
+    "reported_as_sensor_gap_pct": 100.0
+   }
+  },
+  "alerts_before_injection_pct": {
+   "fixed_pct": 60.0,
+   "physics_band": 2.5,
+   "ml_band": 6.25
+  }
+ },
+ "detection_by_loss_pct": {
+  "10": 2.5,
+  "20": 31.25,
+  "30": 85.0,
+  "40": 91.25,
+  "50": 93.75
+ },
+ "labelled_outages": [
+  {
+   "start": "2022-02-18",
+   "end": "2022-03-07",
+   "label": "sustained_zero_output",
+   "basis": "Meter reads zero and all 24 inverter AC channels read zero on every checked full day.",
+   "rules": {
+    "fixed_pct": {
+     "detected": true,
+     "first_confirmed": "2022-02-18 14:30:00-08:00"
+    },
+    "physics_band": {
+     "detected": true,
+     "first_confirmed": "2022-02-18 15:00:00-08:00"
+    },
+    "ml_band": {
+     "detected": true,
+     "first_confirmed": "2022-02-18 14:30:00-08:00"
+    }
+   }
+  }
+ ],
+ "observed_alert_frequency_outside_labels": {
+  "fixed_pct": {
+   "events": 252,
+   "days_with_alert": 226,
+   "alert_days_per_100": 65.12968299711815
+  },
+  "physics_band": {
+   "events": 29,
+   "days_with_alert": 23,
+   "alert_days_per_100": 6.628242074927954
+  },
+  "ml_band": {
+   "events": 45,
+   "days_with_alert": 41,
+   "alert_days_per_100": 11.815561959654179
+  }
+ },
+ "split": {
+  "train_start": "2019-01-01",
+  "train_end": "2021-01-01",
+  "val_end": "2021-07-01",
+  "cal_end": "2022-01-01",
+  "test_end": "2023-01-01"
+ },
+ "seed": 20240611,
+ "features": [
+  "ghi",
+  "dni",
+  "dhi",
+  "poa_global",
+  "temp_air",
+  "wind_speed",
+  "elevation",
+  "sun_azimuth",
+  "physics_kw",
+  "doy_sin",
+  "doy_cos",
+  "hour_sin",
+  "hour_cos"
+ ],
+ "sklearn": "1.10.0",
+ "exclusions": {
+  "train": {
+   "daylight_intervals": 17751,
+   "not_comparable": 0,
+   "daytime_zero_output": 297,
+   "days_below_half_of_physics": 14,
+   "intervals_on_those_days": 225,
+   "used": 17344
+  },
+  "calibration": {
+   "daylight_intervals": 4358,
+   "not_comparable": 58,
+   "daytime_zero_output": 75,
+   "days_below_half_of_physics": 5,
+   "intervals_on_those_days": 76,
+   "used": 4150
+  }
+ },
+ "window_error": {
+  "physics": {
+   "1": [
+    0.668603793483468,
+    1.1364324890654842
+   ],
+   "3": [
+    0.7449360567350836,
+    1.0664078465875961
+   ],
+   "7": [
+    0.7705742278405027,
+    1.050434269783938
+   ],
+   "14": [
+    0.7945971318858953,
+    1.049619230412124
+   ],
+   "30": [
+    0.8041344248021577,
+    1.005158880294404
+   ],
+   "60": [
+    0.8301705161906369,
+    0.9394579883832462
+   ]
+  },
+  "ml": {
+   "1": [
+    0.7320522126488356,
+    1.2884670185894747
+   ],
+   "3": [
+    0.8073742237030579,
+    1.2200461073349016
+   ],
+   "7": [
+    0.821804655686442,
+    1.2177364687977763
+   ],
+   "14": [
+    0.825150961382673,
+    1.2183462542402281
+   ],
+   "30": [
+    0.8557504478787956,
+    1.1493948828139402
+   ],
+   "60": [
+    0.9120118140935278,
+    1.0389524442013658
+   ]
+  }
+ },
+ "sensitivity": {
+  "ac_limit_662.4_kw": {
+   "physics": {
+    "n": 8455,
+    "mae_kw": 53.52772479452663,
+    "rmse_kw": 74.39140225589112,
+    "bias_kw": 31.764289973926026,
+    "mean_measured_kw": 324.39680485251324,
+    "coverage_pct": 82.44825547013602,
+    "mean_band_width_kw": 167.98746493366272
+   },
+   "ml": {
+    "n": 8455,
+    "mae_kw": 48.00148096479914,
+    "rmse_kw": 67.03001587964114,
+    "bias_kw": 2.409645143387435,
+    "mean_measured_kw": 324.39680485251324,
+    "coverage_pct": 84.6836191602602,
+    "mean_band_width_kw": 180.42164927930034
+   }
+  },
+  "tilt_20_deg": {
+   "physics": {
+    "n": 8455,
+    "mae_kw": 57.04149499493117,
+    "rmse_kw": 76.61649887805177,
+    "bias_kw": 28.3921996330233,
+    "mean_measured_kw": 324.39680485251324,
+    "coverage_pct": 89.0715552927262,
+    "mean_band_width_kw": 188.22415703243604
+   },
+   "ml": {
+    "n": 8455,
+    "mae_kw": 47.74732326735805,
+    "rmse_kw": 66.96503663817042,
+    "bias_kw": 2.516870141749052,
+    "mean_measured_kw": 324.39680485251324,
+    "coverage_pct": 89.35541099940863,
+    "mean_band_width_kw": 188.35847365337992
+   }
+  },
+  "azimuth_190_deg": {
+   "physics": {
+    "n": 8455,
+    "mae_kw": 60.728039998023014,
+    "rmse_kw": 81.21313023025782,
+    "bias_kw": 32.50287852293162,
+    "mean_measured_kw": 324.39680485251324,
+    "coverage_pct": 86.05558840922531,
+    "mean_band_width_kw": 199.25561126951808
+   },
+   "ml": {
+    "n": 8455,
+    "mae_kw": 48.17451917498822,
+    "rmse_kw": 67.17265348582809,
+    "bias_kw": 2.2761093928659792,
+    "mean_measured_kw": 324.39680485251324,
+    "coverage_pct": 89.43820224719101,
+    "mean_band_width_kw": 191.84258980390783
+   }
+  }
+ }
+}

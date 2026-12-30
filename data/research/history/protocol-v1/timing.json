@@ -1,0 +1,40 @@
+{
+ "experiment": "timing",
+ "code_version": "1.0.0+dc47fed795",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 0.3,
+ "result": {
+  "interval start (used)": {
+   "ground": 38.970645832908936,
+   "nasa": 53.699671400722366,
+   "nsrdb": 46.92775193431323
+  },
+  "interval end": {
+   "ground": 59.421574848093385,
+   "nasa": 63.59322123355417,
+   "nsrdb": 56.0725027932744
+  }
+ }
+}

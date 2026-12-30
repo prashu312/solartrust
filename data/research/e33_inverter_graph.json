@@ -1,0 +1,401 @@
+{
+ "experiment": "e33_inverter_graph",
+ "title": "Inverters checking each other",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 5.2,
+ "result": {
+  "methods": {
+   "Median of the other modules": {
+    "error_pct_of_module_capacity": 3.834851,
+    "false_alarm_pct_of_module_days": 13.641827,
+    "detected_pct": {
+     "5%": 84.455128,
+     "10%": 95.032051,
+     "20%": 97.596154,
+     "30%": 97.75641,
+     "50%": 98.076923
+    },
+    "right_module_pct": {
+     "5%": 82.532051,
+     "10%": 90.544872,
+     "20%": 92.307692,
+     "30%": 92.628205,
+     "50%": 92.628205
+    }
+   },
+   "Graph convolution, inferred graph": {
+    "error_pct_of_module_capacity": 1.856745,
+    "false_alarm_pct_of_module_days": 12.840545,
+    "detected_pct": {
+     "5%": 95.352564,
+     "10%": 95.512821,
+     "20%": 96.794872,
+     "30%": 99.358974,
+     "50%": 99.679487
+    },
+    "right_module_pct": {
+     "5%": 90.865385,
+     "10%": 92.147436,
+     "20%": 92.788462,
+     "30%": 93.108974,
+     "50%": 93.429487
+    }
+   },
+   "Graph attention, all modules": {
+    "error_pct_of_module_capacity": 2.755385,
+    "false_alarm_pct_of_module_days": 13.161058,
+    "detected_pct": {
+     "5%": 89.583333,
+     "10%": 95.99359,
+     "20%": 97.115385,
+     "30%": 97.916667,
+     "50%": 98.878205
+    },
+    "right_module_pct": {
+     "5%": 85.576923,
+     "10%": 91.50641,
+     "20%": 92.628205,
+     "30%": 92.628205,
+     "50%": 92.948718
+    }
+   }
+  },
+  "days": 624,
+  "module_hours": 54552,
+  "inferred_edges": [
+   [
+    "1.1",
+    [
+     "1.3",
+     "1.2",
+     "1.4",
+     "2.1"
+    ]
+   ],
+   [
+    "1.2",
+    [
+     "1.3",
+     "1.1",
+     "1.4",
+     "2.1"
+    ]
+   ],
+   [
+    "1.3",
+    [
+     "1.2",
+     "1.4",
+     "1.1",
+     "2.1"
+    ]
+   ],
+   [
+    "1.4",
+    [
+     "1.3",
+     "1.2",
+     "1.1",
+     "2.1"
+    ]
+   ],
+   [
+    "2.1",
+    [
+     "2.4",
+     "2.2",
+     "2.3",
+     "1.1"
+    ]
+   ],
+   [
+    "2.2",
+    [
+     "2.3",
+     "2.4",
+     "2.1",
+     "1.4"
+    ]
+   ],
+   [
+    "2.3",
+    [
+     "2.4",
+     "2.2",
+     "2.1",
+     "1.1"
+    ]
+   ],
+   [
+    "2.4",
+    [
+     "2.3",
+     "2.2",
+     "2.1",
+     "1.1"
+    ]
+   ]
+  ],
+  "effect_on_whole_plant": {
+   "5%": 0.625,
+   "10%": 1.25,
+   "20%": 2.5,
+   "30%": 3.75,
+   "50%": 6.25
+  },
+  "mean_output_pct": 57.323051,
+  "note": "Plant 9068, eight real inverter modules. One random module per day is reduced on a copy. The graph is a statistical one built from training correlations; it is not the electrical wiring. A 20% loss of one module is only 2.5% of the plant, which plant-level monitoring cannot see."
+ },
+ "manifest": {
+  "experiment_id": "E33",
+  "experiment_name": "Inverters checking each other",
+  "run_id": "20261230T113621Z-98f7d291",
+  "created_at_utc": "2026-12-30T11:36:21+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E33",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "98f7d291a224a144d551ebcf4e70f93e5995eb2e8332ea0254a337cf2cd345b8",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 5.2,
+  "result_sha256": "94e946019da1ee37023ad6942a00c4ffa7562a4327d1d06ced9130b4679f20ed",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "b2dc357d0500947bc163be6fca522193cd640dd5e55919b5fa6499b09b0857a1",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "da592fe0c211eecfca6614c554b05cd482c1456c37eae37ef3c40de3335edd0b"
+  },
+  "experiment_code_hash": "648a780711f53b4f968f253b34e6f9b59dfd12e5ddccaa9677d390d01ff50761",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

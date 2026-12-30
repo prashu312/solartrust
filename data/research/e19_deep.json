@@ -1,0 +1,1852 @@
+{
+ "experiment": "e19_deep",
+ "title": "Deep forecasting models with several seeds",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 487.4,
+ "result": {
+  "summary": {
+   "test": {
+    "1": {
+     "Persistence": {
+      "mean": 25.573362,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 68.882213,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 91.251936,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 41.839376,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 92.00343,
+      "sd": 1.711729,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 92.433738,
+      "sd": 1.511792,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 83.384746,
+      "sd": 2.956803,
+      "runs": 3
+     }
+    },
+    "6": {
+     "Persistence": {
+      "mean": 109.466119,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 78.569641,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 105.739111,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 68.912472,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 100.967167,
+      "sd": 1.04498,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 100.350226,
+      "sd": 0.625455,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 93.61956,
+      "sd": 2.893393,
+      "runs": 3
+     }
+    },
+    "12": {
+     "Persistence": {
+      "mean": 140.911169,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 78.569641,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 105.739111,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 76.273779,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 100.876059,
+      "sd": 0.744766,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 100.027338,
+      "sd": 0.420342,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 93.68605,
+      "sd": 2.613812,
+      "runs": 3
+     }
+    },
+    "24": {
+     "Persistence": {
+      "mean": 139.37102,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 78.595999,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 105.413035,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 78.985454,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 100.940947,
+      "sd": 0.753706,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 99.920966,
+      "sd": 0.520614,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 93.612629,
+      "sd": 2.394452,
+      "runs": 3
+     }
+    },
+    "48": {
+     "Persistence": {
+      "mean": 146.206775,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 85.562775,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 105.130353,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 83.604762,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 100.886487,
+      "sd": 0.774747,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 99.719487,
+      "sd": 0.503033,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 93.545862,
+      "sd": 1.966413,
+      "runs": 3
+     }
+    },
+    "72": {
+     "Persistence": {
+      "mean": 149.987141,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 89.771514,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.960532,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 85.67769,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 100.806435,
+      "sd": 0.797441,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 99.534415,
+      "sd": 0.484123,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 93.514141,
+      "sd": 1.63356,
+      "runs": 3
+     }
+    },
+    "168": {
+     "Persistence": {
+      "mean": 158.63641,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 98.698773,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.692034,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 90.462296,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 100.2685,
+      "sd": 0.840331,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 98.717623,
+      "sd": 0.435415,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 92.913602,
+      "sd": 1.168964,
+      "runs": 3
+     }
+    }
+   },
+   "unseen": {
+    "1": {
+     "Persistence": {
+      "mean": 28.13637,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 68.877152,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 83.226408,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 34.456644,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 71.728802,
+      "sd": 1.88107,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 74.250014,
+      "sd": 0.953789,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 68.814027,
+      "sd": 1.556836,
+      "runs": 3
+     }
+    },
+    "6": {
+     "Persistence": {
+      "mean": 98.472549,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 84.812369,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.071457,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 66.890762,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 88.361118,
+      "sd": 1.012161,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 88.273392,
+      "sd": 0.129236,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 86.688257,
+      "sd": 1.493352,
+      "runs": 3
+     }
+    },
+    "12": {
+     "Persistence": {
+      "mean": 125.014506,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 84.863804,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.135845,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 73.576827,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 88.350307,
+      "sd": 0.885758,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 88.152955,
+      "sd": 0.411118,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 86.62324,
+      "sd": 1.280331,
+      "runs": 3
+     }
+    },
+    "24": {
+     "Persistence": {
+      "mean": 125.201705,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 84.567645,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.100024,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 75.907739,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 88.321826,
+      "sd": 0.754018,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 88.057295,
+      "sd": 0.474381,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 86.377412,
+      "sd": 1.058927,
+      "runs": 3
+     }
+    },
+    "48": {
+     "Persistence": {
+      "mean": 131.905858,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 90.27851,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.318742,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 80.289568,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 88.540066,
+      "sd": 0.809264,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 87.98949,
+      "sd": 0.499682,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 86.08629,
+      "sd": 0.930633,
+      "runs": 3
+     }
+    },
+    "72": {
+     "Persistence": {
+      "mean": 134.407002,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 92.843097,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.287394,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 82.22181,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 88.492816,
+      "sd": 0.829443,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 87.798939,
+      "sd": 0.511046,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 85.857186,
+      "sd": 0.912753,
+      "runs": 3
+     }
+    },
+    "168": {
+     "Persistence": {
+      "mean": 141.969064,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour yesterday": {
+      "mean": 100.112718,
+      "sd": null,
+      "runs": 1
+     },
+     "Same hour last week": {
+      "mean": 104.149767,
+      "sd": null,
+      "runs": 1
+     },
+     "XGBoost on recent output": {
+      "mean": 86.36794,
+      "sd": null,
+      "runs": 1
+     },
+     "Temporal convolution": {
+      "mean": 88.072351,
+      "sd": 0.932976,
+      "runs": 3
+     },
+     "Temporal transformer (small)": {
+      "mean": 86.980576,
+      "sd": 0.529358,
+      "runs": 3
+     },
+     "Temporal Fusion Transformer": {
+      "mean": 85.276994,
+      "sd": 0.60516,
+      "runs": 3
+     }
+    }
+   }
+  },
+  "origins": {
+   "test": {
+    "1": {
+     "origins": 1460,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2023-01-01T02:00:00+00:00",
+     "last_target": "2023-01-01T02:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 687,
+     "targets_scored": 687
+    },
+    "6": {
+     "origins": 1460,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2023-01-01T02:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 4174,
+     "targets_scored": 4174
+    },
+    "12": {
+     "origins": 1459,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-31T20:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 8348,
+     "targets_scored": 8348
+    },
+    "24": {
+     "origins": 1457,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-31T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 16672,
+     "targets_scored": 16672
+    },
+    "48": {
+     "origins": 1453,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-30T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 33280,
+     "targets_scored": 33280
+    },
+    "72": {
+     "origins": 1449,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-29T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 49823,
+     "targets_scored": 49823
+    },
+    "168": {
+     "origins": 1433,
+     "first_origin": "2022-01-01T08:00:00+00:00",
+     "last_origin": "2022-12-25T08:00:00+00:00",
+     "last_target": "2023-01-01T07:00:00+00:00",
+     "period_end": "2023-01-01T08:00:00+00:00",
+     "targets_with_reading": 115315,
+     "targets_scored": 115315
+    }
+   },
+   "unseen": {
+    "1": {
+     "origins": 1216,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-11-01T02:00:00+00:00",
+     "last_target": "2023-11-01T02:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 624,
+     "targets_scored": 618
+    },
+    "6": {
+     "origins": 1215,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-31T20:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 3624,
+     "targets_scored": 3596
+    },
+    "12": {
+     "origins": 1214,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-31T14:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 7243,
+     "targets_scored": 7187
+    },
+    "24": {
+     "origins": 1212,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-31T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 14459,
+     "targets_scored": 14347
+    },
+    "48": {
+     "origins": 1208,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-30T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 28846,
+     "targets_scored": 28622
+    },
+    "72": {
+     "origins": 1204,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-29T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 43160,
+     "targets_scored": 42824
+    },
+    "168": {
+     "origins": 1188,
+     "first_origin": "2023-01-01T08:00:00+00:00",
+     "last_origin": "2023-10-25T02:00:00+00:00",
+     "last_target": "2023-11-01T01:00:00+00:00",
+     "period_end": "2023-11-01T07:00:00+00:00",
+     "targets_with_reading": 99656,
+     "targets_scored": 98928
+    }
+   }
+  },
+  "tft_interval": {
+   "test": {
+    "nominal_pct": 80,
+    "coverage_pct": 67.820298,
+    "mean_width_kw": 247.207413
+   },
+   "unseen": {
+    "nominal_pct": 80,
+    "coverage_pct": 78.656892,
+    "mean_width_kw": 260.281067
+   }
+  },
+  "scores": {
+   "test": {
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 139.37102,
+      "rmse": 208.3928,
+      "bias": -92.857927,
+      "n": 16672,
+      "skill_vs_naive_pct": -77.325847,
+      "versus_naive": {
+       "difference": 60.775021,
+       "ci": [
+        45.727704,
+        76.568737
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 78.595999,
+      "rmse": 131.989272,
+      "bias": 0.720489,
+      "n": 16672,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 105.413035,
+      "rmse": 172.681002,
+      "bias": 1.274472,
+      "n": 16672,
+      "skill_vs_naive_pct": -34.120103,
+      "versus_naive": {
+       "difference": 26.817036,
+       "ci": [
+        10.306768,
+        46.473849
+       ],
+       "p_value": 0.006993
+      }
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 78.985454,
+      "rmse": 115.830752,
+      "bias": 1.223782,
+      "n": 16672,
+      "skill_vs_naive_pct": -0.495516,
+      "versus_naive": {
+       "difference": 0.389455,
+       "ci": [
+        -9.708774,
+        13.95166
+       ],
+       "p_value": 0.94006
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.679907,
+      "rmse": 143.222019,
+      "bias": 38.721301,
+      "n": 16672,
+      "skill_vs_naive_pct": -29.370335,
+      "versus_naive": {
+       "difference": 23.083909,
+       "ci": [
+        6.468191,
+        42.265562
+       ],
+       "p_value": 0.015984
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.173314,
+      "rmse": 141.638791,
+      "bias": 31.527741,
+      "n": 16672,
+      "skill_vs_naive_pct": -27.453453,
+      "versus_naive": {
+       "difference": 21.577316,
+       "ci": [
+        5.131139,
+        41.175601
+       ],
+       "p_value": 0.017982
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.969619,
+      "rmse": 143.609084,
+      "bias": 35.911191,
+      "n": 16672,
+      "skill_vs_naive_pct": -28.466614,
+      "versus_naive": {
+       "difference": 22.37362,
+       "ci": [
+        5.754486,
+        41.965614
+       ],
+       "p_value": 0.017982
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.512873,
+      "rmse": 144.790968,
+      "bias": 41.842784,
+      "n": 16672,
+      "skill_vs_naive_pct": -27.885483,
+      "versus_naive": {
+       "difference": 21.916874,
+       "ci": [
+        5.219994,
+        41.578867
+       ],
+       "p_value": 0.020979
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.715973,
+      "rmse": 145.144577,
+      "bias": 42.350669,
+      "n": 16672,
+      "skill_vs_naive_pct": -26.871565,
+      "versus_naive": {
+       "difference": 21.119975,
+       "ci": [
+        4.381416,
+        41.28038
+       ],
+       "p_value": 0.023976
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.534052,
+      "rmse": 143.550248,
+      "bias": 36.376473,
+      "n": 16672,
+      "skill_vs_naive_pct": -26.6401,
+      "versus_naive": {
+       "difference": 20.938053,
+       "ci": [
+        4.326995,
+        40.651696
+       ],
+       "p_value": 0.024975
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.086591,
+      "rmse": 139.122561,
+      "bias": 25.680411,
+      "n": 16672,
+      "skill_vs_naive_pct": -15.892147,
+      "versus_naive": {
+       "difference": 12.490592,
+       "ci": [
+        -3.82251,
+        32.851094
+       ],
+       "p_value": 0.182817
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.902125,
+      "rmse": 140.923008,
+      "bias": 22.976854,
+      "n": 16672,
+      "skill_vs_naive_pct": -19.474434,
+      "versus_naive": {
+       "difference": 15.306126,
+       "ci": [
+        -1.830197,
+        35.370523
+       ],
+       "p_value": 0.10989
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 95.849173,
+      "rmse": 143.311487,
+      "bias": 28.312781,
+      "n": 16672,
+      "skill_vs_naive_pct": -21.95172,
+      "versus_naive": {
+       "difference": 17.253174,
+       "ci": [
+        -0.467724,
+        37.442822
+       ],
+       "p_value": 0.082917
+      }
+     }
+    ],
+    "168": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 158.63641,
+      "rmse": 230.346715,
+      "bias": -93.430718,
+      "n": 115315,
+      "skill_vs_naive_pct": -51.526725,
+      "versus_naive": {
+       "difference": 53.944377,
+       "ci": [
+        33.512605,
+        73.054816
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 98.698773,
+      "rmse": 160.59813,
+      "bias": 0.75831,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.724658,
+      "versus_naive": {
+       "difference": -5.993261,
+       "ci": [
+        -17.076117,
+        2.599418
+       ],
+       "p_value": 0.246753
+      }
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.692034,
+      "rmse": 171.886955,
+      "bias": 0.753095,
+      "n": 115315,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 90.462296,
+      "rmse": 129.765177,
+      "bias": -4.070693,
+      "n": 115315,
+      "skill_vs_naive_pct": 13.591997,
+      "versus_naive": {
+       "difference": -14.229738,
+       "ci": [
+        -23.230472,
+        -5.571206
+       ],
+       "p_value": 0.003996
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 101.237884,
+      "rmse": 143.189031,
+      "bias": 37.3973,
+      "n": 115315,
+      "skill_vs_naive_pct": 3.299343,
+      "versus_naive": {
+       "difference": -3.45415,
+       "ci": [
+        -17.983878,
+        10.842468
+       ],
+       "p_value": 0.623377
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.7467,
+      "rmse": 141.634962,
+      "bias": 30.226713,
+      "n": 115315,
+      "skill_vs_naive_pct": 4.723696,
+      "versus_naive": {
+       "difference": -4.945334,
+       "ci": [
+        -19.176243,
+        9.12898
+       ],
+       "p_value": 0.492507
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.820914,
+      "rmse": 142.643533,
+      "bias": 34.544389,
+      "n": 115315,
+      "skill_vs_naive_pct": 4.652808,
+      "versus_naive": {
+       "difference": -4.87112,
+       "ci": [
+        -19.34945,
+        9.503084
+       ],
+       "p_value": 0.509491
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.218373,
+      "rmse": 143.427503,
+      "bias": 40.354539,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.228345,
+      "versus_naive": {
+       "difference": -5.473661,
+       "ci": [
+        -19.89958,
+        9.476
+       ],
+       "p_value": 0.466533
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.506285,
+      "rmse": 143.79999,
+      "bias": 40.922224,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.908519,
+      "versus_naive": {
+       "difference": -6.185748,
+       "ci": [
+        -20.768808,
+        8.988339
+       ],
+       "p_value": 0.423576
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.428211,
+      "rmse": 142.347958,
+      "bias": 34.887986,
+      "n": 115315,
+      "skill_vs_naive_pct": 5.983094,
+      "versus_naive": {
+       "difference": -6.263823,
+       "ci": [
+        -20.811596,
+        8.408396
+       ],
+       "p_value": 0.404595
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 91.663284,
+      "rmse": 139.802279,
+      "bias": 26.506859,
+      "n": 115315,
+      "skill_vs_naive_pct": 12.444834,
+      "versus_naive": {
+       "difference": -13.02875,
+       "ci": [
+        -27.310554,
+        1.488062
+       ],
+       "p_value": 0.074925
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.098299,
+      "rmse": 138.330175,
+      "bias": 19.505359,
+      "n": 115315,
+      "skill_vs_naive_pct": 11.074132,
+      "versus_naive": {
+       "difference": -11.593734,
+       "ci": [
+        -25.798617,
+        2.952834
+       ],
+       "p_value": 0.111888
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 93.979222,
+      "rmse": 140.919421,
+      "bias": 28.711413,
+      "n": 115315,
+      "skill_vs_naive_pct": 10.232691,
+      "versus_naive": {
+       "difference": -10.712812,
+       "ci": [
+        -25.095009,
+        4.160473
+       ],
+       "p_value": 0.16983
+      }
+     }
+    ]
+   },
+   "unseen": {
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 125.201705,
+      "rmse": 187.105001,
+      "bias": -69.387505,
+      "n": 14347,
+      "skill_vs_naive_pct": -48.049181,
+      "versus_naive": {
+       "difference": 40.63406,
+       "ci": [
+        26.206797,
+        55.171605
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 84.567645,
+      "rmse": 148.441746,
+      "bias": -1.077956,
+      "n": 14347,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.100024,
+      "rmse": 166.92545,
+      "bias": -4.172368,
+      "n": 14347,
+      "skill_vs_naive_pct": -23.096752,
+      "versus_naive": {
+       "difference": 19.532379,
+       "ci": [
+        10.257268,
+        31.204711
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 75.907739,
+      "rmse": 113.102299,
+      "bias": -3.992781,
+      "n": 14347,
+      "skill_vs_naive_pct": 10.240212,
+      "versus_naive": {
+       "difference": -8.659906,
+       "ci": [
+        -14.270741,
+        -3.130171
+       ],
+       "p_value": 0.002997
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.186429,
+      "rmse": 129.830048,
+      "bias": 34.876977,
+      "n": 14347,
+      "skill_vs_naive_pct": -5.461644,
+      "versus_naive": {
+       "difference": 4.618784,
+       "ci": [
+        -4.644568,
+        13.041278
+       ],
+       "p_value": 0.304695
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.800702,
+      "rmse": 127.615459,
+      "bias": 27.452814,
+      "n": 14347,
+      "skill_vs_naive_pct": -3.823043,
+      "versus_naive": {
+       "difference": 3.233057,
+       "ci": [
+        -5.61503,
+        11.333601
+       ],
+       "p_value": 0.444555
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.978348,
+      "rmse": 129.852657,
+      "bias": 31.815603,
+      "n": 14347,
+      "skill_vs_naive_pct": -4.033107,
+      "versus_naive": {
+       "difference": 3.410703,
+       "ci": [
+        -5.870036,
+        11.957298
+       ],
+       "p_value": 0.447552
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.352059,
+      "rmse": 131.341938,
+      "bias": 37.58666,
+      "n": 14347,
+      "skill_vs_naive_pct": -4.475014,
+      "versus_naive": {
+       "difference": 3.784414,
+       "ci": [
+        -5.555552,
+        12.159093
+       ],
+       "p_value": 0.386613
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.510071,
+      "rmse": 131.629727,
+      "bias": 38.752797,
+      "n": 14347,
+      "skill_vs_naive_pct": -3.479376,
+      "versus_naive": {
+       "difference": 2.942427,
+       "ci": [
+        -6.43077,
+        11.2914
+       ],
+       "p_value": 0.518482
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 88.309754,
+      "rmse": 129.6177,
+      "bias": 32.07868,
+      "n": 14347,
+      "skill_vs_naive_pct": -4.424989,
+      "versus_naive": {
+       "difference": 3.742109,
+       "ci": [
+        -5.233745,
+        11.77812
+       ],
+       "p_value": 0.366633
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.161608,
+      "rmse": 125.524637,
+      "bias": 12.706752,
+      "n": 14347,
+      "skill_vs_naive_pct": -0.702353,
+      "versus_naive": {
+       "difference": 0.593964,
+       "ci": [
+        -7.704927,
+        8.675404
+       ],
+       "p_value": 0.886114
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.097974,
+      "rmse": 128.998165,
+      "bias": 19.366622,
+      "n": 14347,
+      "skill_vs_naive_pct": -2.992078,
+      "versus_naive": {
+       "difference": 2.53033,
+       "ci": [
+        -5.829329,
+        10.278155
+       ],
+       "p_value": 0.514486
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 86.872653,
+      "rmse": 130.473957,
+      "bias": 23.871674,
+      "n": 14347,
+      "skill_vs_naive_pct": -2.725638,
+      "versus_naive": {
+       "difference": 2.305008,
+       "ci": [
+        -6.426175,
+        10.309153
+       ],
+       "p_value": 0.577423
+      }
+     }
+    ],
+    "168": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 141.969064,
+      "rmse": 205.472068,
+      "bias": -71.731553,
+      "n": 98928,
+      "skill_vs_naive_pct": -36.312416,
+      "versus_naive": {
+       "difference": 37.819297,
+       "ci": [
+        23.96018,
+        51.000167
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 100.112718,
+      "rmse": 164.18621,
+      "bias": -2.746993,
+      "n": 98928,
+      "skill_vs_naive_pct": 3.876196,
+      "versus_naive": {
+       "difference": -4.037049,
+       "ci": [
+        -11.377606,
+        1.723847
+       ],
+       "p_value": 0.242757
+      }
+     },
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 104.149767,
+      "rmse": 166.646508,
+      "bias": -4.084592,
+      "n": 98928,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 86.36794,
+      "rmse": 124.176196,
+      "bias": -8.760952,
+      "n": 98928,
+      "skill_vs_naive_pct": 17.073324,
+      "versus_naive": {
+       "difference": -17.781827,
+       "ci": [
+        -24.005672,
+        -13.085542
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Temporal convolution",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.117642,
+      "rmse": 129.884907,
+      "bias": 34.269665,
+      "n": 98928,
+      "skill_vs_naive_pct": 14.433182,
+      "versus_naive": {
+       "difference": -15.032126,
+       "ci": [
+        -25.771774,
+        -6.459697
+       ],
+       "p_value": 0.002997
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.775471,
+      "rmse": 127.676147,
+      "bias": 26.916593,
+      "n": 98928,
+      "skill_vs_naive_pct": 15.721875,
+      "versus_naive": {
+       "difference": -16.374296,
+       "ci": [
+        -26.121917,
+        -8.403018
+       ],
+       "p_value": 0.001998
+      }
+     },
+     {
+      "model": "Temporal convolution (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.32394,
+      "rmse": 129.008086,
+      "bias": 31.196023,
+      "n": 98928,
+      "skill_vs_naive_pct": 16.155415,
+      "versus_naive": {
+       "difference": -16.825827,
+       "ci": [
+        -27.02377,
+        -8.363262
+       ],
+       "p_value": 0.001998
+      }
+     },
+     {
+      "model": "Temporal transformer (small)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.237604,
+      "rmse": 129.911389,
+      "bias": 37.026192,
+      "n": 98928,
+      "skill_vs_naive_pct": 16.238311,
+      "versus_naive": {
+       "difference": -16.912163,
+       "ci": [
+        -27.78228,
+        -8.135645
+       ],
+       "p_value": 0.001998
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 86.371779,
+      "rmse": 130.125661,
+      "bias": 38.222409,
+      "n": 98928,
+      "skill_vs_naive_pct": 17.069638,
+      "versus_naive": {
+       "difference": -17.777988,
+       "ci": [
+        -28.504355,
+        -9.028225
+       ],
+       "p_value": 0.001998
+      }
+     },
+     {
+      "model": "Temporal transformer (small) (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.332346,
+      "rmse": 128.352147,
+      "bias": 31.526868,
+      "n": 98928,
+      "skill_vs_naive_pct": 16.147344,
+      "versus_naive": {
+       "difference": -16.817421,
+       "ci": [
+        -26.966887,
+        -8.657128
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.313162,
+      "rmse": 126.179794,
+      "bias": 14.266763,
+      "n": 98928,
+      "skill_vs_naive_pct": 18.086075,
+      "versus_naive": {
+       "difference": -18.836605,
+       "ci": [
+        -27.035332,
+        -12.660158
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 1)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 85.863259,
+      "rmse": 126.202499,
+      "bias": 16.074708,
+      "n": 98928,
+      "skill_vs_naive_pct": 17.557896,
+      "versus_naive": {
+       "difference": -18.286508,
+       "ci": [
+        -27.311454,
+        -11.312527
+       ],
+       "p_value": 0.000999
+      }
+     },
+     {
+      "model": "Temporal Fusion Transformer (seed 2)",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 84.654561,
+      "rmse": 128.268239,
+      "bias": 25.068229,
+      "n": 98928,
+      "skill_vs_naive_pct": 18.718434,
+      "versus_naive": {
+       "difference": -19.495206,
+       "ci": [
+        -29.19992,
+        -11.846868
+       ],
+       "p_value": 0.000999
+      }
+     }
+    ]
+   }
+  },
+  "seeds": [
+   20240611,
+   1,
+   2
+  ],
+  "note": "Rows marked as oracle were given weather that nobody could have known in advance. They show the most a perfect weather forecast could add. Past satellite values are assumed to be available at once; the real archive arrives later."
+ },
+ "manifest": {
+  "experiment_id": "E19",
+  "experiment_name": "Deep forecasting models with several seeds",
+  "run_id": "20261230T121403Z-83069ff5",
+  "created_at_utc": "2026-12-30T12:14:03+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E19",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "83069ff5c94cc3603583531cfd0ab2f189b48d0af8790250965a7f08cc952d0b",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 487.4,
+  "result_sha256": "b4839d2374685bdb11664a951eb344d0bb3da0454cef0363d54a9ca5ff9612d0",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "45a61cc258fd4a72399fd2195b552e2eaeba2d99b1bfa18b100b3655a54e1974",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "5494ff0e1a195860a079501f2cbf7e109b30986edfdeeb45105cb3546888b64f"
+  },
+  "experiment_code_hash": "4ee1204ef49e532e898119028f40fcb9cee7db5ccb0877ae5aa742498d793450",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

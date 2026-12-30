@@ -1,0 +1,362 @@
+{
+ "experiment": "e14_drift",
+ "title": "Drift",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 3.5,
+ "result": {
+  "adwin_alarms": [],
+  "quarterly_error_pct_of_limit": [
+   {
+    "quarter": "2021-01",
+    "mean": -3.079936,
+    "sd": 5.892833
+   },
+   {
+    "quarter": "2021-04",
+    "mean": 0.367696,
+    "sd": 4.938956
+   },
+   {
+    "quarter": "2021-07",
+    "mean": 3.19852,
+    "sd": 6.46996
+   },
+   {
+    "quarter": "2021-10",
+    "mean": -1.85865,
+    "sd": 5.922935
+   },
+   {
+    "quarter": "2022-01",
+    "mean": -2.743329,
+    "sd": 5.65434
+   },
+   {
+    "quarter": "2022-04",
+    "mean": 0.617546,
+    "sd": 6.812851
+   },
+   {
+    "quarter": "2022-07",
+    "mean": 1.878546,
+    "sd": 6.251066
+   },
+   {
+    "quarter": "2022-10",
+    "mean": -1.290718,
+    "sd": 5.427466
+   },
+   {
+    "quarter": "2023-01",
+    "mean": -3.760015,
+    "sd": 5.799662
+   },
+   {
+    "quarter": "2023-04",
+    "mean": -0.7139,
+    "sd": 5.89415
+   },
+   {
+    "quarter": "2023-07",
+    "mean": 1.417459,
+    "sd": 7.267154
+   },
+   {
+    "quarter": "2023-10",
+    "mean": -3.567768,
+    "sd": 3.462937
+   }
+  ],
+  "feature_shift_ks": {
+   "ghi_nsrdb": 0.056776,
+   "dni_nsrdb": 0.037154,
+   "dhi_nsrdb": 0.061273,
+   "kt_nsrdb": 0.051206,
+   "kc_nsrdb": 0.017952,
+   "temp_nsrdb": 0.036265,
+   "wind_nsrdb": 0.054493,
+   "elevation": 0.070492,
+   "sun_azimuth": 0.036908,
+   "physics_nsrdb": 0.03986,
+   "poa_nsrdb": 0.034929
+  },
+  "challenger": {
+   "what": "Same model retrained with 2021 added",
+   "champion_mae": 45.777698,
+   "challenger_mae": 44.444224,
+   "difference": {
+    "difference": -1.333474,
+    "ci": [
+     -2.440623,
+     -0.086771
+    ],
+    "upper_one_sided_95": -0.263286,
+    "p_value": 0.023488,
+    "standard_error": 0.603826,
+    "hours": 3714,
+    "days": 304,
+    "observed_days": 303,
+    "block_days": 7,
+    "blocks": 44,
+    "resamples": 2000,
+    "covers": "time",
+    "seeds": [
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "manifest": {
+  "experiment_id": "E14",
+  "experiment_name": "Drift",
+  "run_id": "20261230T113600Z-de569f52",
+  "created_at_utc": "2026-12-30T11:36:00+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E14",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "de569f527dbcb88e1d920f34e789b535fbd6220b8583386fc5685c45117e7690",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 3.5,
+  "result_sha256": "433ae6f1d71f013ef962dd06ab674d5132e19ce7a22938edf1be8df9e87bf815",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "b8e837224eb39787e8cd9a1705b15079929980f6d4d9a83d57d0fea1f87dff9b",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "95e9c9483c399a6f4ff7f08c816c5beac76f768ec8bc331258ad5e04cf72db68"
+  },
+  "experiment_code_hash": "f60cca5caf21c60939f6d3a29af677c5d09a4ba7f632f0ffdd824eb16ce9471c",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

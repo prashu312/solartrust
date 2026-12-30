@@ -1,0 +1,648 @@
+{
+ "experiment": "e09_conditions",
+ "title": "Error by weather and season",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 0.1,
+ "result": {
+  "test": {
+   "season": {
+    "Autumn": {
+     "n": 948,
+     "ground": 35.431375,
+     "nasa": 57.325017,
+     "nsrdb": 46.782672,
+     "mean_measured_kw": 350.625991
+    },
+    "Spring": {
+     "n": 1103,
+     "ground": 39.45202,
+     "nasa": 57.124658,
+     "nsrdb": 44.291429,
+     "mean_measured_kw": 358.569501
+    },
+    "Summer": {
+     "n": 1154,
+     "ground": 43.13392,
+     "nasa": 50.894332,
+     "nsrdb": 48.419711,
+     "mean_measured_kw": 308.39896
+    },
+    "Winter": {
+     "n": 772,
+     "ground": 23.147659,
+     "nasa": 49.277936,
+     "nsrdb": 42.449986,
+     "mean_measured_kw": 305.804249
+    }
+   },
+   "month": {
+    "01": {
+     "n": 293,
+     "ground": 27.913038,
+     "nasa": 48.4678,
+     "nsrdb": 45.407634,
+     "mean_measured_kw": 328.327099
+    },
+    "02": {
+     "n": 186,
+     "ground": 28.105631,
+     "nasa": 37.273812,
+     "nsrdb": 36.024515,
+     "mean_measured_kw": 418.290753
+    },
+    "03": {
+     "n": 282,
+     "ground": 36.05945,
+     "nasa": 57.068456,
+     "nsrdb": 41.657701,
+     "mean_measured_kw": 386.455603
+    },
+    "04": {
+     "n": 389,
+     "ground": 33.563515,
+     "nasa": 55.576764,
+     "nsrdb": 43.318081,
+     "mean_measured_kw": 350.497686
+    },
+    "05": {
+     "n": 432,
+     "ground": 46.968996,
+     "nasa": 58.555167,
+     "nsrdb": 46.887132,
+     "mean_measured_kw": 347.634444
+    },
+    "06": {
+     "n": 302,
+     "ground": 40.250573,
+     "nasa": 56.537552,
+     "nsrdb": 51.1818,
+     "mean_measured_kw": 287.752583
+    },
+    "07": {
+     "n": 440,
+     "ground": 43.281453,
+     "nasa": 51.00123,
+     "nsrdb": 49.804584,
+     "mean_measured_kw": 304.549636
+    },
+    "08": {
+     "n": 412,
+     "ground": 45.089883,
+     "nasa": 46.643633,
+     "nsrdb": 44.916081,
+     "mean_measured_kw": 327.643883
+    },
+    "09": {
+     "n": 352,
+     "ground": 31.729367,
+     "nasa": 57.553826,
+     "nsrdb": 45.366482,
+     "mean_measured_kw": 349.114545
+    },
+    "10": {
+     "n": 301,
+     "ground": 45.716927,
+     "nasa": 58.854388,
+     "nsrdb": 43.383222,
+     "mean_measured_kw": 365.580864
+    },
+    "11": {
+     "n": 295,
+     "ground": 29.353935,
+     "nasa": 55.49152,
+     "nsrdb": 51.941091,
+     "mean_measured_kw": 337.170441
+    },
+    "12": {
+     "n": 293,
+     "ground": 15.234898,
+     "nasa": 57.708438,
+     "nsrdb": 43.571305,
+     "mean_measured_kw": 211.873584
+    }
+   },
+   "irradiance": {
+    "0-200 W/m2": {
+     "n": 1098,
+     "ground": 17.89912,
+     "nasa": 35.939643,
+     "nsrdb": 28.067966,
+     "mean_measured_kw": 48.49224
+    },
+    "200-500 W/m2": {
+     "n": 933,
+     "ground": 39.66452,
+     "nasa": 64.849653,
+     "nsrdb": 54.244993,
+     "mean_measured_kw": 235.133033
+    },
+    "500-800 W/m2": {
+     "n": 908,
+     "ground": 42.224663,
+     "nasa": 62.057274,
+     "nsrdb": 54.001394,
+     "mean_measured_kw": 467.22326
+    },
+    "over 800 W/m2": {
+     "n": 1038,
+     "ground": 47.929511,
+     "nasa": 55.69632,
+     "nsrdb": 49.507402,
+     "mean_measured_kw": 600.198998
+    }
+   },
+   "temperature": {
+    "10-20 C": {
+     "n": 1278,
+     "ground": 31.521785,
+     "nasa": 54.655719,
+     "nsrdb": 44.087165,
+     "mean_measured_kw": 295.628106
+    },
+    "20-30 C": {
+     "n": 1339,
+     "ground": 38.386524,
+     "nasa": 56.287383,
+     "nsrdb": 44.500753,
+     "mean_measured_kw": 358.585691
+    },
+    "over 30 C": {
+     "n": 999,
+     "ground": 47.774033,
+     "nasa": 52.741236,
+     "nsrdb": 51.534536,
+     "mean_measured_kw": 404.188508
+    },
+    "under 10 C": {
+     "n": 361,
+     "ground": 14.793356,
+     "nasa": 44.930553,
+     "nsrdb": 39.995147,
+     "mean_measured_kw": 161.012742
+    }
+   },
+   "sky": {
+    "clear": {
+     "n": 3002,
+     "ground": 38.894483,
+     "nasa": 46.939385,
+     "nsrdb": 42.812677,
+     "mean_measured_kw": 377.243438
+    },
+    "cloudy": {
+     "n": 283,
+     "ground": 20.566466,
+     "nasa": 90.591558,
+     "nsrdb": 42.955326,
+     "mean_measured_kw": 86.601555
+    },
+    "partly cloudy": {
+     "n": 692,
+     "ground": 32.036866,
+     "nasa": 68.754038,
+     "nsrdb": 59.49587,
+     "mean_measured_kw": 235.369711
+    }
+   }
+  },
+  "unseen": {
+   "season": {
+    "Autumn": {
+     "n": 694,
+     "ground": 19.429861,
+     "nasa": 44.115322,
+     "nsrdb": 28.100677,
+     "mean_measured_kw": 354.695101
+    },
+    "Spring": {
+     "n": 1160,
+     "ground": 36.749782,
+     "nasa": 60.604524,
+     "nsrdb": 44.203991,
+     "mean_measured_kw": 343.061724
+    },
+    "Summer": {
+     "n": 1277,
+     "ground": 43.89508,
+     "nasa": 58.465153,
+     "nsrdb": 52.781909,
+     "mean_measured_kw": 319.33832
+    },
+    "Winter": {
+     "n": 583,
+     "ground": 30.967798,
+     "nasa": 55.438881,
+     "nsrdb": 38.943473,
+     "mean_measured_kw": 293.969125
+    }
+   },
+   "month": {
+    "01": {
+     "n": 285,
+     "ground": 25.727981,
+     "nasa": 50.629145,
+     "nsrdb": 38.045228,
+     "mean_measured_kw": 265.359719
+    },
+    "02": {
+     "n": 298,
+     "ground": 35.979033,
+     "nasa": 60.038795,
+     "nsrdb": 39.802533,
+     "mean_measured_kw": 321.33047
+    },
+    "03": {
+     "n": 350,
+     "ground": 42.099123,
+     "nasa": 83.231889,
+     "nsrdb": 56.545458,
+     "mean_measured_kw": 313.472457
+    },
+    "04": {
+     "n": 392,
+     "ground": 33.687147,
+     "nasa": 51.90812,
+     "nsrdb": 41.09146,
+     "mean_measured_kw": 380.257347
+    },
+    "05": {
+     "n": 418,
+     "ground": 35.142806,
+     "nasa": 49.813644,
+     "nsrdb": 36.789157,
+     "mean_measured_kw": 332.955407
+    },
+    "06": {
+     "n": 432,
+     "ground": 41.195546,
+     "nasa": 52.227935,
+     "nsrdb": 44.712222,
+     "mean_measured_kw": 319.124815
+    },
+    "07": {
+     "n": 434,
+     "ground": 67.544173,
+     "nasa": 72.058096,
+     "nsrdb": 75.939593,
+     "mean_measured_kw": 275.264147
+    },
+    "08": {
+     "n": 411,
+     "ground": 21.760026,
+     "nasa": 50.667442,
+     "nsrdb": 36.810302,
+     "mean_measured_kw": 366.103346
+    },
+    "09": {
+     "n": 361,
+     "ground": 20.388468,
+     "nasa": 40.579671,
+     "nsrdb": 24.103065,
+     "mean_measured_kw": 355.654294
+    },
+    "10": {
+     "n": 333,
+     "ground": 18.390651,
+     "nasa": 47.948265,
+     "nsrdb": 32.434424,
+     "mean_measured_kw": 353.655255
+    }
+   },
+   "irradiance": {
+    "0-200 W/m2": {
+     "n": 1102,
+     "ground": 14.361958,
+     "nasa": 31.477719,
+     "nsrdb": 24.339151,
+     "mean_measured_kw": 59.295971
+    },
+    "200-500 W/m2": {
+     "n": 907,
+     "ground": 36.837851,
+     "nasa": 68.452014,
+     "nsrdb": 50.069984,
+     "mean_measured_kw": 255.080838
+    },
+    "500-800 W/m2": {
+     "n": 738,
+     "ground": 44.115791,
+     "nasa": 63.07624,
+     "nsrdb": 50.940204,
+     "mean_measured_kw": 469.328347
+    },
+    "over 800 W/m2": {
+     "n": 967,
+     "ground": 50.078648,
+     "nasa": 66.777104,
+     "nsrdb": 52.798296,
+     "mean_measured_kw": 600.022994
+    }
+   },
+   "temperature": {
+    "10-20 C": {
+     "n": 1300,
+     "ground": 33.132606,
+     "nasa": 59.996809,
+     "nsrdb": 42.295144,
+     "mean_measured_kw": 284.153292
+    },
+    "20-30 C": {
+     "n": 1544,
+     "ground": 36.674331,
+     "nasa": 51.844361,
+     "nsrdb": 43.283957,
+     "mean_measured_kw": 356.983831
+    },
+    "over 30 C": {
+     "n": 525,
+     "ground": 43.476583,
+     "nasa": 58.709818,
+     "nsrdb": 50.508686,
+     "mean_measured_kw": 452.074667
+    },
+    "under 10 C": {
+     "n": 345,
+     "ground": 22.317546,
+     "nasa": 55.16507,
+     "nsrdb": 36.388013,
+     "mean_measured_kw": 189.471072
+    }
+   },
+   "sky": {
+    "clear": {
+     "n": 2688,
+     "ground": 38.464398,
+     "nasa": 51.385214,
+     "nsrdb": 41.081104,
+     "mean_measured_kw": 376.304909
+    },
+    "cloudy": {
+     "n": 350,
+     "ground": 14.229973,
+     "nasa": 69.564592,
+     "nsrdb": 34.206022,
+     "mean_measured_kw": 90.444343
+    },
+    "partly cloudy": {
+     "n": 676,
+     "ground": 32.321777,
+     "nasa": 67.19983,
+     "nsrdb": 56.933324,
+     "mean_measured_kw": 266.458461
+    }
+   }
+  }
+ },
+ "manifest": {
+  "experiment_id": "E09",
+  "experiment_name": "Error by weather and season",
+  "run_id": "20261230T113527Z-08abfeea",
+  "created_at_utc": "2026-12-30T11:35:27+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E09",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "08abfeea4060a06b13bd55feb20b584bebbcf7b65515c9994cf6cc81797e63f7",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 0.1,
+  "result_sha256": "f09d63c1bb2d88166c05e209954c02412d3fae1b361c128ccd442a08c736840d",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "ef6cdcf4a036a2a023f4a2f874a6a06afd8c7f136fc60ba3f440fb297c3f9c17",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "516f552f6f4a764e2bf5cd4c6f22f76cc23a0960fa80e04f66c67c0b4d7462f9"
+  },
+  "experiment_code_hash": "a70bee0d334974565c5b5698d414bc6637caa6bdccd823bbad2efd560ecfb7f0",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

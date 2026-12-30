@@ -1,0 +1,2085 @@
+{
+ "experiment": "e18_seeds",
+ "title": "Luck of the random seed",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 8.2,
+ "result": {
+  "rows": [
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     37.177226,
+     37.063665,
+     37.064415,
+     36.992362,
+     36.994896
+    ],
+    "mean": 37.058513,
+    "seed_sd": 0.075129,
+    "ensemble_mae": 37.038954,
+    "ensemble_gain": 0.019558,
+    "interval_time": [
+     -10.171775,
+     -5.730775
+    ],
+    "interval_time_and_seeds": [
+     -10.161574,
+     -5.718406
+    ]
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     36.126692,
+     36.092871,
+     36.037184,
+     36.159104,
+     36.076629
+    ],
+    "mean": 36.098496,
+    "seed_sd": 0.046737,
+    "ensemble_mae": 36.074651,
+    "ensemble_gain": 0.023845,
+    "interval_time": [
+     -8.316514,
+     -2.20528
+    ],
+    "interval_time_and_seeds": [
+     -8.293837,
+     -2.226476
+    ]
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     54.886368,
+     54.863189,
+     54.775457,
+     54.997178,
+     54.892918
+    ],
+    "mean": 54.883022,
+    "seed_sd": 0.079222,
+    "ensemble_mae": 54.85312,
+    "ensemble_gain": 0.029902,
+    "interval_time": [
+     -10.661405,
+     -1.783883
+    ],
+    "interval_time_and_seeds": [
+     -10.637933,
+     -1.800363
+    ]
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     56.010101,
+     55.982649,
+     56.068283,
+     55.923547,
+     55.95808
+    ],
+    "mean": 55.988532,
+    "seed_sd": 0.054796,
+    "ensemble_mae": 55.950234,
+    "ensemble_gain": 0.038297,
+    "interval_time": [
+     -6.168507,
+     5.66388
+    ],
+    "interval_time_and_seeds": [
+     -6.16877,
+     5.695782
+    ]
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     45.836766,
+     45.759255,
+     45.804958,
+     45.761563,
+     45.806922
+    ],
+    "mean": 45.793893,
+    "seed_sd": 0.033073,
+    "ensemble_mae": 45.770039,
+    "ensemble_gain": 0.023854,
+    "interval_time": [
+     -13.732435,
+     -5.436256
+    ],
+    "interval_time_and_seeds": [
+     -13.756897,
+     -5.433015
+    ]
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     45.545976,
+     45.469477,
+     45.500027,
+     45.492809,
+     45.619333
+    ],
+    "mean": 45.525524,
+    "seed_sd": 0.05933,
+    "ensemble_mae": 45.479788,
+    "ensemble_gain": 0.045737,
+    "interval_time": [
+     -9.585384,
+     2.084002
+    ],
+    "interval_time_and_seeds": [
+     -9.562486,
+     2.074093
+    ]
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     38.665179,
+     38.622384,
+     38.319514,
+     38.431725,
+     38.870219
+    ],
+    "mean": 38.581804,
+    "seed_sd": 0.213951,
+    "ensemble_mae": 38.486047,
+    "ensemble_gain": 0.095758,
+    "interval_time": [
+     -8.994976,
+     -3.905371
+    ],
+    "interval_time_and_seeds": [
+     -9.051897,
+     -3.866709
+    ]
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     38.298763,
+     38.210559,
+     37.778324,
+     38.208647,
+     38.430213
+    ],
+    "mean": 38.185301,
+    "seed_sd": 0.24478,
+    "ensemble_mae": 38.092638,
+    "ensemble_gain": 0.092663,
+    "interval_time": [
+     -6.648385,
+     0.468916
+    ],
+    "interval_time_and_seeds": [
+     -6.541309,
+     0.46286
+    ]
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     55.536417,
+     55.799067,
+     55.576831,
+     55.753706,
+     55.871684
+    ],
+    "mean": 55.707541,
+    "seed_sd": 0.144758,
+    "ensemble_mae": 55.597793,
+    "ensemble_gain": 0.109748,
+    "interval_time": [
+     -9.815506,
+     -1.031346
+    ],
+    "interval_time_and_seeds": [
+     -9.781765,
+     -1.045527
+    ]
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     58.970045,
+     58.477465,
+     58.620883,
+     58.543137,
+     58.333522
+    ],
+    "mean": 58.589011,
+    "seed_sd": 0.23771,
+    "ensemble_mae": 58.458646,
+    "ensemble_gain": 0.130364,
+    "interval_time": [
+     -4.200843,
+     9.079675
+    ],
+    "interval_time_and_seeds": [
+     -4.193249,
+     9.082251
+    ]
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     46.173812,
+     46.339139,
+     46.470856,
+     46.162394,
+     46.252302
+    ],
+    "mean": 46.279701,
+    "seed_sd": 0.128255,
+    "ensemble_mae": 46.180335,
+    "ensemble_gain": 0.099365,
+    "interval_time": [
+     -13.134596,
+     -4.937024
+    ],
+    "interval_time_and_seeds": [
+     -13.15052,
+     -4.968983
+    ]
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     47.243676,
+     47.123757,
+     47.166639,
+     47.072297,
+     47.173786
+    ],
+    "mean": 47.156031,
+    "seed_sd": 0.063566,
+    "ensemble_mae": 47.046285,
+    "ensemble_gain": 0.109746,
+    "interval_time": [
+     -8.08422,
+     4.314239
+    ],
+    "interval_time_and_seeds": [
+     -8.131453,
+     4.327993
+    ]
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     38.68296,
+     38.878327,
+     37.798801,
+     39.24652,
+     37.902104
+    ],
+    "mean": 38.501742,
+    "seed_sd": 0.629095,
+    "ensemble_mae": 38.208951,
+    "ensemble_gain": 0.292792,
+    "interval_time": [
+     -7.932157,
+     -5.051795
+    ],
+    "interval_time_and_seeds": [
+     -8.043254,
+     -4.924825
+    ]
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     37.524126,
+     37.216481,
+     37.181084,
+     38.308207,
+     36.89685
+    ],
+    "mean": 37.42535,
+    "seed_sd": 0.541248,
+    "ensemble_mae": 37.074489,
+    "ensemble_gain": 0.350861,
+    "interval_time": [
+     -6.479306,
+     -1.497667
+    ],
+    "interval_time_and_seeds": [
+     -6.473864,
+     -1.47103
+    ]
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     54.290539,
+     53.698699,
+     54.216422,
+     56.442996,
+     54.32977
+    ],
+    "mean": 54.595685,
+    "seed_sd": 1.06358,
+    "ensemble_mae": 54.288414,
+    "ensemble_gain": 0.307271,
+    "interval_time": [
+     -10.499443,
+     -2.383839
+    ],
+    "interval_time_and_seeds": [
+     -10.464923,
+     -2.281597
+    ]
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     56.391029,
+     54.917094,
+     54.479397,
+     57.004269,
+     56.63045
+    ],
+    "mean": 55.884448,
+    "seed_sd": 1.115469,
+    "ensemble_mae": 55.574881,
+    "ensemble_gain": 0.309567,
+    "interval_time": [
+     -5.791579,
+     5.048676
+    ],
+    "interval_time_and_seeds": [
+     -5.968256,
+     5.054534
+    ]
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     44.989761,
+     44.851081,
+     44.196907,
+     45.709534,
+     45.444906
+    ],
+    "mean": 45.038438,
+    "seed_sd": 0.583359,
+    "ensemble_mae": 44.598006,
+    "ensemble_gain": 0.440432,
+    "interval_time": [
+     -14.25123,
+     -6.019741
+    ],
+    "interval_time_and_seeds": [
+     -14.289326,
+     -6.096711
+    ]
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     42.994699,
+     42.468103,
+     42.729124,
+     45.0034,
+     44.917347
+    ],
+    "mean": 43.622535,
+    "seed_sd": 1.235759,
+    "ensemble_mae": 43.100503,
+    "ensemble_gain": 0.522031,
+    "interval_time": [
+     -10.586481,
+     -0.447208
+    ],
+    "interval_time_and_seeds": [
+     -10.664768,
+     -0.422028
+    ]
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     37.14005,
+     37.115673,
+     37.20722,
+     37.19644,
+     37.123284
+    ],
+    "mean": 37.156533,
+    "seed_sd": 0.042452,
+    "ensemble_mae": 37.14218,
+    "ensemble_gain": 0.014354,
+    "interval_time": [
+     -10.041421,
+     -5.654566
+    ],
+    "interval_time_and_seeds": [
+     -10.043122,
+     -5.641327
+    ]
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     35.530747,
+     35.605534,
+     35.631784,
+     35.575408,
+     35.617512
+    ],
+    "mean": 35.592197,
+    "seed_sd": 0.040137,
+    "ensemble_mae": 35.574106,
+    "ensemble_gain": 0.018091,
+    "interval_time": [
+     -8.737889,
+     -2.806485
+    ],
+    "interval_time_and_seeds": [
+     -8.739836,
+     -2.813973
+    ]
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     54.998118,
+     54.98175,
+     54.991605,
+     55.104367,
+     55.079705
+    ],
+    "mean": 55.031109,
+    "seed_sd": 0.056598,
+    "ensemble_mae": 55.013383,
+    "ensemble_gain": 0.017726,
+    "interval_time": [
+     -10.511531,
+     -1.742686
+    ],
+    "interval_time_and_seeds": [
+     -10.488593,
+     -1.748047
+    ]
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     55.48913,
+     55.468635,
+     55.43519,
+     55.44613,
+     55.462878
+    ],
+    "mean": 55.460392,
+    "seed_sd": 0.020848,
+    "ensemble_mae": 55.445315,
+    "ensemble_gain": 0.015077,
+    "interval_time": [
+     -6.515274,
+     4.88667
+    ],
+    "interval_time_and_seeds": [
+     -6.493528,
+     4.886639
+    ]
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     45.659777,
+     45.63282,
+     45.631867,
+     45.678398,
+     45.673279
+    ],
+    "mean": 45.655228,
+    "seed_sd": 0.021973,
+    "ensemble_mae": 45.6361,
+    "ensemble_gain": 0.019128,
+    "interval_time": [
+     -13.864401,
+     -5.551512
+    ],
+    "interval_time_and_seeds": [
+     -13.86272,
+     -5.54295
+    ]
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     44.852698,
+     44.716191,
+     44.718982,
+     44.75747,
+     44.786229
+    ],
+    "mean": 44.766314,
+    "seed_sd": 0.056324,
+    "ensemble_mae": 44.744257,
+    "ensemble_gain": 0.022057,
+    "interval_time": [
+     -10.301335,
+     1.219692
+    ],
+    "interval_time_and_seeds": [
+     -10.305904,
+     1.226438
+    ]
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     38.394676,
+     38.394676,
+     38.394676,
+     38.394676,
+     38.394676
+    ],
+    "mean": 38.394676,
+    "seed_sd": 0.0,
+    "ensemble_mae": 38.394676,
+    "ensemble_gain": 0.0,
+    "interval_time": [
+     -9.324989,
+     -3.994468
+    ],
+    "interval_time_and_seeds": [
+     -9.324989,
+     -3.994468
+    ]
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     37.26333,
+     37.26333,
+     37.26333,
+     37.26333,
+     37.26333
+    ],
+    "mean": 37.26333,
+    "seed_sd": 0.0,
+    "ensemble_mae": 37.26333,
+    "ensemble_gain": 0.0,
+    "interval_time": [
+     -7.281737,
+     -0.786579
+    ],
+    "interval_time_and_seeds": [
+     -7.281737,
+     -0.786579
+    ]
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     56.733602,
+     56.733602,
+     56.733602,
+     56.733602,
+     56.733602
+    ],
+    "mean": 56.733602,
+    "seed_sd": 0.0,
+    "ensemble_mae": 56.733602,
+    "ensemble_gain": -0.0,
+    "interval_time": [
+     -8.879413,
+     0.118797
+    ],
+    "interval_time_and_seeds": [
+     -8.879413,
+     0.118797
+    ]
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     58.472632,
+     58.472632,
+     58.472632,
+     58.472632,
+     58.472632
+    ],
+    "mean": 58.472632,
+    "seed_sd": 0.0,
+    "ensemble_mae": 58.472632,
+    "ensemble_gain": 0.0,
+    "interval_time": [
+     -4.307386,
+     8.98635
+    ],
+    "interval_time_and_seeds": [
+     -4.307386,
+     8.98635
+    ]
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     47.196333,
+     47.196333,
+     47.196333,
+     47.196333,
+     47.196333
+    ],
+    "mean": 47.196333,
+    "seed_sd": 0.0,
+    "ensemble_mae": 47.196333,
+    "ensemble_gain": 0.0,
+    "interval_time": [
+     -12.481736,
+     -3.794927
+    ],
+    "interval_time_and_seeds": [
+     -12.481736,
+     -3.794927
+    ]
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     47.423717,
+     47.423717,
+     47.423717,
+     47.423717,
+     47.423717
+    ],
+    "mean": 47.423717,
+    "seed_sd": 0.0,
+    "ensemble_mae": 47.423717,
+    "ensemble_gain": 0.0,
+    "interval_time": [
+     -7.721774,
+     4.334523
+    ],
+    "interval_time_and_seeds": [
+     -7.721774,
+     4.334523
+    ]
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     38.616811,
+     38.213267,
+     38.258693,
+     38.531853,
+     38.393023
+    ],
+    "mean": 38.402729,
+    "seed_sd": 0.172656,
+    "ensemble_mae": 38.315864,
+    "ensemble_gain": 0.086865,
+    "interval_time": [
+     -9.29239,
+     -3.986025
+    ],
+    "interval_time_and_seeds": [
+     -9.347055,
+     -3.967457
+    ]
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     38.585794,
+     37.900512,
+     38.08919,
+     38.481559,
+     38.087984
+    ],
+    "mean": 38.229008,
+    "seed_sd": 0.290872,
+    "ensemble_mae": 38.13273,
+    "ensemble_gain": 0.096278,
+    "interval_time": [
+     -6.478661,
+     0.438109
+    ],
+    "interval_time_and_seeds": [
+     -6.456763,
+     0.508132
+    ]
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     56.193303,
+     56.112838,
+     55.992017,
+     56.355575,
+     56.172017
+    ],
+    "mean": 56.16515,
+    "seed_sd": 0.132111,
+    "ensemble_mae": 56.039485,
+    "ensemble_gain": 0.125665,
+    "interval_time": [
+     -9.404437,
+     -0.456685
+    ],
+    "interval_time_and_seeds": [
+     -9.437443,
+     -0.462305
+    ]
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     58.570861,
+     58.358688,
+     58.639122,
+     58.416041,
+     58.551566
+    ],
+    "mean": 58.507256,
+    "seed_sd": 0.115964,
+    "ensemble_mae": 58.385986,
+    "ensemble_gain": 0.121269,
+    "interval_time": [
+     -4.318573,
+     9.073591
+    ],
+    "interval_time_and_seeds": [
+     -4.237654,
+     9.111175
+    ]
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     46.99996,
+     46.743658,
+     46.63536,
+     46.742945,
+     46.496452
+    ],
+    "mean": 46.723675,
+    "seed_sd": 0.184753,
+    "ensemble_mae": 46.629204,
+    "ensemble_gain": 0.094471,
+    "interval_time": [
+     -12.88762,
+     -4.319849
+    ],
+    "interval_time_and_seeds": [
+     -12.887103,
+     -4.331912
+    ]
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     47.289649,
+     47.391091,
+     47.266032,
+     47.417647,
+     47.278291
+    ],
+    "mean": 47.328542,
+    "seed_sd": 0.070352,
+    "ensemble_mae": 47.22625,
+    "ensemble_gain": 0.102292,
+    "interval_time": [
+     -7.890349,
+     4.391028
+    ],
+    "interval_time_and_seeds": [
+     -7.919209,
+     4.354621
+    ]
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     38.53725,
+     38.549976,
+     38.246338,
+     38.663965,
+     38.461637
+    ],
+    "mean": 38.491833,
+    "seed_sd": 0.155123,
+    "ensemble_mae": 38.379682,
+    "ensemble_gain": 0.112151,
+    "interval_time": [
+     -9.081133,
+     -3.99088
+    ],
+    "interval_time_and_seeds": [
+     -9.07753,
+     -3.943248
+    ]
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     37.36803,
+     37.427451,
+     37.533258,
+     37.52356,
+     37.555558
+    ],
+    "mean": 37.481571,
+    "seed_sd": 0.080202,
+    "ensemble_mae": 37.369609,
+    "ensemble_gain": 0.111962,
+    "interval_time": [
+     -7.092158,
+     -0.510191
+    ],
+    "interval_time_and_seeds": [
+     -7.080195,
+     -0.520775
+    ]
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     55.666025,
+     55.728361,
+     55.618742,
+     55.561922,
+     55.606542
+    ],
+    "mean": 55.636318,
+    "seed_sd": 0.063413,
+    "ensemble_mae": 55.471036,
+    "ensemble_gain": 0.165282,
+    "interval_time": [
+     -9.877224,
+     -0.883942
+    ],
+    "interval_time_and_seeds": [
+     -9.815504,
+     -0.929369
+    ]
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     58.240939,
+     58.393491,
+     58.328939,
+     58.647714,
+     58.26436
+    ],
+    "mean": 58.375089,
+    "seed_sd": 0.163592,
+    "ensemble_mae": 58.223285,
+    "ensemble_gain": 0.151804,
+    "interval_time": [
+     -4.490729,
+     8.771424
+    ],
+    "interval_time_and_seeds": [
+     -4.474153,
+     8.77597
+    ]
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     46.198912,
+     46.035036,
+     46.127811,
+     46.144955,
+     46.128348
+    ],
+    "mean": 46.127012,
+    "seed_sd": 0.059063,
+    "ensemble_mae": 45.985649,
+    "ensemble_gain": 0.141363,
+    "interval_time": [
+     -13.357554,
+     -5.064418
+    ],
+    "interval_time_and_seeds": [
+     -13.340043,
+     -5.056443
+    ]
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     46.555772,
+     46.363593,
+     46.323216,
+     46.296322,
+     46.331677
+    ],
+    "mean": 46.374116,
+    "seed_sd": 0.104347,
+    "ensemble_mae": 46.190759,
+    "ensemble_gain": 0.183357,
+    "interval_time": [
+     -8.865229,
+     3.28704
+    ],
+    "interval_time_and_seeds": [
+     -8.877746,
+     3.290685
+    ]
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     36.407943,
+     36.407729,
+     36.437954,
+     36.312971,
+     36.418641
+    ],
+    "mean": 36.397048,
+    "seed_sd": 0.048583,
+    "ensemble_mae": 36.386683,
+    "ensemble_gain": 0.010364,
+    "interval_time": [
+     -10.980534,
+     -6.220907
+    ],
+    "interval_time_and_seeds": [
+     -10.976536,
+     -6.238605
+    ]
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     35.034664,
+     35.039449,
+     35.115091,
+     35.05031,
+     35.073241
+    ],
+    "mean": 35.062551,
+    "seed_sd": 0.032924,
+    "ensemble_mae": 35.046839,
+    "ensemble_gain": 0.015712,
+    "interval_time": [
+     -9.211512,
+     -3.358939
+    ],
+    "interval_time_and_seeds": [
+     -9.229619,
+     -3.350368
+    ]
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     54.290419,
+     54.312809,
+     54.292161,
+     54.218222,
+     54.320349
+    ],
+    "mean": 54.286792,
+    "seed_sd": 0.040456,
+    "ensemble_mae": 54.265336,
+    "ensemble_gain": 0.021456,
+    "interval_time": [
+     -11.212533,
+     -2.41451
+    ],
+    "interval_time_and_seeds": [
+     -11.19936,
+     -2.414351
+    ]
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     55.693727,
+     55.753479,
+     55.639532,
+     55.63716,
+     55.631737
+    ],
+    "mean": 55.671127,
+    "seed_sd": 0.052431,
+    "ensemble_mae": 55.648061,
+    "ensemble_gain": 0.023066,
+    "interval_time": [
+     -6.381304,
+     5.272436
+    ],
+    "interval_time_and_seeds": [
+     -6.39647,
+     5.266976
+    ]
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     44.889586,
+     44.766088,
+     44.769176,
+     44.804855,
+     44.786839
+    ],
+    "mean": 44.803309,
+    "seed_sd": 0.050665,
+    "ensemble_mae": 44.784954,
+    "ensemble_gain": 0.018355,
+    "interval_time": [
+     -14.746664,
+     -6.29445
+    ],
+    "interval_time_and_seeds": [
+     -14.763745,
+     -6.324701
+    ]
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     44.795782,
+     44.842549,
+     44.809348,
+     44.772272,
+     44.833014
+    ],
+    "mean": 44.810593,
+    "seed_sd": 0.028343,
+    "ensemble_mae": 44.788659,
+    "ensemble_gain": 0.021934,
+    "interval_time": [
+     -10.018638,
+     1.175897
+    ],
+    "interval_time_and_seeds": [
+     -10.019529,
+     1.18144
+    ]
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     37.661189,
+     37.63285,
+     37.630893,
+     37.544298,
+     37.810971
+    ],
+    "mean": 37.65604,
+    "seed_sd": 0.097065,
+    "ensemble_mae": 37.625744,
+    "ensemble_gain": 0.030296,
+    "interval_time": [
+     -9.764718,
+     -5.049452
+    ],
+    "interval_time_and_seeds": [
+     -9.772099,
+     -5.051282
+    ]
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     36.628489,
+     36.573401,
+     36.599514,
+     36.587757,
+     36.736845
+    ],
+    "mean": 36.625201,
+    "seed_sd": 0.065613,
+    "ensemble_mae": 36.602061,
+    "ensemble_gain": 0.02314,
+    "interval_time": [
+     -7.869684,
+     -1.567129
+    ],
+    "interval_time_and_seeds": [
+     -7.871741,
+     -1.553669
+    ]
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     54.281502,
+     54.203977,
+     54.214886,
+     54.253232,
+     54.269656
+    ],
+    "mean": 54.244651,
+    "seed_sd": 0.033901,
+    "ensemble_mae": 54.19001,
+    "ensemble_gain": 0.054641,
+    "interval_time": [
+     -11.08874,
+     -2.519033
+    ],
+    "interval_time_and_seeds": [
+     -11.09758,
+     -2.530493
+    ]
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     57.481689,
+     57.399821,
+     57.303308,
+     57.172058,
+     57.351332
+    ],
+    "mean": 57.341642,
+    "seed_sd": 0.115455,
+    "ensemble_mae": 57.269875,
+    "ensemble_gain": 0.071766,
+    "interval_time": [
+     -5.154386,
+     7.324229
+    ],
+    "interval_time_and_seeds": [
+     -5.1801,
+     7.332234
+    ]
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     45.225912,
+     45.443996,
+     45.134829,
+     45.236305,
+     45.220657
+    ],
+    "mean": 45.25234,
+    "seed_sd": 0.114565,
+    "ensemble_mae": 45.205822,
+    "ensemble_gain": 0.046518,
+    "interval_time": [
+     -14.170422,
+     -6.069068
+    ],
+    "interval_time_and_seeds": [
+     -14.169054,
+     -6.062802
+    ]
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     45.777698,
+     45.381042,
+     45.694386,
+     45.628145,
+     45.932111
+    ],
+    "mean": 45.682676,
+    "seed_sd": 0.203311,
+    "ensemble_mae": 45.628469,
+    "ensemble_gain": 0.054207,
+    "interval_time": [
+     -9.350125,
+     2.320051
+    ],
+    "interval_time_and_seeds": [
+     -9.34826,
+     2.383425
+    ]
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     37.566365,
+     37.583997,
+     37.482557,
+     37.533068,
+     37.56774
+    ],
+    "mean": 37.546745,
+    "seed_sd": 0.040375,
+    "ensemble_mae": 37.519609,
+    "ensemble_gain": 0.027136,
+    "interval_time": [
+     -9.994338,
+     -5.109489
+    ],
+    "interval_time_and_seeds": [
+     -9.978009,
+     -5.090852
+    ]
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     36.593142,
+     36.635691,
+     36.576881,
+     36.724759,
+     36.673982
+    ],
+    "mean": 36.640891,
+    "seed_sd": 0.060277,
+    "ensemble_mae": 36.612153,
+    "ensemble_gain": 0.028738,
+    "interval_time": [
+     -7.903832,
+     -1.472748
+    ],
+    "interval_time_and_seeds": [
+     -7.929507,
+     -1.455207
+    ]
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     54.526473,
+     54.578954,
+     54.515962,
+     54.362433,
+     54.313019
+    ],
+    "mean": 54.459368,
+    "seed_sd": 0.114914,
+    "ensemble_mae": 54.378071,
+    "ensemble_gain": 0.081298,
+    "interval_time": [
+     -10.820465,
+     -2.343162
+    ],
+    "interval_time_and_seeds": [
+     -10.856844,
+     -2.37557
+    ]
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     57.196661,
+     57.306368,
+     57.200302,
+     56.97626,
+     57.126762
+    ],
+    "mean": 57.161271,
+    "seed_sd": 0.121705,
+    "ensemble_mae": 57.078037,
+    "ensemble_gain": 0.083234,
+    "interval_time": [
+     -5.374781,
+     7.253529
+    ],
+    "interval_time_and_seeds": [
+     -5.421514,
+     7.293472
+    ]
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     45.350367,
+     45.274994,
+     45.314568,
+     45.093626,
+     45.271276
+    ],
+    "mean": 45.260966,
+    "seed_sd": 0.098959,
+    "ensemble_mae": 45.218521,
+    "ensemble_gain": 0.042445,
+    "interval_time": [
+     -14.19235,
+     -5.896249
+    ],
+    "interval_time_and_seeds": [
+     -14.187985,
+     -5.927956
+    ]
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     45.910277,
+     45.891277,
+     45.811917,
+     45.863283,
+     45.675781
+    ],
+    "mean": 45.830507,
+    "seed_sd": 0.094096,
+    "ensemble_mae": 45.770341,
+    "ensemble_gain": 0.060166,
+    "interval_time": [
+     -9.241702,
+     2.655532
+    ],
+    "interval_time_and_seeds": [
+     -9.288697,
+     2.669716
+    ]
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     37.174563,
+     37.560541,
+     35.670629,
+     37.601207,
+     38.424821
+    ],
+    "mean": 37.286352,
+    "seed_sd": 1.011618,
+    "ensemble_mae": 36.91654,
+    "ensemble_gain": 0.369812,
+    "interval_time": [
+     -9.173645,
+     -6.261714
+    ],
+    "interval_time_and_seeds": [
+     -9.444181,
+     -6.123395
+    ]
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     37.074765,
+     36.287732,
+     36.391686,
+     37.211692,
+     36.612395
+    ],
+    "mean": 36.715654,
+    "seed_sd": 0.410411,
+    "ensemble_mae": 36.32224,
+    "ensemble_gain": 0.393415,
+    "interval_time": [
+     -7.248916,
+     -2.231525
+    ],
+    "interval_time_and_seeds": [
+     -7.251096,
+     -2.191284
+    ]
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     55.550028,
+     55.239694,
+     54.83243,
+     54.955493,
+     54.056026
+    ],
+    "mean": 54.926734,
+    "seed_sd": 0.559976,
+    "ensemble_mae": 54.58398,
+    "ensemble_gain": 0.342755,
+    "interval_time": [
+     -10.458018,
+     -1.885394
+    ],
+    "interval_time_and_seeds": [
+     -10.549466,
+     -1.817621
+    ]
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     56.557976,
+     57.308275,
+     56.335658,
+     57.633221,
+     55.444986
+    ],
+    "mean": 56.656023,
+    "seed_sd": 0.860117,
+    "ensemble_mae": 56.30033,
+    "ensemble_gain": 0.355694,
+    "interval_time": [
+     -5.521816,
+     5.960341
+    ],
+    "interval_time_and_seeds": [
+     -5.569212,
+     5.880039
+    ]
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     45.21543,
+     45.810133,
+     45.052247,
+     47.541717,
+     45.875557
+    ],
+    "mean": 45.899017,
+    "seed_sd": 0.986309,
+    "ensemble_mae": 45.599443,
+    "ensemble_gain": 0.299574,
+    "interval_time": [
+     -13.382245,
+     -5.240158
+    ],
+    "interval_time_and_seeds": [
+     -13.314877,
+     -4.987928
+    ]
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     43.397629,
+     44.283728,
+     43.843105,
+     45.312447,
+     44.885473
+    ],
+    "mean": 44.344477,
+    "seed_sd": 0.771561,
+    "ensemble_mae": 43.903616,
+    "ensemble_gain": 0.44086,
+    "interval_time": [
+     -9.910639,
+     0.277068
+    ],
+    "interval_time_and_seeds": [
+     -9.895263,
+     0.298522
+    ]
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "source": "ground",
+    "period": "test",
+    "seed_maes": [
+     38.620182,
+     37.64074,
+     37.255702,
+     38.041569,
+     37.728693
+    ],
+    "mean": 37.857377,
+    "seed_sd": 0.510221,
+    "ensemble_mae": 37.630496,
+    "ensemble_gain": 0.226881,
+    "interval_time": [
+     -8.510784,
+     -5.767452
+    ],
+    "interval_time_and_seeds": [
+     -8.622148,
+     -5.678841
+    ]
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "source": "ground",
+    "period": "unseen",
+    "seed_maes": [
+     36.748715,
+     37.343897,
+     36.092733,
+     36.5822,
+     36.04746
+    ],
+    "mean": 36.563001,
+    "seed_sd": 0.531881,
+    "ensemble_mae": 36.222188,
+    "ensemble_gain": 0.340813,
+    "interval_time": [
+     -7.30381,
+     -2.431529
+    ],
+    "interval_time_and_seeds": [
+     -7.304505,
+     -2.346251
+    ]
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "source": "nasa",
+    "period": "test",
+    "seed_maes": [
+     53.827634,
+     53.358199,
+     53.911877,
+     54.164678,
+     53.944601
+    ],
+    "mean": 53.841398,
+    "seed_sd": 0.297405,
+    "ensemble_mae": 53.564389,
+    "ensemble_gain": 0.277009,
+    "interval_time": [
+     -11.230294,
+     -3.298324
+    ],
+    "interval_time_and_seeds": [
+     -11.198531,
+     -3.277759
+    ]
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "source": "nasa",
+    "period": "unseen",
+    "seed_maes": [
+     57.119932,
+     55.355162,
+     55.48394,
+     55.036579,
+     56.888808
+    ],
+    "mean": 55.976884,
+    "seed_sd": 0.955494,
+    "ensemble_mae": 55.65845,
+    "ensemble_gain": 0.318435,
+    "interval_time": [
+     -5.793297,
+     5.06045
+    ],
+    "interval_time_and_seeds": [
+     -5.916762,
+     5.110019
+    ]
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "source": "nsrdb",
+    "period": "test",
+    "seed_maes": [
+     44.97255,
+     45.847199,
+     46.0527,
+     45.386306,
+     46.369802
+    ],
+    "mean": 45.725711,
+    "seed_sd": 0.552038,
+    "ensemble_mae": 45.497811,
+    "ensemble_gain": 0.2279,
+    "interval_time": [
+     -13.364637,
+     -5.604698
+    ],
+    "interval_time_and_seeds": [
+     -13.36555,
+     -5.546781
+    ]
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "source": "nsrdb",
+    "period": "unseen",
+    "seed_maes": [
+     43.50476,
+     43.482102,
+     43.45156,
+     42.959301,
+     43.194957
+    ],
+    "mean": 43.318536,
+    "seed_sd": 0.236353,
+    "ensemble_mae": 42.976872,
+    "ensemble_gain": 0.341664,
+    "interval_time": [
+     -10.753389,
+     -0.927178
+    ],
+    "interval_time_and_seeds": [
+     -10.621674,
+     -0.949848
+    ]
+   }
+  ],
+  "times_best_in_2023_by_seed": {
+   "ground": {
+    "Physics + random forest residual": 5
+   },
+   "nasa": {
+    "Neural network": 2,
+    "Extra trees": 1,
+    "Physics + neural residual": 1,
+    "Physics-regularized neural network": 1
+   },
+   "nsrdb": {
+    "Neural network": 3,
+    "Physics-regularized neural network": 2
+   }
+  },
+  "seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "Three different quantities: one seed's score, the expected score over seeds, and the score of the averaged prediction (ensemble)."
+ },
+ "manifest": {
+  "experiment_id": "E18",
+  "experiment_name": "Luck of the random seed",
+  "run_id": "20261230T115947Z-aed41004",
+  "created_at_utc": "2026-12-30T11:59:47+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E18",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "aed41004cfc81534a2da46950a93878dda0ac2ff9ddba5be823cfc4cf27b63ec",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 8.2,
+  "result_sha256": "c589861fa9474b3504fa0f5c928402ceb0ba7c1e2383c6cc43fef60cfdc81137",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "21e9c6db1cf07710e981f3878cb9fa257fcc93a4414857f5050687e5f070271b",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "1089eceebe3e2c68413f10826f87930e7960d96829517e1848ef9e2371361ce9"
+  },
+  "experiment_code_hash": "daa7d532582897422f45aae2f8eb6348a6f3fb1bfb888ed55b50de22c3017d17",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

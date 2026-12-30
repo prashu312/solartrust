@@ -1,0 +1,69 @@
+{
+ "system_id": 9068,
+ "name": "SR_CO",
+ "location": "Kersey, Colorado",
+ "latitude": 40.3864,
+ "longitude": -104.5512,
+ "elevation_m": 1407,
+ "timezone": "America/Denver",
+ "dc_kwp": 4737.6,
+ "ac_capacity_kw": 3820.0,
+ "module": "CdTe, 117.5 W, 40,320 modules",
+ "gamma_pdc": -0.0028,
+ "mount": "single-axis tracker, axis north-south, horizontal",
+ "sensor_health": {
+  "poa_1_wm2": {
+   "2018": 710.6341666666667,
+   "2019": 0.0,
+   "2020": 0.0,
+   "2021": 0.0,
+   "2022": 0.0,
+   "2023": 708.2070833333332
+  },
+  "poa_2_wm2": {
+   "2018": 712.3449999999999,
+   "2019": 681.3291666666667,
+   "2020": 665.1608333333334,
+   "2021": 621.9416666666666,
+   "2022": 0.0,
+   "2023": 741.11875
+  },
+  "meter_kw": {
+   "2018": 2742.1666666666665,
+   "2019": 2673.4166666666665,
+   "2020": 2525.75,
+   "2021": 2558.4166666666665,
+   "2022": 2643.1666666666665,
+   "2023": 2484.9166666666665
+  }
+ },
+ "sensor_note": "Median around midday. A light sensor at zero while the meter runs normally has failed; the irradiance columns are therefore not used as inputs.",
+ "clock_check": {
+  "sensor": "pyranometer_(class_a)_pad_2_poa_irradiance_(w/m2)_o_149725",
+  "centre_of_light_label_hour": 12.66,
+  "solar_noon_by_convention": {
+   "America/Denver (daylight saving)": 12.99,
+   "UTC-7 all year": 11.99,
+   "UTC": 18.99
+  },
+  "chosen": "America/Denver (daylight saving)"
+ },
+ "hours": 51119,
+ "meter_hours": 51109,
+ "poa_hours": 51109,
+ "highest_meter_kw": 3782.75,
+ "sha256": "87337e8b4a1a42a83fa09294bc7e777cdd87163db925cfc4c14f2d654699ea04",
+ "source": "PVDAQ 2023 Solar Data Prize, system 9068, CC BY 4.0",
+ "files": {
+  "9068_ac_power_data.csv": "d0f7381abfaad9f53ae74fca7c6761aecbc344e595faf316406c3b081f0d1548",
+  "9068_irradiance_data.csv": "48a0b97014cba3f33ee8cc892c77e618f3995a2073d759672db3f809d351d5a9",
+  "9068_meter_pf_data.csv": "668812ced36f8dbd02ec667e378c6a2a5d1a0146e14ab357efe1744a520c1dca",
+  "9068_system_metadata.json": "6861ae58145427dd790315257feef95b6ed5067fe5b5378dc5b2fa4acc23937f",
+  "nasa_9068_2018.json": "216fc83548dac6ccdd575829b94f94c7e5a1be2a0f0bdcaacfebccbd8dad467e",
+  "nasa_9068_2019.json": "0f5d98bbc25d7a24f576018c57641d79038ba7beb7c2387307633455ba7cf896",
+  "nasa_9068_2020.json": "fa61bc7395d350fa941efa9be1bc1b1073deb0aa50d62fc80ba892b5d2bf9da7",
+  "nasa_9068_2021.json": "689ec78474466d8d10bcd571026a6dcce2dc4de4db594f92d96592b2144b48c2",
+  "nasa_9068_2022.json": "108885a596f2b1371f758471bfb6bb054142bd019715f27b23b8f332acc4955a",
+  "nasa_9068_2023.json": "e7c5b39941df9020b6914ef44a322e62e02d06944f09cdfa1b7831070dae9227"
+ }
+}

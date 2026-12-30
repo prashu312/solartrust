@@ -1,0 +1,855 @@
+{
+ "experiment": "e25_ensembles",
+ "title": "Combining models",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 330.1,
+ "result": {
+  "results": {
+   "ground": {
+    "members": [
+     "Physics only",
+     "Ridge regression",
+     "Random forest",
+     "Support vector regression",
+     "Physics + random forest residual",
+     "Physics + XGBoost residual",
+     "Physics + LightGBM residual",
+     "Physics + neural residual",
+     "Physics-regularized neural network"
+    ],
+    "best_single": "Physics + neural residual",
+    "weights": {
+     "Validation-weighted": {
+      "physics": 0.076257,
+      "ridge": 0.080543,
+      "forest": 0.118198,
+      "svr": 0.110116,
+      "hybrid_forest": 0.123896,
+      "hybrid_xgboost": 0.120267,
+      "hybrid_lightgbm": 0.118179,
+      "hybrid_mlp": 0.130445,
+      "physics_mlp": 0.1221
+     },
+     "Stacking": {
+      "physics": 0.237953,
+      "ridge": 0.0,
+      "forest": 0.514527,
+      "svr": 0.0,
+      "hybrid_forest": 0.165072,
+      "hybrid_xgboost": 0.089311,
+      "hybrid_lightgbm": 0.0,
+      "hybrid_mlp": 0.0,
+      "physics_mlp": 0.0
+     }
+    },
+    "regime_choice": [
+     "Physics + random forest residual",
+     "Physics + neural residual",
+     "Physics + neural residual"
+    ],
+    "out_of_fold_hours": 6342,
+    "test": {
+     "Best single model": {
+      "mae": 37.174563,
+      "change": null
+     },
+     "Simple average": {
+      "mae": 37.420558,
+      "change": {
+       "difference": 0.245995,
+       "ci": [
+        -0.74553,
+        1.364819
+       ],
+       "upper_one_sided_95": 1.213218,
+       "p_value": 0.641679,
+       "standard_error": 0.540177,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Validation-weighted": {
+      "mae": 37.208295,
+      "change": {
+       "difference": 0.033732,
+       "ci": [
+        -0.947555,
+        1.141877
+       ],
+       "upper_one_sided_95": 1.007047,
+       "p_value": 0.952024,
+       "standard_error": 0.541016,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Stacking": {
+      "mae": 36.287576,
+      "change": {
+       "difference": -0.886986,
+       "ci": [
+        -2.399789,
+        0.760936
+       ],
+       "upper_one_sided_95": 0.503269,
+       "p_value": 0.289855,
+       "standard_error": 0.817697,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Model chosen by sky condition": {
+      "mae": 36.102875,
+      "change": {
+       "difference": -1.071687,
+       "ci": [
+        -1.631981,
+        -0.466877
+       ],
+       "upper_one_sided_95": -0.551161,
+       "p_value": 0.001,
+       "standard_error": 0.304822,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Average, pulled to physics when members disagree": {
+      "mae": 38.141565,
+      "change": {
+       "difference": 0.967002,
+       "ci": [
+        -0.088449,
+        2.174154
+       ],
+       "upper_one_sided_95": 1.994052,
+       "p_value": 0.089955,
+       "standard_error": 0.571391,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     }
+    },
+    "unseen": {
+     "Best single model": {
+      "mae": 37.074765,
+      "change": null
+     },
+     "Simple average": {
+      "mae": 35.340455,
+      "change": {
+       "difference": -1.73431,
+       "ci": [
+        -2.918085,
+        -0.46469
+       ],
+       "upper_one_sided_95": -0.611586,
+       "p_value": 0.004998,
+       "standard_error": 0.637582,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Validation-weighted": {
+      "mae": 35.381335,
+      "change": {
+       "difference": -1.693429,
+       "ci": [
+        -2.850451,
+        -0.423448
+       ],
+       "upper_one_sided_95": -0.588227,
+       "p_value": 0.008496,
+       "standard_error": 0.633615,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Stacking": {
+      "mae": 33.682187,
+      "change": {
+       "difference": -3.392578,
+       "ci": [
+        -5.289368,
+        -1.539945
+       ],
+       "upper_one_sided_95": -1.822161,
+       "p_value": 0.001,
+       "standard_error": 0.950745,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Model chosen by sky condition": {
+      "mae": 35.289177,
+      "change": {
+       "difference": -1.785588,
+       "ci": [
+        -2.495233,
+        -1.104288
+       ],
+       "upper_one_sided_95": -1.205299,
+       "p_value": 0.0005,
+       "standard_error": 0.358747,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Average, pulled to physics when members disagree": {
+      "mae": 34.739494,
+      "change": {
+       "difference": -2.335271,
+       "ci": [
+        -3.667674,
+        -0.967425
+       ],
+       "upper_one_sided_95": -1.21796,
+       "p_value": 0.0005,
+       "standard_error": 0.673072,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     }
+    }
+   },
+   "nsrdb": {
+    "members": [
+     "Physics only",
+     "Ridge regression",
+     "Random forest",
+     "Support vector regression",
+     "Physics + random forest residual",
+     "Physics + XGBoost residual",
+     "Physics + LightGBM residual",
+     "Physics + neural residual",
+     "Physics-regularized neural network"
+    ],
+    "best_single": "Physics-regularized neural network",
+    "weights": {
+     "Validation-weighted": {
+      "physics": 0.081315,
+      "ridge": 0.073402,
+      "forest": 0.113634,
+      "svr": 0.119669,
+      "hybrid_forest": 0.116739,
+      "hybrid_xgboost": 0.119255,
+      "hybrid_lightgbm": 0.116359,
+      "hybrid_mlp": 0.129189,
+      "physics_mlp": 0.130438
+     },
+     "Stacking": {
+      "physics": 0.147588,
+      "ridge": 0.0,
+      "forest": 0.162662,
+      "svr": 0.0,
+      "hybrid_forest": 0.02825,
+      "hybrid_xgboost": 0.441374,
+      "hybrid_lightgbm": 0.0,
+      "hybrid_mlp": 0.20878,
+      "physics_mlp": 0.0
+     }
+    },
+    "regime_choice": [
+     "Support vector regression",
+     "Physics-regularized neural network",
+     "Physics + neural residual"
+    ],
+    "out_of_fold_hours": 6342,
+    "test": {
+     "Best single model": {
+      "mae": 44.97255,
+      "change": null
+     },
+     "Simple average": {
+      "mae": 45.503112,
+      "change": {
+       "difference": 0.530562,
+       "ci": [
+        -0.599226,
+        1.640359
+       ],
+       "upper_one_sided_95": 1.466068,
+       "p_value": 0.356822,
+       "standard_error": 0.582804,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Validation-weighted": {
+      "mae": 45.101684,
+      "change": {
+       "difference": 0.129134,
+       "ci": [
+        -0.947274,
+        1.176593
+       ],
+       "upper_one_sided_95": 1.045832,
+       "p_value": 0.818091,
+       "standard_error": 0.547627,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Stacking": {
+      "mae": 45.165212,
+      "change": {
+       "difference": 0.192662,
+       "ci": [
+        -1.024769,
+        1.438266
+       ],
+       "upper_one_sided_95": 1.243978,
+       "p_value": 0.752624,
+       "standard_error": 0.627327,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Model chosen by sky condition": {
+      "mae": 45.260031,
+      "change": {
+       "difference": 0.287481,
+       "ci": [
+        -0.361154,
+        0.861959
+       ],
+       "upper_one_sided_95": 0.757373,
+       "p_value": 0.361819,
+       "standard_error": 0.31415,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Average, pulled to physics when members disagree": {
+      "mae": 46.03796,
+      "change": {
+       "difference": 1.06541,
+       "ci": [
+        -0.620554,
+        2.698913
+       ],
+       "upper_one_sided_95": 2.454261,
+       "p_value": 0.208896,
+       "standard_error": 0.854235,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     }
+    },
+    "unseen": {
+     "Best single model": {
+      "mae": 43.50476,
+      "change": null
+     },
+     "Simple average": {
+      "mae": 42.956709,
+      "change": {
+       "difference": -0.548051,
+       "ci": [
+        -1.978105,
+        0.847741
+       ],
+       "upper_one_sided_95": 0.639385,
+       "p_value": 0.461269,
+       "standard_error": 0.725493,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Validation-weighted": {
+      "mae": 43.156591,
+      "change": {
+       "difference": -0.348169,
+       "ci": [
+        -1.618542,
+        0.991893
+       ],
+       "upper_one_sided_95": 0.769472,
+       "p_value": 0.601699,
+       "standard_error": 0.6691,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Stacking": {
+      "mae": 43.606492,
+      "change": {
+       "difference": 0.101732,
+       "ci": [
+        -1.250331,
+        1.510902
+       ],
+       "upper_one_sided_95": 1.326613,
+       "p_value": 0.881059,
+       "standard_error": 0.71605,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Model chosen by sky condition": {
+      "mae": 43.658831,
+      "change": {
+       "difference": 0.154071,
+       "ci": [
+        -0.528047,
+        0.891415
+       ],
+       "upper_one_sided_95": 0.743258,
+       "p_value": 0.667666,
+       "standard_error": 0.359761,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     },
+     "Average, pulled to physics when members disagree": {
+      "mae": 41.437351,
+      "change": {
+       "difference": -2.067409,
+       "ci": [
+        -4.03553,
+        -0.018334
+       ],
+       "upper_one_sided_95": -0.345849,
+       "p_value": 0.043978,
+       "standard_error": 1.028548,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        1,
+        1
+       ]
+      }
+     }
+    }
+   }
+  },
+  "note": "One random seed per member. The best single model is chosen on validation data, as it would be in practice."
+ },
+ "manifest": {
+  "experiment_id": "E25",
+  "experiment_name": "Combining models",
+  "run_id": "20261230T115214Z-6143b597",
+  "created_at_utc": "2026-12-30T11:52:14+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E25",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "6143b597f633fc4ac6bdc5fbbcc3996ffe2bf26047c3748836aacca888a8b308",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 330.1,
+  "result_sha256": "68c18482b1c0191e7d3ea77aefabd2b3f68855a0bcb83ec0f818112e66ea6c18",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "ce18e84ce4c9ef911fe4e81f33075d3e2e5ee39f52010bc5be8d2e675dc747b7",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "c61d0e2e308da930414a0de607e0848036ed6ce25c4fb721d177f5ac3f4db264"
+  },
+  "experiment_code_hash": "a79d1e8cb04a2d52545197a33e29a2709ff1cf338a0926a5fdba988ef6652799",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

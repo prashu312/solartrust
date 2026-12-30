@@ -1,0 +1,35 @@
+[project]
+name = "solartrust-backend"
+version = "1.0.0"
+description = "SolarTrust: independent solar generation assessment (API, physics, ML, reports)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi", "uvicorn", "pydantic>=2", "sqlalchemy>=2", "alembic",
+  "python-multipart", "pandas>=2.2,<3", "numpy", "pvlib", "scikit-learn", "httpx", "reportlab", "tzdata",
+  "scipy", "xgboost", "statsmodels", "openpyxl",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "ruff", "pypdf", "pypdfium2"]
+prep = ["h5py", "s3fs"]
+research = ["torch", "optuna", "river", "lightgbm", "catboost"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 170
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["B008", "B905", "SIM102", "E731", "E501", "E401", "E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["../tests/backend"]
+pythonpath = [".", "../tests/backend"]
+filterwarnings = ["ignore:The .generic. unit:DeprecationWarning", "ignore::DeprecationWarning:fastapi.*", "ignore:Using .httpx.*"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/studies_ext.py" = ["B023"]   # helpers are called inside the same loop step
+"**/copilot.py" = ["B023"]
+"**/multisite.py" = ["B023"]

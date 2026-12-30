@@ -1,0 +1,863 @@
+{
+ "experiment": "e27_pareto",
+ "title": "Accuracy against computing cost",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 45.9,
+ "result": {
+  "rows": {
+   "ground": [
+    {
+     "model": "hybrid_mlp",
+     "name": "Physics + neural residual",
+     "train_seconds": 1.153332,
+     "predict_ms_per_1000_hours": 1.651119,
+     "stored_kb": 27.886719,
+     "validation_mae": 30.321305,
+     "test_mae": 37.286352,
+     "unseen_mae": 36.715654,
+     "on_frontier": true
+    },
+    {
+     "model": "physics_mlp",
+     "name": "Physics-regularized neural network",
+     "train_seconds": 2.696593,
+     "predict_ms_per_1000_hours": 1.259467,
+     "stored_kb": 30.671875,
+     "validation_mae": 30.629256,
+     "test_mae": 37.857377,
+     "unseen_mae": 36.563001,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_forest",
+     "name": "Physics + random forest residual",
+     "train_seconds": 1.62519,
+     "predict_ms_per_1000_hours": 15.25298,
+     "stored_kb": 21780.519531,
+     "validation_mae": 30.65599,
+     "test_mae": 36.397048,
+     "unseen_mae": 35.062551,
+     "on_frontier": false
+    },
+    {
+     "model": "mlp",
+     "name": "Neural network",
+     "train_seconds": 1.633542,
+     "predict_ms_per_1000_hours": 1.248529,
+     "stored_kb": 29.171875,
+     "validation_mae": 30.919392,
+     "test_mae": 38.501742,
+     "unseen_mae": 37.42535,
+     "on_frontier": false
+    },
+    {
+     "model": "extra_trees",
+     "name": "Extra trees",
+     "train_seconds": 0.706367,
+     "predict_ms_per_1000_hours": 14.823686,
+     "stored_kb": 51552.272461,
+     "validation_mae": 31.158167,
+     "test_mae": 37.156533,
+     "unseen_mae": 35.592197,
+     "on_frontier": true
+    },
+    {
+     "model": "hybrid_xgboost",
+     "name": "Physics + XGBoost residual",
+     "train_seconds": 0.518685,
+     "predict_ms_per_1000_hours": 2.379733,
+     "stored_kb": 454.599609,
+     "validation_mae": 31.291389,
+     "test_mae": 37.65604,
+     "unseen_mae": 36.625201,
+     "on_frontier": true
+    },
+    {
+     "model": "forest",
+     "name": "Random forest",
+     "train_seconds": 1.380289,
+     "predict_ms_per_1000_hours": 15.019864,
+     "stored_kb": 35456.644531,
+     "validation_mae": 31.353481,
+     "test_mae": 37.058513,
+     "unseen_mae": 36.098496,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_lightgbm",
+     "name": "Physics + LightGBM residual",
+     "train_seconds": 0.144057,
+     "predict_ms_per_1000_hours": 5.79047,
+     "stored_kb": 450.235352,
+     "validation_mae": 31.413825,
+     "test_mae": 37.546745,
+     "unseen_mae": 36.640891,
+     "on_frontier": true
+    },
+    {
+     "model": "catboost",
+     "name": "CatBoost",
+     "train_seconds": 1.398073,
+     "predict_ms_per_1000_hours": 1.687503,
+     "stored_kb": 553.483398,
+     "validation_mae": 31.693361,
+     "test_mae": 38.491833,
+     "unseen_mae": 37.481571,
+     "on_frontier": false
+    },
+    {
+     "model": "hist_gb",
+     "name": "Histogram gradient boosting",
+     "train_seconds": 0.631832,
+     "predict_ms_per_1000_hours": 8.525572,
+     "stored_kb": 1064.092773,
+     "validation_mae": 32.045782,
+     "test_mae": 38.394676,
+     "unseen_mae": 37.26333,
+     "on_frontier": false
+    },
+    {
+     "model": "xgboost",
+     "name": "XGBoost",
+     "train_seconds": 0.703527,
+     "predict_ms_per_1000_hours": 2.713301,
+     "stored_kb": 912.705078,
+     "validation_mae": 32.061956,
+     "test_mae": 38.581804,
+     "unseen_mae": 38.185301,
+     "on_frontier": false
+    },
+    {
+     "model": "lightgbm",
+     "name": "LightGBM",
+     "train_seconds": 0.302991,
+     "predict_ms_per_1000_hours": 9.59834,
+     "stored_kb": 1160.181641,
+     "validation_mae": 32.331055,
+     "test_mae": 38.402729,
+     "unseen_mae": 38.229008,
+     "on_frontier": false
+    },
+    {
+     "model": "svr",
+     "name": "Support vector regression",
+     "train_seconds": 2.691318,
+     "predict_ms_per_1000_hours": 216.110636,
+     "stored_kb": 463.108398,
+     "validation_mae": 32.536025,
+     "test_mae": 40.63299,
+     "unseen_mae": 37.864583,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_ridge",
+     "name": "Physics + ridge residual",
+     "train_seconds": 0.004079,
+     "predict_ms_per_1000_hours": 0.895751,
+     "stored_kb": 1.273438,
+     "validation_mae": 34.443258,
+     "test_mae": 43.010884,
+     "unseen_mae": 40.649852,
+     "on_frontier": true
+    },
+    {
+     "model": "linear",
+     "name": "Linear regression",
+     "train_seconds": 0.003835,
+     "predict_ms_per_1000_hours": 1.116822,
+     "stored_kb": 1.352539,
+     "validation_mae": 38.028673,
+     "test_mae": 45.492202,
+     "unseen_mae": 43.531357,
+     "on_frontier": true
+    },
+    {
+     "model": "ridge",
+     "name": "Ridge regression",
+     "train_seconds": 0.003346,
+     "predict_ms_per_1000_hours": 0.946618,
+     "stored_kb": 1.210938,
+     "validation_mae": 38.043103,
+     "test_mae": 45.522153,
+     "unseen_mae": 43.530821,
+     "on_frontier": true
+    },
+    {
+     "model": "elastic",
+     "name": "Elastic net",
+     "train_seconds": 0.007252,
+     "predict_ms_per_1000_hours": 0.9608,
+     "stored_kb": 1.297852,
+     "validation_mae": 38.576465,
+     "test_mae": 46.573908,
+     "unseen_mae": 43.677557,
+     "on_frontier": false
+    },
+    {
+     "model": "physics",
+     "name": "Physics only",
+     "train_seconds": 4e-06,
+     "predict_ms_per_1000_hours": 0.78182,
+     "stored_kb": 0.0,
+     "validation_mae": 39.097496,
+     "test_mae": 44.864612,
+     "unseen_mae": 41.492427,
+     "on_frontier": true
+    }
+   ],
+   "nasa": [
+    {
+     "model": "mlp",
+     "name": "Neural network",
+     "train_seconds": 1.633542,
+     "predict_ms_per_1000_hours": 1.248529,
+     "stored_kb": 29.171875,
+     "validation_mae": 43.540118,
+     "test_mae": 54.595685,
+     "unseen_mae": 55.884448,
+     "on_frontier": true
+    },
+    {
+     "model": "physics_mlp",
+     "name": "Physics-regularized neural network",
+     "train_seconds": 2.696593,
+     "predict_ms_per_1000_hours": 1.259467,
+     "stored_kb": 30.671875,
+     "validation_mae": 44.099087,
+     "test_mae": 53.841398,
+     "unseen_mae": 55.976884,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_mlp",
+     "name": "Physics + neural residual",
+     "train_seconds": 1.153332,
+     "predict_ms_per_1000_hours": 1.651119,
+     "stored_kb": 27.886719,
+     "validation_mae": 44.318703,
+     "test_mae": 54.926734,
+     "unseen_mae": 56.656023,
+     "on_frontier": true
+    },
+    {
+     "model": "svr",
+     "name": "Support vector regression",
+     "train_seconds": 2.691318,
+     "predict_ms_per_1000_hours": 216.110636,
+     "stored_kb": 463.108398,
+     "validation_mae": 45.458559,
+     "test_mae": 55.530033,
+     "unseen_mae": 56.092573,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_forest",
+     "name": "Physics + random forest residual",
+     "train_seconds": 1.62519,
+     "predict_ms_per_1000_hours": 15.25298,
+     "stored_kb": 21780.519531,
+     "validation_mae": 46.380379,
+     "test_mae": 54.286792,
+     "unseen_mae": 55.671127,
+     "on_frontier": false
+    },
+    {
+     "model": "extra_trees",
+     "name": "Extra trees",
+     "train_seconds": 0.706367,
+     "predict_ms_per_1000_hours": 14.823686,
+     "stored_kb": 51552.272461,
+     "validation_mae": 46.740171,
+     "test_mae": 55.031109,
+     "unseen_mae": 55.460392,
+     "on_frontier": true
+    },
+    {
+     "model": "hybrid_xgboost",
+     "name": "Physics + XGBoost residual",
+     "train_seconds": 0.518685,
+     "predict_ms_per_1000_hours": 2.379733,
+     "stored_kb": 454.599609,
+     "validation_mae": 46.933889,
+     "test_mae": 54.244651,
+     "unseen_mae": 57.341642,
+     "on_frontier": true
+    },
+    {
+     "model": "hybrid_ridge",
+     "name": "Physics + ridge residual",
+     "train_seconds": 0.004079,
+     "predict_ms_per_1000_hours": 0.895751,
+     "stored_kb": 1.273438,
+     "validation_mae": 47.134677,
+     "test_mae": 57.380684,
+     "unseen_mae": 57.044422,
+     "on_frontier": true
+    },
+    {
+     "model": "forest",
+     "name": "Random forest",
+     "train_seconds": 1.380289,
+     "predict_ms_per_1000_hours": 15.019864,
+     "stored_kb": 35456.644531,
+     "validation_mae": 47.152133,
+     "test_mae": 54.883022,
+     "unseen_mae": 55.988532,
+     "on_frontier": false
+    },
+    {
+     "model": "catboost",
+     "name": "CatBoost",
+     "train_seconds": 1.398073,
+     "predict_ms_per_1000_hours": 1.687503,
+     "stored_kb": 553.483398,
+     "validation_mae": 47.620564,
+     "test_mae": 55.636318,
+     "unseen_mae": 58.375089,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_lightgbm",
+     "name": "Physics + LightGBM residual",
+     "train_seconds": 0.144057,
+     "predict_ms_per_1000_hours": 5.79047,
+     "stored_kb": 450.235352,
+     "validation_mae": 47.676345,
+     "test_mae": 54.459368,
+     "unseen_mae": 57.161271,
+     "on_frontier": false
+    },
+    {
+     "model": "xgboost",
+     "name": "XGBoost",
+     "train_seconds": 0.703527,
+     "predict_ms_per_1000_hours": 2.713301,
+     "stored_kb": 912.705078,
+     "validation_mae": 48.564568,
+     "test_mae": 55.707541,
+     "unseen_mae": 58.589011,
+     "on_frontier": false
+    },
+    {
+     "model": "lightgbm",
+     "name": "LightGBM",
+     "train_seconds": 0.302991,
+     "predict_ms_per_1000_hours": 9.59834,
+     "stored_kb": 1160.181641,
+     "validation_mae": 49.474172,
+     "test_mae": 56.16515,
+     "unseen_mae": 58.507256,
+     "on_frontier": false
+    },
+    {
+     "model": "hist_gb",
+     "name": "Histogram gradient boosting",
+     "train_seconds": 0.631832,
+     "predict_ms_per_1000_hours": 8.525572,
+     "stored_kb": 1064.092773,
+     "validation_mae": 49.562017,
+     "test_mae": 56.733602,
+     "unseen_mae": 58.472632,
+     "on_frontier": false
+    },
+    {
+     "model": "physics",
+     "name": "Physics only",
+     "train_seconds": 4e-06,
+     "predict_ms_per_1000_hours": 0.78182,
+     "stored_kb": 0.0,
+     "validation_mae": 54.584873,
+     "test_mae": 61.031208,
+     "unseen_mae": 56.192958,
+     "on_frontier": true
+    },
+    {
+     "model": "linear",
+     "name": "Linear regression",
+     "train_seconds": 0.003835,
+     "predict_ms_per_1000_hours": 1.116822,
+     "stored_kb": 1.352539,
+     "validation_mae": 60.326126,
+     "test_mae": 69.8629,
+     "unseen_mae": 66.659602,
+     "on_frontier": false
+    },
+    {
+     "model": "ridge",
+     "name": "Ridge regression",
+     "train_seconds": 0.003346,
+     "predict_ms_per_1000_hours": 0.946618,
+     "stored_kb": 1.210938,
+     "validation_mae": 60.342375,
+     "test_mae": 69.878542,
+     "unseen_mae": 66.659016,
+     "on_frontier": false
+    },
+    {
+     "model": "elastic",
+     "name": "Elastic net",
+     "train_seconds": 0.007252,
+     "predict_ms_per_1000_hours": 0.9608,
+     "stored_kb": 1.297852,
+     "validation_mae": 60.714757,
+     "test_mae": 70.320452,
+     "unseen_mae": 66.698865,
+     "on_frontier": false
+    }
+   ],
+   "nsrdb": [
+    {
+     "model": "physics_mlp",
+     "name": "Physics-regularized neural network",
+     "train_seconds": 2.696593,
+     "predict_ms_per_1000_hours": 1.259467,
+     "stored_kb": 30.671875,
+     "validation_mae": 37.911157,
+     "test_mae": 45.725711,
+     "unseen_mae": 43.318536,
+     "on_frontier": true
+    },
+    {
+     "model": "mlp",
+     "name": "Neural network",
+     "train_seconds": 1.633542,
+     "predict_ms_per_1000_hours": 1.248529,
+     "stored_kb": 29.171875,
+     "validation_mae": 37.963668,
+     "test_mae": 45.038438,
+     "unseen_mae": 43.622535,
+     "on_frontier": true
+    },
+    {
+     "model": "hybrid_mlp",
+     "name": "Physics + neural residual",
+     "train_seconds": 1.153332,
+     "predict_ms_per_1000_hours": 1.651119,
+     "stored_kb": 27.886719,
+     "validation_mae": 38.276848,
+     "test_mae": 45.899017,
+     "unseen_mae": 44.344477,
+     "on_frontier": true
+    },
+    {
+     "model": "svr",
+     "name": "Support vector regression",
+     "train_seconds": 2.691318,
+     "predict_ms_per_1000_hours": 216.110636,
+     "stored_kb": 463.108398,
+     "validation_mae": 39.229268,
+     "test_mae": 47.553732,
+     "unseen_mae": 47.14338,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_xgboost",
+     "name": "Physics + XGBoost residual",
+     "train_seconds": 0.518685,
+     "predict_ms_per_1000_hours": 2.379733,
+     "stored_kb": 454.599609,
+     "validation_mae": 39.251777,
+     "test_mae": 45.25234,
+     "unseen_mae": 45.682676,
+     "on_frontier": true
+    },
+    {
+     "model": "hybrid_lightgbm",
+     "name": "Physics + LightGBM residual",
+     "train_seconds": 0.144057,
+     "predict_ms_per_1000_hours": 5.79047,
+     "stored_kb": 450.235352,
+     "validation_mae": 39.543661,
+     "test_mae": 45.260966,
+     "unseen_mae": 45.830507,
+     "on_frontier": true
+    },
+    {
+     "model": "hybrid_forest",
+     "name": "Physics + random forest residual",
+     "train_seconds": 1.62519,
+     "predict_ms_per_1000_hours": 15.25298,
+     "stored_kb": 21780.519531,
+     "validation_mae": 39.664128,
+     "test_mae": 44.803309,
+     "unseen_mae": 44.810593,
+     "on_frontier": false
+    },
+    {
+     "model": "extra_trees",
+     "name": "Extra trees",
+     "train_seconds": 0.706367,
+     "predict_ms_per_1000_hours": 14.823686,
+     "stored_kb": 51552.272461,
+     "validation_mae": 39.868599,
+     "test_mae": 45.655228,
+     "unseen_mae": 44.766314,
+     "on_frontier": false
+    },
+    {
+     "model": "catboost",
+     "name": "CatBoost",
+     "train_seconds": 1.398073,
+     "predict_ms_per_1000_hours": 1.687503,
+     "stored_kb": 553.483398,
+     "validation_mae": 39.919989,
+     "test_mae": 46.127012,
+     "unseen_mae": 46.374116,
+     "on_frontier": false
+    },
+    {
+     "model": "forest",
+     "name": "Random forest",
+     "train_seconds": 1.380289,
+     "predict_ms_per_1000_hours": 15.019864,
+     "stored_kb": 35456.644531,
+     "validation_mae": 40.332188,
+     "test_mae": 45.793893,
+     "unseen_mae": 45.525524,
+     "on_frontier": false
+    },
+    {
+     "model": "xgboost",
+     "name": "XGBoost",
+     "train_seconds": 0.703527,
+     "predict_ms_per_1000_hours": 2.713301,
+     "stored_kb": 912.705078,
+     "validation_mae": 40.51851,
+     "test_mae": 46.279701,
+     "unseen_mae": 47.156031,
+     "on_frontier": false
+    },
+    {
+     "model": "lightgbm",
+     "name": "LightGBM",
+     "train_seconds": 0.302991,
+     "predict_ms_per_1000_hours": 9.59834,
+     "stored_kb": 1160.181641,
+     "validation_mae": 40.998084,
+     "test_mae": 46.723675,
+     "unseen_mae": 47.328542,
+     "on_frontier": false
+    },
+    {
+     "model": "hybrid_ridge",
+     "name": "Physics + ridge residual",
+     "train_seconds": 0.004079,
+     "predict_ms_per_1000_hours": 0.895751,
+     "stored_kb": 1.273438,
+     "validation_mae": 41.42957,
+     "test_mae": 49.438112,
+     "unseen_mae": 46.522679,
+     "on_frontier": true
+    },
+    {
+     "model": "hist_gb",
+     "name": "Histogram gradient boosting",
+     "train_seconds": 0.631832,
+     "predict_ms_per_1000_hours": 8.525572,
+     "stored_kb": 1064.092773,
+     "validation_mae": 41.615817,
+     "test_mae": 47.196333,
+     "unseen_mae": 47.423717,
+     "on_frontier": false
+    },
+    {
+     "model": "physics",
+     "name": "Physics only",
+     "train_seconds": 4e-06,
+     "predict_ms_per_1000_hours": 0.78182,
+     "stored_kb": 0.0,
+     "validation_mae": 47.589989,
+     "test_mae": 55.157038,
+     "unseen_mae": 49.063822,
+     "on_frontier": true
+    },
+    {
+     "model": "linear",
+     "name": "Linear regression",
+     "train_seconds": 0.003835,
+     "predict_ms_per_1000_hours": 1.116822,
+     "stored_kb": 1.352539,
+     "validation_mae": 50.066994,
+     "test_mae": 59.633376,
+     "unseen_mae": 53.84894,
+     "on_frontier": false
+    },
+    {
+     "model": "ridge",
+     "name": "Ridge regression",
+     "train_seconds": 0.003346,
+     "predict_ms_per_1000_hours": 0.946618,
+     "stored_kb": 1.210938,
+     "validation_mae": 50.089428,
+     "test_mae": 59.651466,
+     "unseen_mae": 53.864655,
+     "on_frontier": false
+    },
+    {
+     "model": "elastic",
+     "name": "Elastic net",
+     "train_seconds": 0.007252,
+     "predict_ms_per_1000_hours": 0.9608,
+     "stored_kb": 1.297852,
+     "validation_mae": 50.635816,
+     "test_mae": 60.437102,
+     "unseen_mae": 54.267024,
+     "on_frontier": false
+    }
+   ]
+  },
+  "note": "The frontier uses validation error and training time on this laptop."
+ },
+ "manifest": {
+  "experiment_id": "E27",
+  "experiment_name": "Accuracy against computing cost",
+  "run_id": "20261230T120211Z-9499b90d",
+  "created_at_utc": "2026-12-30T12:02:11+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E27",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "9499b90dc64adc1db7ac299874ea51e2f699eb4cdbd6acce7014ac16dd985ae5",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 45.9,
+  "result_sha256": "fcd022b28ddeb383b5fd95407277d4d8b42ea4164da2a91e1f76d959eefd12ab",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "9a21a64f6484ee2a12489ba5dd28c3fdde65a069b53c94962efb9555ba180fb2",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "2f3bc2b798fd2394d38dd2d8361758f5952c3044ded25de5d93ae060c1d2e2fe"
+  },
+  "experiment_code_hash": "e3d6e0e4edd4a148b7b1a9bb6494e493edf90bc9eb850073c9cd9de0fbee2018",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

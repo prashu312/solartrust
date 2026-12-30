@@ -1,0 +1,127 @@
+{
+ "experiment": "e05_substitution",
+ "code_version": "1.0.0+dc47fed795",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 23.6,
+ "result": {
+  "tolerance_kw": 14.120000000000001,
+  "tolerance_pct_of_ac_limit": 2.0,
+  "models": {
+   "ground": "hybrid_forest",
+   "nasa": "physics_mlp",
+   "nsrdb": "physics_mlp"
+  },
+  "results": {
+   "nasa": {
+    "test": {
+     "ground_mae": 36.29572686652634,
+     "satellite_mae": 53.48555045898286,
+     "extra_error": {
+      "difference": 17.189823592456523,
+      "ci": [
+       12.693232004335506,
+       21.66611702952223
+      ],
+      "p_value": 0.0004997501249375312,
+      "days": 337,
+      "block_days": 7,
+      "resamples": 2000
+     },
+     "non_inferior": false,
+     "daily_energy_mae_kwh": 481.66502720445,
+     "ground_daily_energy_mae_kwh": 385.18694070695796,
+     "mean_daily_energy_kwh": 3916.524865658754
+    },
+    "unseen": {
+     "ground_mae": 34.896645008027065,
+     "satellite_mae": 56.19453727005177,
+     "extra_error": {
+      "difference": 21.297892262024703,
+      "ci": [
+       16.8203925077516,
+       25.96338411414423
+      ],
+      "p_value": 0.0004997501249375312,
+      "days": 303,
+      "block_days": 7,
+      "resamples": 2000
+     },
+     "non_inferior": false,
+     "daily_energy_mae_kwh": 524.789563820465,
+     "ground_daily_energy_mae_kwh": 385.359048778163,
+     "mean_daily_energy_kwh": 4037.257541217821
+    }
+   },
+   "nsrdb": {
+    "test": {
+     "ground_mae": 36.29572686652634,
+     "satellite_mae": 45.974476182022606,
+     "extra_error": {
+      "difference": 9.678749315496272,
+      "ci": [
+       6.1418831418671,
+       13.044234973078696
+      ],
+      "p_value": 0.0004997501249375312,
+      "days": 337,
+      "block_days": 7,
+      "resamples": 2000
+     },
+     "non_inferior": true,
+     "daily_energy_mae_kwh": 443.56019807544516,
+     "ground_daily_energy_mae_kwh": 385.18694070695796,
+     "mean_daily_energy_kwh": 3916.524865658754
+    },
+    "unseen": {
+     "ground_mae": 34.896645008027065,
+     "satellite_mae": 44.495284131177115,
+     "extra_error": {
+      "difference": 9.59863912315005,
+      "ci": [
+       6.509988446823138,
+       12.577512688256821
+      ],
+      "p_value": 0.0004997501249375312,
+      "days": 303,
+      "block_days": 7,
+      "resamples": 2000
+     },
+     "non_inferior": true,
+     "daily_energy_mae_kwh": 435.4154375718626,
+     "ground_daily_energy_mae_kwh": 385.359048778163,
+     "mean_daily_energy_kwh": 4037.257541217821
+    }
+   }
+  },
+  "availability": {
+   "daylight_hours_with_meter": 21561,
+   "ground_available_pct": 95.78405454292472,
+   "satellite_available_pct": 100.0,
+   "downtime_hours": 459,
+   "ground_available_in_downtime_pct": 58.16993464052288,
+   "satellite_available_in_downtime_pct": 100.0
+  }
+ }
+}

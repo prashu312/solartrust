@@ -1,0 +1,31 @@
+{
+ "sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+ "nasa_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN,T2M,WS2M&community=RE&longitude=-122.134111&latitude=38.996306&start=20230101&end=20231115&format=JSON&time-standard=UTC",
+ "nsrdb_url": "s3://nrel-pds-nsrdb/GOES/aggregated/v4.0.0/nsrdb_2023.h5",
+ "nsrdb_gid": 141369,
+ "meter_ground": "raw files inside the verified package",
+ "acceptance": {
+  "hours": 7295,
+  "actual_ac_kw": 7271,
+  "ground_poa_wm2": 3969,
+  "ground_temp_c": 7291,
+  "ground_wind_ms": 7294,
+  "nasa_ghi_wh_m2": 7295,
+  "nsrdb_ghi_wm2": 7295,
+  "matched": 3954,
+  "strict": 3408,
+  "sunny": 3659,
+  "sunny_matched": 3628,
+  "zero_ac_sunny": 10,
+  "over_nominal": 223,
+  "years": {
+   "2023": {
+    "hours": 7295,
+    "meter": 7271,
+    "poa": 3969,
+    "matched": 3954,
+    "strict": 3408
+   }
+  }
+ }
+}

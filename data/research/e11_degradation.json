@@ -1,0 +1,1034 @@
+{
+ "experiment": "e11_degradation",
+ "title": "Long-term trend",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 0.6,
+ "result": {
+  "sources": {
+   "ground": {
+    "year_on_year_pct": 0.316664,
+    "year_on_year_ci": [
+     -0.970497,
+     2.013616
+    ],
+    "theil_sen_pct": 0.701936,
+    "theil_sen_ci": [
+     0.069785,
+     1.40502
+    ],
+    "huber_pct": 0.7653,
+    "days": 1524,
+    "pairs": 1065,
+    "blocks": 26,
+    "monthly": [
+     {
+      "month": "2019-01",
+      "index": 0.891048
+     },
+     {
+      "month": "2019-02",
+      "index": 0.889155
+     },
+     {
+      "month": "2019-03",
+      "index": 0.917903
+     },
+     {
+      "month": "2019-04",
+      "index": 1.012562
+     },
+     {
+      "month": "2019-05",
+      "index": 0.925278
+     },
+     {
+      "month": "2019-06",
+      "index": 0.882539
+     },
+     {
+      "month": "2019-07",
+      "index": 0.986276
+     },
+     {
+      "month": "2019-08",
+      "index": 1.011312
+     },
+     {
+      "month": "2019-09",
+      "index": 0.99172
+     },
+     {
+      "month": "2019-10",
+      "index": 1.017769
+     },
+     {
+      "month": "2019-11",
+      "index": 0.999581
+     },
+     {
+      "month": "2019-12",
+      "index": 0.924177
+     },
+     {
+      "month": "2020-01",
+      "index": 0.962376
+     },
+     {
+      "month": "2020-02",
+      "index": 1.020435
+     },
+     {
+      "month": "2020-03",
+      "index": 0.983966
+     },
+     {
+      "month": "2020-04",
+      "index": 1.019179
+     },
+     {
+      "month": "2020-05",
+      "index": 0.981919
+     },
+     {
+      "month": "2020-06",
+      "index": 0.921898
+     },
+     {
+      "month": "2020-07",
+      "index": 0.892324
+     },
+     {
+      "month": "2020-08",
+      "index": 1.009531
+     },
+     {
+      "month": "2020-09",
+      "index": 0.996091
+     },
+     {
+      "month": "2020-10",
+      "index": 0.926975
+     },
+     {
+      "month": "2020-11",
+      "index": 0.916891
+     },
+     {
+      "month": "2020-12",
+      "index": 0.908835
+     },
+     {
+      "month": "2021-01",
+      "index": 0.968486
+     },
+     {
+      "month": "2021-02",
+      "index": 1.024668
+     },
+     {
+      "month": "2021-03",
+      "index": 1.025916
+     },
+     {
+      "month": "2021-04",
+      "index": 1.000241
+     },
+     {
+      "month": "2021-05",
+      "index": 0.938803
+     },
+     {
+      "month": "2021-06",
+      "index": 0.918821
+     },
+     {
+      "month": "2021-07",
+      "index": 0.908267
+     },
+     {
+      "month": "2021-08",
+      "index": 0.996349
+     },
+     {
+      "month": "2021-09",
+      "index": 0.98832
+     },
+     {
+      "month": "2021-10",
+      "index": 1.003171
+     },
+     {
+      "month": "2021-11",
+      "index": 0.993568
+     },
+     {
+      "month": "2021-12",
+      "index": 0.951504
+     },
+     {
+      "month": "2022-01",
+      "index": 1.009777
+     },
+     {
+      "month": "2022-02",
+      "index": 1.031044
+     },
+     {
+      "month": "2022-03",
+      "index": 1.028318
+     },
+     {
+      "month": "2022-04",
+      "index": 0.987641
+     },
+     {
+      "month": "2022-05",
+      "index": 1.028181
+     },
+     {
+      "month": "2022-06",
+      "index": 0.856597
+     },
+     {
+      "month": "2022-07",
+      "index": 0.863787
+     },
+     {
+      "month": "2022-08",
+      "index": 0.927479
+     },
+     {
+      "month": "2022-09",
+      "index": 1.028061
+     },
+     {
+      "month": "2022-10",
+      "index": 0.993497
+     },
+     {
+      "month": "2022-11",
+      "index": 0.996736
+     },
+     {
+      "month": "2022-12",
+      "index": 0.954396
+     },
+     {
+      "month": "2023-01",
+      "index": 1.01498
+     },
+     {
+      "month": "2023-02",
+      "index": 1.065233
+     },
+     {
+      "month": "2023-03",
+      "index": 1.023713
+     },
+     {
+      "month": "2023-04",
+      "index": 1.054129
+     },
+     {
+      "month": "2023-05",
+      "index": 1.002859
+     },
+     {
+      "month": "2023-06",
+      "index": 0.936043
+     },
+     {
+      "month": "2023-07",
+      "index": 0.800859
+     },
+     {
+      "month": "2023-08",
+      "index": 1.041759
+     },
+     {
+      "month": "2023-09",
+      "index": 0.982699
+     },
+     {
+      "month": "2023-10",
+      "index": 0.985216
+     }
+    ],
+    "yearly_median": {
+     "2019": 0.979169,
+     "2020": 0.955994,
+     "2021": 0.988031,
+     "2022": 0.997983,
+     "2023": 1.005199
+    }
+   },
+   "nasa": {
+    "year_on_year_pct": 0.65029,
+    "year_on_year_ci": [
+     -1.511747,
+     2.15077
+    ],
+    "theil_sen_pct": 1.014301,
+    "theil_sen_ci": [
+     0.234666,
+     1.940011
+    ],
+    "huber_pct": 1.084178,
+    "days": 1574,
+    "pairs": 1149,
+    "blocks": 27,
+    "monthly": [
+     {
+      "month": "2019-01",
+      "index": 0.877593
+     },
+     {
+      "month": "2019-02",
+      "index": 0.90424
+     },
+     {
+      "month": "2019-03",
+      "index": 0.921198
+     },
+     {
+      "month": "2019-04",
+      "index": 0.970483
+     },
+     {
+      "month": "2019-05",
+      "index": 0.972075
+     },
+     {
+      "month": "2019-06",
+      "index": 0.856312
+     },
+     {
+      "month": "2019-07",
+      "index": 0.945279
+     },
+     {
+      "month": "2019-08",
+      "index": 0.962036
+     },
+     {
+      "month": "2019-09",
+      "index": 0.90543
+     },
+     {
+      "month": "2019-10",
+      "index": 0.97203
+     },
+     {
+      "month": "2019-11",
+      "index": 0.983499
+     },
+     {
+      "month": "2019-12",
+      "index": 0.91978
+     },
+     {
+      "month": "2020-01",
+      "index": 0.998651
+     },
+     {
+      "month": "2020-02",
+      "index": 0.983515
+     },
+     {
+      "month": "2020-03",
+      "index": 0.972538
+     },
+     {
+      "month": "2020-04",
+      "index": 0.959071
+     },
+     {
+      "month": "2020-05",
+      "index": 0.94893
+     },
+     {
+      "month": "2020-06",
+      "index": 0.887908
+     },
+     {
+      "month": "2020-07",
+      "index": 0.877953
+     },
+     {
+      "month": "2020-08",
+      "index": 0.906633
+     },
+     {
+      "month": "2020-09",
+      "index": 0.897659
+     },
+     {
+      "month": "2020-10",
+      "index": 0.852768
+     },
+     {
+      "month": "2020-11",
+      "index": 0.873154
+     },
+     {
+      "month": "2020-12",
+      "index": 0.887044
+     },
+     {
+      "month": "2021-01",
+      "index": 0.925378
+     },
+     {
+      "month": "2021-02",
+      "index": 1.010254
+     },
+     {
+      "month": "2021-03",
+      "index": 1.006528
+     },
+     {
+      "month": "2021-04",
+      "index": 0.964026
+     },
+     {
+      "month": "2021-05",
+      "index": 0.913781
+     },
+     {
+      "month": "2021-06",
+      "index": 0.887477
+     },
+     {
+      "month": "2021-07",
+      "index": 0.839535
+     },
+     {
+      "month": "2021-08",
+      "index": 0.873998
+     },
+     {
+      "month": "2021-09",
+      "index": 0.968125
+     },
+     {
+      "month": "2021-10",
+      "index": 0.981463
+     },
+     {
+      "month": "2021-11",
+      "index": 0.96195
+     },
+     {
+      "month": "2021-12",
+      "index": 0.954355
+     },
+     {
+      "month": "2022-01",
+      "index": 0.992056
+     },
+     {
+      "month": "2022-02",
+      "index": 0.993627
+     },
+     {
+      "month": "2022-03",
+      "index": 1.001427
+     },
+     {
+      "month": "2022-04",
+      "index": 0.938824
+     },
+     {
+      "month": "2022-05",
+      "index": 0.9727
+     },
+     {
+      "month": "2022-06",
+      "index": 0.819479
+     },
+     {
+      "month": "2022-07",
+      "index": 0.842592
+     },
+     {
+      "month": "2022-08",
+      "index": 0.850559
+     },
+     {
+      "month": "2022-09",
+      "index": 0.991405
+     },
+     {
+      "month": "2022-10",
+      "index": 1.001442
+     },
+     {
+      "month": "2022-11",
+      "index": 0.976231
+     },
+     {
+      "month": "2022-12",
+      "index": 0.982018
+     },
+     {
+      "month": "2023-01",
+      "index": 0.974834
+     },
+     {
+      "month": "2023-02",
+      "index": 1.00165
+     },
+     {
+      "month": "2023-03",
+      "index": 1.021674
+     },
+     {
+      "month": "2023-04",
+      "index": 0.992599
+     },
+     {
+      "month": "2023-05",
+      "index": 1.019473
+     },
+     {
+      "month": "2023-06",
+      "index": 0.969722
+     },
+     {
+      "month": "2023-07",
+      "index": 0.750484
+     },
+     {
+      "month": "2023-08",
+      "index": 1.013843
+     },
+     {
+      "month": "2023-09",
+      "index": 0.952831
+     },
+     {
+      "month": "2023-10",
+      "index": 0.988354
+     }
+    ],
+    "yearly_median": {
+     "2019": 0.944063,
+     "2020": 0.911384,
+     "2021": 0.958007,
+     "2022": 0.964724,
+     "2023": 0.982484
+    }
+   },
+   "nsrdb": {
+    "year_on_year_pct": 0.424057,
+    "year_on_year_ci": [
+     -1.335937,
+     2.163309
+    ],
+    "theil_sen_pct": 0.751224,
+    "theil_sen_ci": [
+     0.116192,
+     1.500864
+    ],
+    "huber_pct": 0.854429,
+    "days": 1576,
+    "pairs": 1146,
+    "blocks": 27,
+    "monthly": [
+     {
+      "month": "2019-01",
+      "index": 0.883009
+     },
+     {
+      "month": "2019-02",
+      "index": 0.857341
+     },
+     {
+      "month": "2019-03",
+      "index": 0.894921
+     },
+     {
+      "month": "2019-04",
+      "index": 0.972197
+     },
+     {
+      "month": "2019-05",
+      "index": 0.899535
+     },
+     {
+      "month": "2019-06",
+      "index": 0.839376
+     },
+     {
+      "month": "2019-07",
+      "index": 0.938865
+     },
+     {
+      "month": "2019-08",
+      "index": 0.93259
+     },
+     {
+      "month": "2019-09",
+      "index": 0.917097
+     },
+     {
+      "month": "2019-10",
+      "index": 0.978399
+     },
+     {
+      "month": "2019-11",
+      "index": 0.967528
+     },
+     {
+      "month": "2019-12",
+      "index": 0.91012
+     },
+     {
+      "month": "2020-01",
+      "index": 0.977544
+     },
+     {
+      "month": "2020-02",
+      "index": 0.98813
+     },
+     {
+      "month": "2020-03",
+      "index": 0.942102
+     },
+     {
+      "month": "2020-04",
+      "index": 0.972271
+     },
+     {
+      "month": "2020-05",
+      "index": 0.941742
+     },
+     {
+      "month": "2020-06",
+      "index": 0.895197
+     },
+     {
+      "month": "2020-07",
+      "index": 0.852492
+     },
+     {
+      "month": "2020-08",
+      "index": 0.924559
+     },
+     {
+      "month": "2020-09",
+      "index": 0.882972
+     },
+     {
+      "month": "2020-10",
+      "index": 0.828307
+     },
+     {
+      "month": "2020-11",
+      "index": 0.842157
+     },
+     {
+      "month": "2020-12",
+      "index": 0.894322
+     },
+     {
+      "month": "2021-01",
+      "index": 0.940023
+     },
+     {
+      "month": "2021-02",
+      "index": 1.025275
+     },
+     {
+      "month": "2021-03",
+      "index": 0.996967
+     },
+     {
+      "month": "2021-04",
+      "index": 0.953284
+     },
+     {
+      "month": "2021-05",
+      "index": 0.886619
+     },
+     {
+      "month": "2021-06",
+      "index": 0.86727
+     },
+     {
+      "month": "2021-07",
+      "index": 0.822585
+     },
+     {
+      "month": "2021-08",
+      "index": 0.814715
+     },
+     {
+      "month": "2021-09",
+      "index": 0.91962
+     },
+     {
+      "month": "2021-10",
+      "index": 0.947259
+     },
+     {
+      "month": "2021-11",
+      "index": 0.99452
+     },
+     {
+      "month": "2021-12",
+      "index": 0.931199
+     },
+     {
+      "month": "2022-01",
+      "index": 0.995133
+     },
+     {
+      "month": "2022-02",
+      "index": 1.013107
+     },
+     {
+      "month": "2022-03",
+      "index": 0.986363
+     },
+     {
+      "month": "2022-04",
+      "index": 0.966486
+     },
+     {
+      "month": "2022-05",
+      "index": 0.970531
+     },
+     {
+      "month": "2022-06",
+      "index": 0.816965
+     },
+     {
+      "month": "2022-07",
+      "index": 0.800756
+     },
+     {
+      "month": "2022-08",
+      "index": 0.836754
+     },
+     {
+      "month": "2022-09",
+      "index": 0.95653
+     },
+     {
+      "month": "2022-10",
+      "index": 0.952694
+     },
+     {
+      "month": "2022-11",
+      "index": 0.975455
+     },
+     {
+      "month": "2022-12",
+      "index": 0.943894
+     },
+     {
+      "month": "2023-01",
+      "index": 0.995075
+     },
+     {
+      "month": "2023-02",
+      "index": 0.996658
+     },
+     {
+      "month": "2023-03",
+      "index": 1.001017
+     },
+     {
+      "month": "2023-04",
+      "index": 0.984347
+     },
+     {
+      "month": "2023-05",
+      "index": 0.948819
+     },
+     {
+      "month": "2023-06",
+      "index": 0.901538
+     },
+     {
+      "month": "2023-07",
+      "index": 0.731037
+     },
+     {
+      "month": "2023-08",
+      "index": 0.980453
+     },
+     {
+      "month": "2023-09",
+      "index": 0.911887
+     },
+     {
+      "month": "2023-10",
+      "index": 0.973668
+     }
+    ],
+    "yearly_median": {
+     "2019": 0.919145,
+     "2020": 0.896541,
+     "2021": 0.935079,
+     "2022": 0.954906,
+     "2023": 0.959556
+    }
+   }
+  },
+  "note": "Soiling, cleaning, sensor drift and satellite algorithm changes all move this index. A trend here is not proof of module ageing. 2023 covers January to October."
+ },
+ "manifest": {
+  "experiment_id": "E11",
+  "experiment_name": "Long-term trend",
+  "run_id": "20261230T113557Z-5be67b48",
+  "created_at_utc": "2026-12-30T11:35:57+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E11",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "5be67b489579ce80480afcb24fe0e9407146f7cd48ed3dd2db544363107c0959",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 0.6,
+  "result_sha256": "1dae58de60c16205b01430646b1a19f099da4410e2ab0b53a40947c5ec4b4f4d",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "e4069e6a626d696d3d769aa8b0564dd51268a5e05d5d20aa14dcd19fba1722cc",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "95494a6813ca4e554436cc6fc938833bec4b16f7fe9cf0593c35d6aff8bc0e6d"
+  },
+  "experiment_code_hash": "198c6ebe1372df7e7c6fc93ceff4ed719e84e5812d4e4752caffa06a705efd3e",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

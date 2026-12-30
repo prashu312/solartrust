@@ -1,0 +1,46 @@
+{
+ "experiment": "missingness",
+ "code_version": "1.0.0+dc47fed795",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 0.0,
+ "result": {
+  "kept": {
+   "hours": 16760,
+   "nsrdb_poa_mean": 508.7084491301759,
+   "nasa_poa_mean": 496.7225077683377,
+   "meter_mean_kw": 318.65913138949884,
+   "nsrdb_temp_mean": 22.294257159904536,
+   "downtime_pct": 1.1217183770883055
+  },
+  "dropped": {
+   "hours": 1013,
+   "nsrdb_poa_mean": 398.6535595413603,
+   "nasa_poa_mean": 380.98553195133974,
+   "meter_mean_kw": 149.54676137461928,
+   "nsrdb_temp_mean": 20.447260612043436,
+   "downtime_pct": 18.95360315893386
+  }
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "experiment": "e06_ablation",
+ "code_version": "1.0.0+dc47fed795",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 20.0,
+ "result": {
+  "ground": [
+   {
+    "variant": "Full hybrid",
+    "validation": 31.169753088584194,
+    "test": 37.60182424463258,
+    "unseen": 36.43914656795144
+   },
+   {
+    "variant": "Without physics estimate as an input",
+    "validation": 31.20247206778473,
+    "test": 37.62449731648189,
+    "test_change": {
+     "difference": 0.022673071849311537,
+     "ci": [
+      -0.1854815022131956,
+      0.21199553455074774
+     ],
+     "p_value": 0.8345827086456772,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 36.42401757295911,
+    "unseen_change": {
+     "difference": -0.015128994992330586,
+     "ci": [
+      -0.22515991933937343,
+      0.17501356160313639
+     ],
+     "p_value": 0.872063968015992,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without temperature",
+    "validation": 31.76295035539666,
+    "test": 37.76758059870338,
+    "test_change": {
+     "difference": 0.16575635407080436,
+     "ci": [
+      -0.3370943201443474,
+      0.700663269961248
+     ],
+     "p_value": 0.5082458770614693,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 35.546762645299125,
+    "unseen_change": {
+     "difference": -0.8923839226523221,
+     "ci": [
+      -1.5094605820822946,
+      -0.4031284162944031
+     ],
+     "p_value": 0.0014992503748125937,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without wind",
+    "validation": 31.286386570418525,
+    "test": 37.82603621867131,
+    "test_change": {
+     "difference": 0.22421197403872528,
+     "ci": [
+      -0.11235320428393857,
+      0.5755954123551874
+     ],
+     "p_value": 0.20889555222388806,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 36.13556489865408,
+    "unseen_change": {
+     "difference": -0.30358166929735864,
+     "ci": [
+      -0.5812891132773144,
+      -0.06594280836681514
+     ],
+     "p_value": 0.021989005497251374,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without sun position",
+    "validation": 31.931719996811495,
+    "test": 38.621247815149914,
+    "test_change": {
+     "difference": 1.0194235705173242,
+     "ci": [
+      0.5054999054748662,
+      1.539797438993199
+     ],
+     "p_value": 0.0004997501249375312,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 36.80055983118906,
+    "unseen_change": {
+     "difference": 0.3614132632376217,
+     "ci": [
+      0.05470128734238078,
+      0.6636848902569596
+     ],
+     "p_value": 0.02498750624687656,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without season",
+    "validation": 31.25016291570077,
+    "test": 37.759924039746714,
+    "test_change": {
+     "difference": 0.15809979511412625,
+     "ci": [
+      -0.7873180274178856,
+      1.1925353092754816
+     ],
+     "p_value": 0.7636181909045477,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 36.768828653039364,
+    "unseen_change": {
+     "difference": 0.3296820850879231,
+     "ci": [
+      -0.877094616775443,
+      1.5849708851561892
+     ],
+     "p_value": 0.6181909045477262,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without time of day",
+    "validation": 31.301856231601786,
+    "test": 37.56033494456644,
+    "test_change": {
+     "difference": -0.041489300066140974,
+     "ci": [
+      -0.2375465180983471,
+      0.15078988186104092
+     ],
+     "p_value": 0.671664167916042,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 36.35428601982365,
+    "unseen_change": {
+     "difference": -0.08486054812778901,
+     "ci": [
+      -0.2601171282530915,
+      0.08833996926287985
+     ],
+     "p_value": 0.31784107946026985,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without irradiance",
+    "validation": 31.30163436417343,
+    "test": 37.82004195180328,
+    "test_change": {
+     "difference": 0.2182177071706905,
+     "ci": [
+      -0.006339347544727518,
+      0.4264024755565046
+     ],
+     "p_value": 0.050474762618690654,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 36.50594273983162,
+    "unseen_change": {
+     "difference": 0.06679617188017342,
+     "ci": [
+      -0.10807184993978207,
+      0.25692432147661226
+     ],
+     "p_value": 0.47276361819090457,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without residual learning (direct XGBoost)",
+    "validation": 32.15552683725283,
+    "test": 38.84277626203348,
+    "test_change": {
+     "difference": 1.2409520174008903,
+     "ci": [
+      0.20272157123018314,
+      2.277606890145295
+     ],
+     "p_value": 0.02148925537231384,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 38.20455036081631,
+    "unseen_change": {
+     "difference": 1.7654037928648707,
+     "ci": [
+      0.6567041138611325,
+      3.089587033706641
+     ],
+     "p_value": 0.00399800099950025,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without machine learning (physics only)",
+    "validation": 39.097496046217266,
+    "test": 44.86461224571654,
+    "test_change": {
+     "difference": 7.262788001083961,
+     "ci": [
+      4.884203840678182,
+      9.93992387590993
+     ],
+     "p_value": 0.0004997501249375312,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 41.492427480661235,
+    "unseen_change": {
+     "difference": 5.0532809127098,
+     "ci": [
+      1.771377020202257,
+      7.993013883225293
+     ],
+     "p_value": 0.0024987506246876563,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   }
+  ],
+  "nasa": [
+   {
+    "variant": "Full hybrid",
+    "validation": 46.984559988942614,
+    "test": 54.278789337375635,
+    "unseen": 57.29018486478393
+   },
+   {
+    "variant": "Without physics estimate as an input",
+    "validation": 47.183551098937194,
+    "test": 54.195557144924464,
+    "test_change": {
+     "difference": -0.08323219245116605,
+     "ci": [
+      -0.37820753266418305,
+      0.1578174818870838
+     ],
+     "p_value": 0.55872063968016,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 56.94681894303225,
+    "unseen_change": {
+     "difference": -0.3433659217516893,
+     "ci": [
+      -0.6240351470693195,
+      -0.05101059328765675
+     ],
+     "p_value": 0.02048975512243878,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without temperature",
+    "validation": 47.75702000556447,
+    "test": 54.277060674992526,
+    "test_change": {
+     "difference": -0.0017286623831115646,
+     "ci": [
+      -0.8447975999054262,
+      1.0463487019856816
+     ],
+     "p_value": 0.9960019990004998,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 55.485270471986716,
+    "unseen_change": {
+     "difference": -1.8049143927972242,
+     "ci": [
+      -3.210119033326938,
+      -0.59920592929811
+     ],
+     "p_value": 0.009995002498750625,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without wind",
+    "validation": 46.99038402025102,
+    "test": 54.15623415012924,
+    "test_change": {
+     "difference": -0.12255518724639505,
+     "ci": [
+      -0.6285660608522676,
+      0.33645984566034903
+     ],
+     "p_value": 0.6501749125437282,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 56.67302446756469,
+    "unseen_change": {
+     "difference": -0.617160397219247,
+     "ci": [
+      -1.1318045276389088,
+      -0.10047599624742787
+     ],
+     "p_value": 0.01999000499750125,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without sun position",
+    "validation": 47.45859210238795,
+    "test": 54.43457722196769,
+    "test_change": {
+     "difference": 0.15578788459205345,
+     "ci": [
+      -0.1378301884682626,
+      0.4788494882633474
+     ],
+     "p_value": 0.3288355822088955,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 57.107412142306906,
+    "unseen_change": {
+     "difference": -0.18277272247702928,
+     "ci": [
+      -0.5058991260715355,
+      0.153303160874911
+     ],
+     "p_value": 0.26486756621689156,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without season",
+    "validation": 46.45906598766893,
+    "test": 54.73230445166674,
+    "test_change": {
+     "difference": 0.45351511429111,
+     "ci": [
+      -0.6861544857682851,
+      1.59834173489477
+     ],
+     "p_value": 0.4447776111944028,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 57.038606787274915,
+    "unseen_change": {
+     "difference": -0.25157807750901373,
+     "ci": [
+      -2.156230477976375,
+      1.5875778348433396
+     ],
+     "p_value": 0.8020989505247377,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without time of day",
+    "validation": 46.981777049205675,
+    "test": 54.04762836055139,
+    "test_change": {
+     "difference": -0.23116097682424652,
+     "ci": [
+      -0.4803658032859586,
+      -0.03132146536391164
+     ],
+     "p_value": 0.043478260869565216,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 57.200535425837515,
+    "unseen_change": {
+     "difference": -0.08964943894642846,
+     "ci": [
+      -0.3471970954152761,
+      0.2141529633808608
+     ],
+     "p_value": 0.5272363818090955,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without irradiance",
+    "validation": 47.98598493331668,
+    "test": 53.4565416633757,
+    "test_change": {
+     "difference": -0.8222476739999359,
+     "ci": [
+      -1.3936410687503669,
+      -0.18884855633569247
+     ],
+     "p_value": 0.0069965017491254375,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 57.46203182650031,
+    "unseen_change": {
+     "difference": 0.17184696171636235,
+     "ci": [
+      -0.6399630617936574,
+      0.9949601240638557
+     ],
+     "p_value": 0.688655672163918,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without residual learning (direct XGBoost)",
+    "validation": 48.6495727598073,
+    "test": 55.6387506815448,
+    "test_change": {
+     "difference": 1.3599613441691687,
+     "ci": [
+      0.6069568963272528,
+      2.0316649390606627
+     ],
+     "p_value": 0.0004997501249375312,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 58.44782971692011,
+    "unseen_change": {
+     "difference": 1.1576448521361715,
+     "ci": [
+      0.21323159176013431,
+      2.1419127887303704
+     ],
+     "p_value": 0.014992503748125937,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without machine learning (physics only)",
+    "validation": 54.58487296888316,
+    "test": 61.03120781008565,
+    "test_change": {
+     "difference": 6.7524184727100165,
+     "ci": [
+      2.2750086919367236,
+      10.75876613055005
+     ],
+     "p_value": 0.0034982508745627187,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 56.192958272598005,
+    "unseen_change": {
+     "difference": -1.0972265921859237,
+     "ci": [
+      -7.192110703627715,
+      5.166120909390823
+     ],
+     "p_value": 0.751624187906047,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   }
+  ],
+  "nsrdb": [
+   {
+    "variant": "Full hybrid",
+    "validation": 39.182409865841564,
+    "test": 45.205016901470074,
+    "unseen": 45.69132409352562
+   },
+   {
+    "variant": "Without physics estimate as an input",
+    "validation": 39.325251431943876,
+    "test": 45.47075002649295,
+    "test_change": {
+     "difference": 0.2657331250228726,
+     "ci": [
+      0.023477938774077986,
+      0.48854654653205504
+     ],
+     "p_value": 0.028985507246376812,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 45.447747052799855,
+    "unseen_change": {
+     "difference": -0.243577040725773,
+     "ci": [
+      -0.5071170740355883,
+      -0.009879378658371228
+     ],
+     "p_value": 0.05547226386806597,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without temperature",
+    "validation": 39.57981759919729,
+    "test": 45.21506263257516,
+    "test_change": {
+     "difference": 0.010045731105080896,
+     "ci": [
+      -0.5202030313373768,
+      0.6861344619454217
+     ],
+     "p_value": 0.975512243878061,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 44.41836596325508,
+    "unseen_change": {
+     "difference": -1.2729581302705446,
+     "ci": [
+      -2.091522877473631,
+      -0.6199066294295346
+     ],
+     "p_value": 0.0034982508745627187,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without wind",
+    "validation": 39.107976775456954,
+    "test": 45.34719002798584,
+    "test_change": {
+     "difference": 0.14217312651575648,
+     "ci": [
+      -0.1935312582194597,
+      0.4957411875308617
+     ],
+     "p_value": 0.4207896051974013,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 45.35379517111803,
+    "unseen_change": {
+     "difference": -0.33752892240758736,
+     "ci": [
+      -0.643359304726298,
+      -0.03325613287681779
+     ],
+     "p_value": 0.03298350824587706,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without sun position",
+    "validation": 39.33554702153489,
+    "test": 45.30791501268577,
+    "test_change": {
+     "difference": 0.10289811121569126,
+     "ci": [
+      -0.12568352703656827,
+      0.33414370575817287
+     ],
+     "p_value": 0.39580209895052476,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 45.69476981740987,
+    "unseen_change": {
+     "difference": 0.0034457238842501817,
+     "ci": [
+      -0.29383976937393264,
+      0.27366117467072654
+     ],
+     "p_value": 0.9865067466266867,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without season",
+    "validation": 39.781022222789666,
+    "test": 45.90863600405327,
+    "test_change": {
+     "difference": 0.7036191025831985,
+     "ci": [
+      -0.6824804389394243,
+      2.290455408824279
+     ],
+     "p_value": 0.34782608695652173,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 45.621203362189846,
+    "unseen_change": {
+     "difference": -0.07012073133577341,
+     "ci": [
+      -1.9067210926379297,
+      1.6758468922965073
+     ],
+     "p_value": 0.9300349825087456,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without time of day",
+    "validation": 39.06976787625318,
+    "test": 44.96521352162212,
+    "test_change": {
+     "difference": -0.23980337984796496,
+     "ci": [
+      -0.42858253062224094,
+      -0.06316147850819494
+     ],
+     "p_value": 0.010994502748625687,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 45.47320081696344,
+    "unseen_change": {
+     "difference": -0.21812327656217814,
+     "ci": [
+      -0.4247980037300559,
+      -0.031190466351622464
+     ],
+     "p_value": 0.030484757621189407,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without irradiance",
+    "validation": 40.03731478608721,
+    "test": 45.28857751990067,
+    "test_change": {
+     "difference": 0.08356061843059767,
+     "ci": [
+      -0.7782106608374717,
+      0.9188090892031411
+     ],
+     "p_value": 0.8425787106446777,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 45.6981187522549,
+    "unseen_change": {
+     "difference": 0.0067946587292825635,
+     "ci": [
+      -0.7794870592371974,
+      0.7732160911824956
+     ],
+     "p_value": 0.9860069965017492,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without residual learning (direct XGBoost)",
+    "validation": 40.561028625745884,
+    "test": 45.93693296665838,
+    "test_change": {
+     "difference": 0.7319160651882982,
+     "ci": [
+      -0.026790897999464474,
+      1.504927286097454
+     ],
+     "p_value": 0.05847076461769116,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 47.102017796211335,
+    "unseen_change": {
+     "difference": 1.4106937026857125,
+     "ci": [
+      0.6339886177244185,
+      2.3183406396338895
+     ],
+     "p_value": 0.0014992503748125937,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   },
+   {
+    "variant": "Without machine learning (physics only)",
+    "validation": 47.58998915388193,
+    "test": 55.1570384267241,
+    "test_change": {
+     "difference": 9.952021525254018,
+     "ci": [
+      5.899002038201154,
+      13.9428377348386
+     ],
+     "p_value": 0.0004997501249375312,
+     "days": 337,
+     "block_days": 7,
+     "resamples": 2000
+    },
+    "unseen": 49.06382241573428,
+    "unseen_change": {
+     "difference": 3.3724983222086538,
+     "ci": [
+      -2.2439689136331897,
+      9.352622025726019
+     ],
+     "p_value": 0.26286856571714146,
+     "days": 303,
+     "block_days": 7,
+     "resamples": 2000
+    }
+   }
+  ]
+ }
+}

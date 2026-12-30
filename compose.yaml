@@ -1,0 +1,15 @@
+services:
+  solartrust:
+    build: .
+    image: solartrust:1.0.0
+    ports: ["127.0.0.1:${SOLARTRUST_PORT:-8000}:8000"]
+    environment:
+      SOLARTRUST_OFFLINE: ${SOLARTRUST_OFFLINE:-0}
+      SOLARTRUST_INVERTER_URL: ${SOLARTRUST_INVERTER_URL:-}
+      SOLARTRUST_INVERTER_TOKEN: ${SOLARTRUST_INVERTER_TOKEN:-}
+      SOLARTRUST_ADMIN_TOKEN: ${SOLARTRUST_ADMIN_TOKEN:-}
+      SOLARTRUST_OPERATOR_TOKEN: ${SOLARTRUST_OPERATOR_TOKEN:-}
+      SOLARTRUST_RESEARCHER_TOKEN: ${SOLARTRUST_RESEARCHER_TOKEN:-}
+    volumes: ["solartrust-data:/data"]
+volumes:
+  solartrust-data:

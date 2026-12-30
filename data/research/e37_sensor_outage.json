@@ -1,0 +1,574 @@
+{
+ "experiment": "e37_sensor_outage",
+ "title": "Ground sensor outage and recovery",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 0.2,
+ "result": {
+  "outage_days": {
+   "7": {
+    "windows": [
+     {
+      "start": "2022-01-15",
+      "hours": 67,
+      "sensor_kept_working": 25.996962,
+      "fallback_nsrdb": 41.072341,
+      "past_averages": 119.762794,
+      "energy_error_sensor_pct": -7.689579,
+      "energy_error_fallback_pct": -0.903608,
+      "energy_error_past_pct": -21.974484
+     },
+     {
+      "start": "2022-02-14",
+      "hours": 50,
+      "sensor_kept_working": 29.452428,
+      "fallback_nsrdb": 33.226144,
+      "past_averages": 130.725511,
+      "energy_error_sensor_pct": -4.879947,
+      "energy_error_fallback_pct": -5.697171,
+      "energy_error_past_pct": -25.996325
+     },
+     {
+      "start": "2022-03-16",
+      "hours": 81,
+      "sensor_kept_working": 40.435802,
+      "fallback_nsrdb": 43.882365,
+      "past_averages": 133.960004,
+      "energy_error_sensor_pct": -1.208161,
+      "energy_error_fallback_pct": 0.223264,
+      "energy_error_past_pct": -22.394631
+     },
+     {
+      "start": "2022-04-15",
+      "hours": 92,
+      "sensor_kept_working": 38.357353,
+      "fallback_nsrdb": 45.025058,
+      "past_averages": 94.860806,
+      "energy_error_sensor_pct": 7.737975,
+      "energy_error_fallback_pct": -1.92451,
+      "energy_error_past_pct": 11.222583
+     },
+     {
+      "start": "2022-05-15",
+      "hours": 98,
+      "sensor_kept_working": 46.15459,
+      "fallback_nsrdb": 45.40263,
+      "past_averages": 74.251661,
+      "energy_error_sensor_pct": -4.15917,
+      "energy_error_fallback_pct": -3.259535,
+      "energy_error_past_pct": -15.839477
+     },
+     {
+      "start": "2022-06-14",
+      "hours": 55,
+      "sensor_kept_working": 36.26756,
+      "fallback_nsrdb": 42.141894,
+      "past_averages": 55.563712,
+      "energy_error_sensor_pct": 4.03341,
+      "energy_error_fallback_pct": 5.971982,
+      "energy_error_past_pct": 3.791578
+     },
+     {
+      "start": "2022-07-14",
+      "hours": 98,
+      "sensor_kept_working": 41.868975,
+      "fallback_nsrdb": 55.315924,
+      "past_averages": 47.141966,
+      "energy_error_sensor_pct": 10.125698,
+      "energy_error_fallback_pct": 15.417503,
+      "energy_error_past_pct": 12.425217
+     },
+     {
+      "start": "2022-08-13",
+      "hours": 94,
+      "sensor_kept_working": 46.728965,
+      "fallback_nsrdb": 45.968529,
+      "past_averages": 57.209929,
+      "energy_error_sensor_pct": 10.206672,
+      "energy_error_fallback_pct": 8.161008,
+      "energy_error_past_pct": 8.16638
+     },
+     {
+      "start": "2022-09-12",
+      "hours": 84,
+      "sensor_kept_working": 25.079706,
+      "fallback_nsrdb": 31.748583,
+      "past_averages": 106.193382,
+      "energy_error_sensor_pct": -7.103545,
+      "energy_error_fallback_pct": -3.768335,
+      "energy_error_past_pct": 2.06485
+     }
+    ],
+    "mean": {
+     "sensor_kept_working": 36.704705,
+     "fallback_nsrdb": 42.642608,
+     "past_averages": 91.074418,
+     "energy_error_sensor_pct": 6.349351,
+     "energy_error_fallback_pct": 5.036324,
+     "energy_error_past_pct": 13.763947
+    }
+   },
+   "30": {
+    "windows": [
+     {
+      "start": "2022-01-15",
+      "hours": 298,
+      "sensor_kept_working": 30.949776,
+      "fallback_nsrdb": 37.302746,
+      "past_averages": 134.805333,
+      "energy_error_sensor_pct": -7.2388,
+      "energy_error_fallback_pct": -5.710147,
+      "energy_error_past_pct": -30.486259
+     },
+     {
+      "start": "2022-02-14",
+      "hours": 145,
+      "sensor_kept_working": 40.516846,
+      "fallback_nsrdb": 41.098287,
+      "past_averages": 145.240556,
+      "energy_error_sensor_pct": -7.749742,
+      "energy_error_fallback_pct": -5.80002,
+      "energy_error_past_pct": -26.648506
+     },
+     {
+      "start": "2022-03-16",
+      "hours": 364,
+      "sensor_kept_working": 31.549497,
+      "fallback_nsrdb": 41.689228,
+      "past_averages": 109.348836,
+      "energy_error_sensor_pct": 0.795007,
+      "energy_error_fallback_pct": 2.097132,
+      "energy_error_past_pct": -10.246923
+     },
+     {
+      "start": "2022-04-15",
+      "hours": 406,
+      "sensor_kept_working": 39.548833,
+      "fallback_nsrdb": 44.44487,
+      "past_averages": 83.488349,
+      "energy_error_sensor_pct": 0.970797,
+      "energy_error_fallback_pct": -0.684313,
+      "energy_error_past_pct": -4.933582
+     },
+     {
+      "start": "2022-05-15",
+      "hours": 336,
+      "sensor_kept_working": 48.235363,
+      "fallback_nsrdb": 51.970019,
+      "past_averages": 79.940693,
+      "energy_error_sensor_pct": 1.885182,
+      "energy_error_fallback_pct": 3.073977,
+      "energy_error_past_pct": -2.843414
+     },
+     {
+      "start": "2022-06-14",
+      "hours": 393,
+      "sensor_kept_working": 38.553849,
+      "fallback_nsrdb": 44.25054,
+      "past_averages": 48.614711,
+      "energy_error_sensor_pct": 3.666694,
+      "energy_error_fallback_pct": 7.57553,
+      "energy_error_past_pct": 6.028918
+     },
+     {
+      "start": "2022-07-14",
+      "hours": 414,
+      "sensor_kept_working": 43.694295,
+      "fallback_nsrdb": 49.219222,
+      "past_averages": 62.870909,
+      "energy_error_sensor_pct": 6.314387,
+      "energy_error_fallback_pct": 8.258265,
+      "energy_error_past_pct": 7.817016
+     },
+     {
+      "start": "2022-08-13",
+      "hours": 373,
+      "sensor_kept_working": 46.097533,
+      "fallback_nsrdb": 46.650638,
+      "past_averages": 50.007665,
+      "energy_error_sensor_pct": 8.718997,
+      "energy_error_fallback_pct": 8.69487,
+      "energy_error_past_pct": 4.545862
+     },
+     {
+      "start": "2022-09-12",
+      "hours": 358,
+      "sensor_kept_working": 34.479628,
+      "fallback_nsrdb": 46.484562,
+      "past_averages": 76.007984,
+      "energy_error_sensor_pct": 0.013347,
+      "energy_error_fallback_pct": -3.493377,
+      "energy_error_past_pct": -5.064519
+     }
+    ],
+    "mean": {
+     "sensor_kept_working": 39.291736,
+     "fallback_nsrdb": 44.790012,
+     "past_averages": 87.813893,
+     "energy_error_sensor_pct": 4.150328,
+     "energy_error_fallback_pct": 5.04307,
+     "energy_error_past_pct": 10.957222
+    }
+   },
+   "90": {
+    "windows": [
+     {
+      "start": "2022-01-15",
+      "hours": 807,
+      "sensor_kept_working": 32.939273,
+      "fallback_nsrdb": 39.963258,
+      "past_averages": 125.198074,
+      "energy_error_sensor_pct": -3.970309,
+      "energy_error_fallback_pct": -2.451979,
+      "energy_error_past_pct": -21.220677
+     },
+     {
+      "start": "2022-02-14",
+      "hours": 915,
+      "sensor_kept_working": 36.519984,
+      "fallback_nsrdb": 42.818304,
+      "past_averages": 103.561887,
+      "energy_error_sensor_pct": -0.742667,
+      "energy_error_fallback_pct": -0.555291,
+      "energy_error_past_pct": -11.117306
+     },
+     {
+      "start": "2022-03-16",
+      "hours": 1106,
+      "sensor_kept_working": 39.555086,
+      "fallback_nsrdb": 45.824071,
+      "past_averages": 90.921626,
+      "energy_error_sensor_pct": 1.17952,
+      "energy_error_fallback_pct": 1.372231,
+      "energy_error_past_pct": -6.136614
+     },
+     {
+      "start": "2022-04-15",
+      "hours": 1135,
+      "sensor_kept_working": 41.775833,
+      "fallback_nsrdb": 46.605292,
+      "past_averages": 70.362929,
+      "energy_error_sensor_pct": 2.117414,
+      "energy_error_fallback_pct": 3.118382,
+      "energy_error_past_pct": -0.763865
+     },
+     {
+      "start": "2022-05-15",
+      "hours": 1143,
+      "sensor_kept_working": 43.261752,
+      "fallback_nsrdb": 48.319463,
+      "past_averages": 62.987061,
+      "energy_error_sensor_pct": 4.061149,
+      "energy_error_fallback_pct": 6.421173,
+      "energy_error_past_pct": 3.912169
+     },
+     {
+      "start": "2022-06-14",
+      "hours": 1180,
+      "sensor_kept_working": 42.741933,
+      "fallback_nsrdb": 46.752464,
+      "past_averages": 54.056777,
+      "energy_error_sensor_pct": 6.252502,
+      "energy_error_fallback_pct": 8.18192,
+      "energy_error_past_pct": 6.163848
+     },
+     {
+      "start": "2022-07-14",
+      "hours": 1145,
+      "sensor_kept_working": 41.596092,
+      "fallback_nsrdb": 47.52744,
+      "past_averages": 62.788012,
+      "energy_error_sensor_pct": 4.97135,
+      "energy_error_fallback_pct": 4.44817,
+      "energy_error_past_pct": 2.431498
+     },
+     {
+      "start": "2022-08-13",
+      "hours": 1001,
+      "sensor_kept_working": 41.220141,
+      "fallback_nsrdb": 47.028829,
+      "past_averages": 70.77261,
+      "energy_error_sensor_pct": 2.309232,
+      "energy_error_fallback_pct": 2.02036,
+      "energy_error_past_pct": 2.142544
+     },
+     {
+      "start": "2022-09-12",
+      "hours": 920,
+      "sensor_kept_working": 32.314742,
+      "fallback_nsrdb": 46.723865,
+      "past_averages": 86.400023,
+      "energy_error_sensor_pct": -2.143398,
+      "energy_error_fallback_pct": -3.533511,
+      "energy_error_past_pct": -1.827994
+     }
+    ],
+    "mean": {
+     "sensor_kept_working": 39.10276,
+     "fallback_nsrdb": 45.729221,
+     "past_averages": 80.783222,
+     "energy_error_sensor_pct": 3.08306,
+     "energy_error_fallback_pct": 3.567002,
+     "energy_error_past_pct": 6.190724
+    }
+   }
+  },
+  "real_sensor_gaps": {
+   "days_mostly_missing": 33,
+   "number_of_gaps": 8,
+   "longest_days": 16
+  },
+  "note": "Outages are simulated on hours for which the truth is known. The satellite model needs no recalibration when the sensor returns, because it never used the sensor."
+ },
+ "manifest": {
+  "experiment_id": "E37",
+  "experiment_name": "Ground sensor outage and recovery",
+  "run_id": "20261230T113607Z-a2a68d89",
+  "created_at_utc": "2026-12-30T11:36:07+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E37",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "a2a68d8971c9299c9c84a8f5e2c9ffd6aa285abd1a89bf2e5d77463aa3b644aa",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 0.2,
+  "result_sha256": "d3b859d9f4e2fdf17fdd314928d3c3a2ff9d1ec4d2c4fdf65fe7ec7029947aa2",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "104b3a28210b220d7a5b4639a145057e504986d946d7b2aacbad7c8031acd1f2",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "88b91d79e6d26db1a75d256fdcd383459f10db697c3cd220d9d4b7f48c6bcf0a"
+  },
+  "experiment_code_hash": "3f174c62be3aa66d5faa19f318a5356071dee013f4db13c7a4c31eca62ab55d5",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

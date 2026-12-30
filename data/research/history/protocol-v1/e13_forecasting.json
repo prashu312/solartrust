@@ -1,0 +1,951 @@
+{
+ "experiment": "e13_forecasting",
+ "code_version": "1.0.0+cc850d7f40",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 49.6,
+ "result": {
+  "origins_every_hours": 6,
+  "history_hours": 48,
+  "scores": {
+   "test": {
+    "1": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 25.565962318600533,
+      "rmse": 50.580656849926584,
+      "bias": 3.7243605477161914,
+      "n": 686,
+      "skill_vs_naive_pct": 62.85477830812529
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 68.82705541690962,
+      "rmse": 132.8371853775734,
+      "bias": 0.7724781341107866,
+      "n": 686,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 41.39001295022871,
+      "rmse": 68.3554578407021,
+      "bias": 6.346816332284532,
+      "n": 686,
+      "skill_vs_naive_pct": 39.86374587796197
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.901703389158,
+      "rmse": 144.2469997882916,
+      "bias": 47.23105181071798,
+      "n": 686,
+      "skill_vs_naive_pct": -27.71388061962923
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 80.3168023806578,
+      "rmse": 127.77932024801277,
+      "bias": 19.053317894477157,
+      "n": 686,
+      "skill_vs_naive_pct": -16.693648877103296
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 87.87404647692651,
+      "rmse": 141.6003752038283,
+      "bias": 41.976839690582786,
+      "n": 686,
+      "skill_vs_naive_pct": -27.673697421228603
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 73.16223722363235,
+      "rmse": 115.44172245534838,
+      "bias": 17.454473858972996,
+      "n": 686,
+      "skill_vs_naive_pct": -6.298659415927377
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 58.34603782469122,
+      "rmse": 83.62996693288841,
+      "bias": 21.54312401765006,
+      "n": 686,
+      "skill_vs_naive_pct": 15.228048808322825
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 55.94794647346255,
+      "rmse": 88.42231815027793,
+      "bias": 43.06206043757475,
+      "n": 686,
+      "skill_vs_naive_pct": 18.71227653926757
+     }
+    ],
+    "6": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 109.53414661723855,
+      "rmse": 180.58243566369745,
+      "bias": -58.350391331277635,
+      "n": 4166,
+      "skill_vs_naive_pct": -39.5308884810575
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 78.50171944695151,
+      "rmse": 131.93505590243413,
+      "bias": 0.5772635621699472,
+      "n": 4166,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 71.29899078941243,
+      "rmse": 106.42374660957371,
+      "bias": -2.9728335455987667,
+      "n": 4166,
+      "skill_vs_naive_pct": 9.175249546484665
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.95504371223642,
+      "rmse": 142.02458463391932,
+      "bias": 19.500044200444886,
+      "n": 4166,
+      "skill_vs_naive_pct": -27.32847690015534
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 92.9980430584404,
+      "rmse": 129.26075690864167,
+      "bias": -0.9091216355548214,
+      "n": 4166,
+      "skill_vs_naive_pct": -18.466249801426258
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 100.47769437933519,
+      "rmse": 141.9617313256143,
+      "bias": 22.320399652438432,
+      "n": 4166,
+      "skill_vs_naive_pct": -27.994259345152585
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 88.18265649736612,
+      "rmse": 122.46181199573542,
+      "bias": -1.3401505254368524,
+      "n": 4166,
+      "skill_vs_naive_pct": -12.332133765498753
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 75.9607037974711,
+      "rmse": 105.67084567415965,
+      "bias": 17.178230980436222,
+      "n": 4166,
+      "skill_vs_naive_pct": 3.23689171063003
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 67.92276262682745,
+      "rmse": 97.70268485218583,
+      "bias": 27.68028561507963,
+      "n": 4166,
+      "skill_vs_naive_pct": 13.476082937613764
+     }
+    ],
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 139.3787347270275,
+      "rmse": 208.4239263648975,
+      "bias": -92.96170049602352,
+      "n": 16664,
+      "skill_vs_naive_pct": -77.37395450549415
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 78.57903101704272,
+      "rmse": 131.9887089058158,
+      "bias": 0.6661353814210277,
+      "n": 16664,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 80.37970065995388,
+      "rmse": 118.11096559581063,
+      "bias": 1.6986607874413844,
+      "n": 16664,
+      "skill_vs_naive_pct": -2.2915396379991293
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 98.78605485241522,
+      "rmse": 140.16407377287842,
+      "bias": 15.024501553170309,
+      "n": 16664,
+      "skill_vs_naive_pct": -25.715542141248694
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 93.52219239257215,
+      "rmse": 129.95856680118567,
+      "bias": -1.1287779108237468,
+      "n": 16664,
+      "skill_vs_naive_pct": -19.01672899515452
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 99.75621764660616,
+      "rmse": 140.8650036786446,
+      "bias": 21.438501781002177,
+      "n": 16664,
+      "skill_vs_naive_pct": -26.950175327270685
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 90.17589566978116,
+      "rmse": 125.0172916469818,
+      "bias": -2.4265672396972997,
+      "n": 16664,
+      "skill_vs_naive_pct": -14.758217940131168
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 83.29409956736168,
+      "rmse": 116.6134039998002,
+      "bias": 15.846366268526195,
+      "n": 16664,
+      "skill_vs_naive_pct": -6.000415746150312
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 73.18195255179666,
+      "rmse": 105.20151731087934,
+      "bias": 27.296315982886256,
+      "n": 16664,
+      "skill_vs_naive_pct": 6.868344385763059
+     }
+    ],
+    "168": [
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 89.69964501035503,
+      "rmse": 168.58926657801257,
+      "bias": 1.3545562115384608,
+      "n": 676,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 86.44998294565897,
+      "rmse": 138.96169183679268,
+      "bias": 4.607865023386667,
+      "n": 676,
+      "skill_vs_naive_pct": 3.6228260037382665
+     }
+    ]
+   },
+   "unseen": {
+    "1": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 28.10842731310993,
+      "rmse": 56.91820998742605,
+      "bias": -3.7750429813958135,
+      "n": 623,
+      "skill_vs_naive_pct": 59.812592682045654
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 69.94337079454253,
+      "rmse": 139.60149836925322,
+      "bias": -2.2628571412520064,
+      "n": 623,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 36.508969466756305,
+      "rmse": 58.73122411754759,
+      "bias": -3.170385390225208,
+      "n": 623,
+      "skill_vs_naive_pct": 47.802101826060415
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 68.34149198787247,
+      "rmse": 120.29156932621369,
+      "bias": 43.443062830282685,
+      "n": 623,
+      "skill_vs_naive_pct": 2.2902510823728406
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 58.88656584098546,
+      "rmse": 96.96458739152831,
+      "bias": 14.560626325961243,
+      "n": 623,
+      "skill_vs_naive_pct": 15.8082243219822
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 67.0754401930766,
+      "rmse": 115.46493363625065,
+      "bias": 38.646049012000816,
+      "n": 623,
+      "skill_vs_naive_pct": 4.100360861775487
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 51.26166162992717,
+      "rmse": 82.20747767099135,
+      "bias": 10.980153834016564,
+      "n": 623,
+      "skill_vs_naive_pct": 26.70976384522926
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 45.34221115040748,
+      "rmse": 69.71462170331553,
+      "bias": 15.395127955626641,
+      "n": 623,
+      "skill_vs_naive_pct": 35.172968309463585
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 41.52659970918512,
+      "rmse": 63.65278621051945,
+      "bias": 30.50091429531892,
+      "n": 623,
+      "skill_vs_naive_pct": 40.62825506198606
+     }
+    ],
+    "6": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 98.50751678638991,
+      "rmse": 160.6073718609514,
+      "bias": -46.506543412192805,
+      "n": 3614,
+      "skill_vs_naive_pct": -14.362530407881092
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 86.13618152296624,
+      "rmse": 151.54468266639103,
+      "bias": -2.7311123397897075,
+      "n": 3614,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 69.32060036215177,
+      "rmse": 105.01932025455123,
+      "bias": -7.964444655848969,
+      "n": 3614,
+      "skill_vs_naive_pct": 19.52208800471493
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.81249841895578,
+      "rmse": 128.5018056765153,
+      "bias": 15.790057107303376,
+      "n": 3614,
+      "skill_vs_naive_pct": -5.428980961667906
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 82.7023100781481,
+      "rmse": 111.76559932378967,
+      "bias": -6.85187053631386,
+      "n": 3614,
+      "skill_vs_naive_pct": 3.9865610294119835
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 90.17782213204434,
+      "rmse": 127.28848205704116,
+      "bias": 18.714604233651023,
+      "n": 3614,
+      "skill_vs_naive_pct": -4.6921520522714255
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 77.52887765966892,
+      "rmse": 104.00397321084412,
+      "bias": -9.046609671673359,
+      "n": 3614,
+      "skill_vs_naive_pct": 9.992669411520616
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 70.18929750098853,
+      "rmse": 105.2190397368711,
+      "bias": 10.42057903846524,
+      "n": 3614,
+      "skill_vs_naive_pct": 18.51357204373616
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 59.6825917454701,
+      "rmse": 85.61629401900396,
+      "bias": 17.19417418667852,
+      "n": 3614,
+      "skill_vs_naive_pct": 30.711356493604136
+     }
+    ],
+    "24": [
+     {
+      "model": "Persistence",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 125.21529245206187,
+      "rmse": 187.04575675933626,
+      "bias": -69.5646334669168,
+      "n": 14459,
+      "skill_vs_naive_pct": -45.8572238470832
+     },
+     {
+      "model": "Same hour yesterday",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 85.84785117214192,
+      "rmse": 150.95474699037462,
+      "bias": -2.279228161421952,
+      "n": 14459,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 77.68771345210983,
+      "rmse": 115.67504481841344,
+      "bias": -3.758923993898372,
+      "n": 14459,
+      "skill_vs_naive_pct": 9.50534883356532
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.59692351176757,
+      "rmse": 127.30534907491753,
+      "bias": 11.036784815114176,
+      "n": 14459,
+      "skill_vs_naive_pct": -4.367112616608226
+     },
+     {
+      "model": "LSTM",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 83.49799671912119,
+      "rmse": 112.80127742140462,
+      "bias": -7.245962463137189,
+      "n": 14459,
+      "skill_vs_naive_pct": 2.737231533388995
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 89.07830293802328,
+      "rmse": 127.0250538231761,
+      "bias": 17.538942549699307,
+      "n": 14459,
+      "skill_vs_naive_pct": -3.762996652535522
+     },
+     {
+      "model": "GRU",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 80.26646772391071,
+      "rmse": 107.53111376621766,
+      "bias": -10.066999560268705,
+      "n": 14459,
+      "skill_vs_naive_pct": 6.501482998146835
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "none",
+      "mae": 78.12567264255668,
+      "rmse": 116.94035913543051,
+      "bias": 9.892110288670196,
+      "n": 14459,
+      "skill_vs_naive_pct": 8.995191404500902
+     },
+     {
+      "model": "Temporal transformer",
+      "group": "deep learning",
+      "weather": "observed future weather (upper limit, not a real forecast)",
+      "mae": 64.96105952546428,
+      "rmse": 93.45852417050574,
+      "bias": 17.871707007151823,
+      "n": 14459,
+      "skill_vs_naive_pct": 24.330011015413177
+     }
+    ],
+    "168": [
+     {
+      "model": "Same hour last week",
+      "group": "baseline",
+      "weather": "none",
+      "mae": 90.6436927268212,
+      "rmse": 164.97774790679293,
+      "bias": -5.544900663907283,
+      "n": 604,
+      "skill_vs_naive_pct": 0.0
+     },
+     {
+      "model": "XGBoost on recent output",
+      "group": "machine learning",
+      "weather": "none",
+      "mae": 76.54184858012987,
+      "rmse": 124.03397398980395,
+      "bias": -1.654716518303408,
+      "n": 604,
+      "skill_vs_naive_pct": 15.557446660068209
+     }
+    ]
+   }
+  },
+  "daylight_only": true,
+  "nrmse_denominator_kw": 706.0,
+  "training_curves": {
+   "LSTM": [
+    {
+     "epoch": 1,
+     "train": 0.12194255952324186,
+     "validation": 0.042240604758262634
+    },
+    {
+     "epoch": 2,
+     "train": 0.036022164193647246,
+     "validation": 0.03794992342591286
+    },
+    {
+     "epoch": 3,
+     "train": 0.029652937980634824,
+     "validation": 0.02715977095067501
+    },
+    {
+     "epoch": 4,
+     "train": 0.02845156073038067,
+     "validation": 0.030040977522730827
+    },
+    {
+     "epoch": 5,
+     "train": 0.028018142229744365,
+     "validation": 0.027652278542518616
+    },
+    {
+     "epoch": 6,
+     "train": 0.027947567935500826,
+     "validation": 0.02879476733505726
+    },
+    {
+     "epoch": 7,
+     "train": 0.0277790989992874,
+     "validation": 0.02732044644653797
+    },
+    {
+     "epoch": 8,
+     "train": 0.027692234542753016,
+     "validation": 0.028704509139060974
+    },
+    {
+     "epoch": 9,
+     "train": 0.02749747476939644,
+     "validation": 0.027721809223294258
+    },
+    {
+     "epoch": 10,
+     "train": 0.027445877503071512,
+     "validation": 0.027760304510593414
+    }
+   ],
+   "LSTM with future weather": [
+    {
+     "epoch": 1,
+     "train": 0.17353939371449606,
+     "validation": 0.048759568482637405
+    },
+    {
+     "epoch": 2,
+     "train": 0.03779823146760464,
+     "validation": 0.038258232176303864
+    },
+    {
+     "epoch": 3,
+     "train": 0.027380703948438168,
+     "validation": 0.024389853700995445
+    },
+    {
+     "epoch": 4,
+     "train": 0.02555913957101958,
+     "validation": 0.02744528278708458
+    },
+    {
+     "epoch": 5,
+     "train": 0.024773779458233287,
+     "validation": 0.024417905136942863
+    },
+    {
+     "epoch": 6,
+     "train": 0.02429814636707306,
+     "validation": 0.025294441729784012
+    },
+    {
+     "epoch": 7,
+     "train": 0.023776171329830374,
+     "validation": 0.02357805334031582
+    },
+    {
+     "epoch": 8,
+     "train": 0.023261038453451226,
+     "validation": 0.02425900660455227
+    },
+    {
+     "epoch": 9,
+     "train": 0.022683715181691304,
+     "validation": 0.02301255613565445
+    },
+    {
+     "epoch": 10,
+     "train": 0.022125700222594396,
+     "validation": 0.022674115374684334
+    }
+   ],
+   "GRU": [
+    {
+     "epoch": 1,
+     "train": 0.11572970263659954,
+     "validation": 0.03960586339235306
+    },
+    {
+     "epoch": 2,
+     "train": 0.0368816964328289,
+     "validation": 0.039532020688056946
+    },
+    {
+     "epoch": 3,
+     "train": 0.02979674589421068,
+     "validation": 0.026668835431337357
+    },
+    {
+     "epoch": 4,
+     "train": 0.028258973865636756,
+     "validation": 0.02978961169719696
+    },
+    {
+     "epoch": 5,
+     "train": 0.027755479062242166,
+     "validation": 0.027288012206554413
+    },
+    {
+     "epoch": 6,
+     "train": 0.02761618620050805,
+     "validation": 0.028419945389032364
+    },
+    {
+     "epoch": 7,
+     "train": 0.027358628011175563,
+     "validation": 0.026812652125954628
+    },
+    {
+     "epoch": 8,
+     "train": 0.027143938466906548,
+     "validation": 0.027928678318858147
+    },
+    {
+     "epoch": 9,
+     "train": 0.026824130277548517,
+     "validation": 0.027340061962604523
+    },
+    {
+     "epoch": 10,
+     "train": 0.026532954004194056,
+     "validation": 0.02710411325097084
+    }
+   ],
+   "GRU with future weather": [
+    {
+     "epoch": 1,
+     "train": 0.1139879837366087,
+     "validation": 0.03479917719960213
+    },
+    {
+     "epoch": 2,
+     "train": 0.03416397475770542,
+     "validation": 0.03694005310535431
+    },
+    {
+     "epoch": 3,
+     "train": 0.026356022538883344,
+     "validation": 0.024074412882328033
+    },
+    {
+     "epoch": 4,
+     "train": 0.02439950898821865,
+     "validation": 0.026645179837942123
+    },
+    {
+     "epoch": 5,
+     "train": 0.023567857619907175,
+     "validation": 0.023647867143154144
+    },
+    {
+     "epoch": 6,
+     "train": 0.022959247630621706,
+     "validation": 0.02445521205663681
+    },
+    {
+     "epoch": 7,
+     "train": 0.022316973257277693,
+     "validation": 0.022444577887654305
+    },
+    {
+     "epoch": 8,
+     "train": 0.02160631785435336,
+     "validation": 0.022738125175237656
+    },
+    {
+     "epoch": 9,
+     "train": 0.020845530421606133,
+     "validation": 0.021641574800014496
+    },
+    {
+     "epoch": 10,
+     "train": 0.01996366054351841,
+     "validation": 0.02098122052848339
+    }
+   ],
+   "Temporal transformer": [
+    {
+     "epoch": 1,
+     "train": 0.05485483458531754,
+     "validation": 0.026983056217432022
+    },
+    {
+     "epoch": 2,
+     "train": 0.02959410353962864,
+     "validation": 0.026691291481256485
+    },
+    {
+     "epoch": 3,
+     "train": 0.028665386007300446,
+     "validation": 0.027082940563559532
+    },
+    {
+     "epoch": 4,
+     "train": 0.02778467522667987,
+     "validation": 0.02728327363729477
+    },
+    {
+     "epoch": 5,
+     "train": 0.02666344799633537,
+     "validation": 0.029064420610666275
+    },
+    {
+     "epoch": 6,
+     "train": 0.025082674409661974,
+     "validation": 0.027528682723641396
+    },
+    {
+     "epoch": 7,
+     "train": 0.023988919598715647,
+     "validation": 0.024146143347024918
+    },
+    {
+     "epoch": 8,
+     "train": 0.023832860003624643,
+     "validation": 0.024311577901244164
+    },
+    {
+     "epoch": 9,
+     "train": 0.02355029620230198,
+     "validation": 0.024204537272453308
+    },
+    {
+     "epoch": 10,
+     "train": 0.022457413242331574,
+     "validation": 0.024122009053826332
+    }
+   ],
+   "Temporal transformer with future weather": [
+    {
+     "epoch": 1,
+     "train": 0.04310016626758235,
+     "validation": 0.03409465402364731
+    },
+    {
+     "epoch": 2,
+     "train": 0.027579508189644133,
+     "validation": 0.02498234622180462
+    },
+    {
+     "epoch": 3,
+     "train": 0.025700722288872515,
+     "validation": 0.025178855285048485
+    },
+    {
+     "epoch": 4,
+     "train": 0.023042842346642698,
+     "validation": 0.021752044558525085
+    },
+    {
+     "epoch": 5,
+     "train": 0.020387821830809116,
+     "validation": 0.02011757157742977
+    },
+    {
+     "epoch": 6,
+     "train": 0.01857407178197588,
+     "validation": 0.021947337314486504
+    },
+    {
+     "epoch": 7,
+     "train": 0.0173398812434503,
+     "validation": 0.018332086503505707
+    },
+    {
+     "epoch": 8,
+     "train": 0.015751144915286983,
+     "validation": 0.017194660380482674
+    },
+    {
+     "epoch": 9,
+     "train": 0.014563435622091805,
+     "validation": 0.017201393842697144
+    },
+    {
+     "epoch": 10,
+     "train": 0.014217312181634563,
+     "validation": 0.015720441937446594
+    }
+   ]
+  },
+  "note": "Rows marked 'observed future weather' were given weather that nobody could have known in advance. They show the most a perfect weather forecast could add."
+ }
+}

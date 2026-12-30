@@ -1,0 +1,134 @@
+{
+ "experiment": "e12_cost",
+ "code_version": "1.0.0+54950403f5",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 25.5,
+ "result": {
+  "rows": [
+   {
+    "model": "physics",
+    "name": "Physics only",
+    "train_seconds": 9.899999895424116e-06,
+    "predict_ms_per_1000_hours": 0.7607744531055695,
+    "stored_kb": 0.0,
+    "python_peak_mb": 0.000472,
+    "training_hours": 8512
+   },
+   {
+    "model": "linear",
+    "name": "Linear regression",
+    "train_seconds": 0.004778700000315439,
+    "predict_ms_per_1000_hours": 1.195147095804947,
+    "stored_kb": 1.3525390625,
+    "python_peak_mb": 2.95556,
+    "training_hours": 8512
+   },
+   {
+    "model": "ridge",
+    "name": "Ridge regression",
+    "train_seconds": 0.0029213999996500206,
+    "predict_ms_per_1000_hours": 0.6460145838384036,
+    "stored_kb": 1.2109375,
+    "python_peak_mb": 2.818169,
+    "training_hours": 8512
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "train_seconds": 1.1699168000004647,
+    "predict_ms_per_1000_hours": 11.900276590530641,
+    "stored_kb": 35234.62890625,
+    "python_peak_mb": 3.171934,
+    "training_hours": 8512
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "train_seconds": 0.6847970999997415,
+    "predict_ms_per_1000_hours": 2.7089011816765924,
+    "stored_kb": 914.365234375,
+    "python_peak_mb": 1.786273,
+    "training_hours": 8512
+   },
+   {
+    "model": "svr",
+    "name": "Support vector regression",
+    "train_seconds": 2.2368664000005083,
+    "predict_ms_per_1000_hours": 180.45177269290406,
+    "stored_kb": 460.5029296875,
+    "python_peak_mb": 3.627017,
+    "training_hours": 8512
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "train_seconds": 1.2033040999995137,
+    "predict_ms_per_1000_hours": 0.8159416645408419,
+    "stored_kb": 28.4453125,
+    "python_peak_mb": 3.065542,
+    "training_hours": 8512
+   },
+   {
+    "model": "hybrid_ridge",
+    "name": "Physics + ridge residual",
+    "train_seconds": 0.004888000000391912,
+    "predict_ms_per_1000_hours": 0.9859944681925554,
+    "stored_kb": 1.2734375,
+    "python_peak_mb": 3.294877,
+    "training_hours": 8512
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "train_seconds": 1.3446422999995775,
+    "predict_ms_per_1000_hours": 14.427457882704743,
+    "stored_kb": 21639.75390625,
+    "python_peak_mb": 3.442892,
+    "training_hours": 8512
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "train_seconds": 0.4686523999998826,
+    "predict_ms_per_1000_hours": 1.5195624842529174,
+    "stored_kb": 449.8193359375,
+    "python_peak_mb": 2.128354,
+    "training_hours": 8512
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "train_seconds": 1.8887493000001996,
+    "predict_ms_per_1000_hours": 0.732863967971375,
+    "stored_kb": 29.4609375,
+    "python_peak_mb": 4.006326,
+    "training_hours": 8512
+   }
+  ],
+  "threads": 4,
+  "gpu": false,
+  "note": "python_peak_mb counts Python-managed memory only; native library buffers are not included."
+ }
+}

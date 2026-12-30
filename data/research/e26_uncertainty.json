@@ -1,0 +1,2172 @@
+{
+ "experiment": "e26_uncertainty",
+ "title": "Ranges by season, brightness and hour",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 26.9,
+ "result": {
+  "results": {
+   "ground": {
+    "test": {
+     "0.8": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 78.677395,
+       "mean_width_kw": 109.164625,
+       "interval_score": 151.585813,
+       "by_season": {
+        "Autumn": 79.64135,
+        "Spring": 74.25204,
+        "Summer": 69.844021,
+        "Winter": 97.020725
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 75.500911,
+        "200-500 W/m2": 76.741693,
+        "500-800 W/m2": 84.911894,
+        "over 800 W/m2": 78.323699
+       },
+       "by_hour": {
+        "10:00 to 15:00": 80.645161,
+        "after 15:00": 79.215686,
+        "before 10:00": 74.805447
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 76.89213,
+       "mean_width_kw": 107.698677,
+       "interval_score": 156.6579,
+       "by_season": {
+        "Autumn": 79.64135,
+        "Spring": 71.985494,
+        "Summer": 68.284229,
+        "Winter": 93.393782
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 92.349727,
+        "200-500 W/m2": 75.026795,
+        "500-800 W/m2": 73.788546,
+        "over 800 W/m2": 64.932563
+       },
+       "by_hour": {
+        "10:00 to 15:00": 70.728793,
+        "after 15:00": 79.529412,
+        "before 10:00": 83.657588
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 78.777973,
+       "mean_width_kw": 112.619246,
+       "interval_score": 154.37194,
+       "by_season": {
+        "Autumn": 87.130802,
+        "Spring": 71.532185,
+        "Summer": 79.722704,
+        "Winter": 77.46114
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.444444,
+        "200-500 W/m2": 77.38478,
+        "500-800 W/m2": 72.356828,
+        "over 800 W/m2": 69.075145
+       },
+       "by_hour": {
+        "10:00 to 15:00": 71.146953,
+        "after 15:00": 83.843137,
+        "before 10:00": 84.922179
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 73.447322,
+       "mean_width_kw": 113.831345,
+       "interval_score": 153.39224,
+       "by_season": {
+        "Autumn": 76.371308,
+        "Spring": 69.80961,
+        "Summer": 71.057192,
+        "Winter": 78.626943
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 81.785064,
+        "200-500 W/m2": 72.561629,
+        "500-800 W/m2": 70.594714,
+        "over 800 W/m2": 67.919075
+       },
+       "by_hour": {
+        "10:00 to 15:00": 69.474313,
+        "after 15:00": 76.627451,
+        "before 10:00": 75.972763
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 78.677395,
+       "mean_width_kw": 120.086952,
+       "interval_score": 151.992248,
+       "by_season": {
+        "Autumn": 82.278481,
+        "Spring": 74.796011,
+        "Summer": 76.60312,
+        "Winter": 82.901554
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 88.433515,
+        "200-500 W/m2": 76.098607,
+        "500-800 W/m2": 75.881057,
+        "over 800 W/m2": 73.121387
+       },
+       "by_hour": {
+        "10:00 to 15:00": 73.715651,
+        "after 15:00": 82.901961,
+        "before 10:00": 81.51751
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 80.035202,
+       "mean_width_kw": 111.46226,
+       "interval_score": 153.613646,
+       "by_season": {
+        "Autumn": 83.544304,
+        "Spring": 76.790571,
+        "Summer": 75.909879,
+        "Winter": 86.528497
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.444444,
+        "200-500 W/m2": 79.20686,
+        "500-800 W/m2": 76.101322,
+        "over 800 W/m2": 68.978805
+       },
+       "by_hour": {
+        "10:00 to 15:00": 72.640382,
+        "after 15:00": 85.803922,
+        "before 10:00": 84.922179
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 81.116419,
+       "mean_width_kw": 120.658818,
+       "interval_score": 162.517621,
+       "by_season": {
+        "Autumn": 79.324895,
+        "Spring": 80.145059,
+        "Summer": 76.77643,
+        "Winter": 91.19171
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 86.612022,
+        "200-500 W/m2": 54.983923,
+        "500-800 W/m2": 85.352423,
+        "over 800 W/m2": 95.086705
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.457587,
+        "after 15:00": 76.392157,
+        "before 10:00": 70.136187
+       }
+      }
+     },
+     "0.9": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 90.06789,
+       "mean_width_kw": 140.979617,
+       "interval_score": 176.617048,
+       "by_season": {
+        "Autumn": 89.873418,
+        "Spring": 87.760653,
+        "Summer": 86.655113,
+        "Winter": 98.704663
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 87.249545,
+        "200-500 W/m2": 88.960343,
+        "500-800 W/m2": 92.400881,
+        "over 800 W/m2": 92.003854
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.756272,
+        "after 15:00": 90.745098,
+        "before 10:00": 86.478599
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 89.313553,
+       "mean_width_kw": 137.925263,
+       "interval_score": 180.59158,
+       "by_season": {
+        "Autumn": 90.295359,
+        "Spring": 84.043518,
+        "Summer": 86.741768,
+        "Winter": 99.481865
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.26776,
+        "200-500 W/m2": 86.709539,
+        "500-800 W/m2": 87.444934,
+        "over 800 W/m2": 84.874759
+       },
+       "by_hour": {
+        "10:00 to 15:00": 85.842294,
+        "after 15:00": 91.137255,
+        "before 10:00": 92.70428
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 88.785517,
+       "mean_width_kw": 137.161889,
+       "interval_score": 179.729692,
+       "by_season": {
+        "Autumn": 92.088608,
+        "Spring": 82.139619,
+        "Summer": 91.247834,
+        "Winter": 90.544041
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.26776,
+        "200-500 W/m2": 87.888532,
+        "500-800 W/m2": 85.792952,
+        "over 800 W/m2": 83.236994
+       },
+       "by_hour": {
+        "10:00 to 15:00": 84.050179,
+        "after 15:00": 92.627451,
+        "before 10:00": 91.731518
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 89.564999,
+       "mean_width_kw": 223.802704,
+       "interval_score": 248.104839,
+       "by_season": {
+        "Autumn": 93.037975,
+        "Spring": 85.040798,
+        "Summer": 90.121317,
+        "Winter": 90.932642
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 91.621129,
+        "200-500 W/m2": 91.425509,
+        "500-800 W/m2": 92.180617,
+        "over 800 W/m2": 83.429672
+       },
+       "by_hour": {
+        "10:00 to 15:00": 85.483871,
+        "after 15:00": 92.313725,
+        "before 10:00": 92.801556
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 89.564999,
+       "mean_width_kw": 223.802704,
+       "interval_score": 248.104839,
+       "by_season": {
+        "Autumn": 93.037975,
+        "Spring": 85.040798,
+        "Summer": 90.121317,
+        "Winter": 90.932642
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 91.621129,
+        "200-500 W/m2": 91.425509,
+        "500-800 W/m2": 92.180617,
+        "over 800 W/m2": 83.429672
+       },
+       "by_hour": {
+        "10:00 to 15:00": 85.483871,
+        "after 15:00": 92.313725,
+        "before 10:00": 92.801556
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 91.450842,
+       "mean_width_kw": 145.082232,
+       "interval_score": 182.803617,
+       "by_season": {
+        "Autumn": 90.611814,
+        "Spring": 88.667271,
+        "Summer": 90.381282,
+        "Winter": 98.056995
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.905282,
+        "200-500 W/m2": 90.353698,
+        "500-800 W/m2": 89.757709,
+        "over 800 W/m2": 87.090559
+       },
+       "by_hour": {
+        "10:00 to 15:00": 87.514934,
+        "after 15:00": 94.039216,
+        "before 10:00": 94.649805
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 90.042746,
+       "mean_width_kw": 157.004982,
+       "interval_score": 196.702905,
+       "by_season": {
+        "Autumn": 89.978903,
+        "Spring": 88.576609,
+        "Summer": 87.175043,
+        "Winter": 96.502591
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 92.440801,
+        "200-500 W/m2": 72.132905,
+        "500-800 W/m2": 95.484581,
+        "over 800 W/m2": 98.843931
+       },
+       "by_hour": {
+        "10:00 to 15:00": 96.535245,
+        "after 15:00": 87.921569,
+        "before 10:00": 82.101167
+       }
+      }
+     },
+     "0.95": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 95.825999,
+       "mean_width_kw": 175.411953,
+       "interval_score": 205.541899,
+       "by_season": {
+        "Autumn": 95.991561,
+        "Spring": 95.376247,
+        "Summer": 93.934142,
+        "Winter": 99.093264
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 91.530055,
+        "200-500 W/m2": 95.927117,
+        "500-800 W/m2": 98.127753,
+        "over 800 W/m2": 98.265896
+       },
+       "by_hour": {
+        "10:00 to 15:00": 97.192354,
+        "after 15:00": 96.54902,
+        "before 10:00": 92.70428
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 95.976867,
+       "mean_width_kw": 171.782615,
+       "interval_score": 203.525886,
+       "by_season": {
+        "Autumn": 95.886076,
+        "Spring": 94.197643,
+        "Summer": 95.060659,
+        "Winter": 100.0
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 99.089253,
+        "200-500 W/m2": 94.426581,
+        "500-800 W/m2": 95.374449,
+        "over 800 W/m2": 94.60501
+       },
+       "by_hour": {
+        "10:00 to 15:00": 94.265233,
+        "after 15:00": 97.568627,
+        "before 10:00": 96.789883
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 94.216746,
+       "mean_width_kw": 159.928582,
+       "interval_score": 205.10278,
+       "by_season": {
+        "Autumn": 95.991561,
+        "Spring": 89.392566,
+        "Summer": 95.407279,
+        "Winter": 97.150259
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.45173,
+        "200-500 W/m2": 93.461951,
+        "500-800 W/m2": 93.171806,
+        "over 800 W/m2": 91.32948
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.338112,
+        "after 15:00": 97.098039,
+        "before 10:00": 95.330739
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 95.348252,
+       "mean_width_kw": 379.730438,
+       "interval_score": 397.269058,
+       "by_season": {
+        "Autumn": 97.362869,
+        "Spring": 92.203083,
+        "Summer": 96.187175,
+        "Winter": 96.11399
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.628415,
+        "200-500 W/m2": 96.784566,
+        "500-800 W/m2": 99.008811,
+        "over 800 W/m2": 90.558767
+       },
+       "by_hour": {
+        "10:00 to 15:00": 93.07049,
+        "after 15:00": 96.392157,
+        "before 10:00": 97.762646
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 95.348252,
+       "mean_width_kw": 379.730438,
+       "interval_score": 397.269058,
+       "by_season": {
+        "Autumn": 97.362869,
+        "Spring": 92.203083,
+        "Summer": 96.187175,
+        "Winter": 96.11399
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.628415,
+        "200-500 W/m2": 96.784566,
+        "500-800 W/m2": 99.008811,
+        "over 800 W/m2": 90.558767
+       },
+       "by_hour": {
+        "10:00 to 15:00": 93.07049,
+        "after 15:00": 96.392157,
+        "before 10:00": 97.762646
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 96.957506,
+       "mean_width_kw": 186.625816,
+       "interval_score": 217.752184,
+       "by_season": {
+        "Autumn": 96.413502,
+        "Spring": 95.104261,
+        "Summer": 97.227036,
+        "Winter": 99.870466
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 99.453552,
+        "200-500 W/m2": 96.034298,
+        "500-800 W/m2": 96.255507,
+        "over 800 W/m2": 95.761079
+       },
+       "by_hour": {
+        "10:00 to 15:00": 94.922342,
+        "after 15:00": 98.509804,
+        "before 10:00": 98.346304
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 95.22253,
+       "mean_width_kw": 193.150206,
+       "interval_score": 227.907744,
+       "by_season": {
+        "Autumn": 95.675105,
+        "Spring": 93.925657,
+        "Summer": 93.674177,
+        "Winter": 98.834197
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.901639,
+        "200-500 W/m2": 86.280815,
+        "500-800 W/m2": 98.788546,
+        "over 800 W/m2": 99.421965
+       },
+       "by_hour": {
+        "10:00 to 15:00": 98.207885,
+        "after 15:00": 94.745098,
+        "before 10:00": 90.953307
+       }
+      }
+     },
+     "crps_kw": {
+      "Quantile model": 18.944908,
+      "Five networks (raw spread)": 34.9188,
+      "Single estimate (equals its MAE)": 37.661189
+     }
+    },
+    "unseen": {
+     "0.8": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 80.452342,
+       "mean_width_kw": 108.708852,
+       "interval_score": 167.061688,
+       "by_season": {
+        "Autumn": 94.524496,
+        "Spring": 80.344828,
+        "Summer": 70.086139,
+        "Winter": 86.620926
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 84.029038,
+        "200-500 W/m2": 82.690187,
+        "500-800 W/m2": 82.520325,
+        "over 800 W/m2": 72.699069
+       },
+       "by_hour": {
+        "10:00 to 15:00": 77.880795,
+        "after 15:00": 84.105431,
+        "before 10:00": 79.726891
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 79.213786,
+       "mean_width_kw": 107.790195,
+       "interval_score": 178.371617,
+       "by_season": {
+        "Autumn": 97.40634,
+        "Spring": 76.982759,
+        "Summer": 71.965544,
+        "Winter": 77.87307
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 96.370236,
+        "200-500 W/m2": 81.036384,
+        "500-800 W/m2": 71.273713,
+        "over 800 W/m2": 64.01241
+       },
+       "by_hour": {
+        "10:00 to 15:00": 69.735099,
+        "after 15:00": 85.463259,
+        "before 10:00": 86.029412
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 78.944534,
+       "mean_width_kw": 113.182257,
+       "interval_score": 180.244174,
+       "by_season": {
+        "Autumn": 93.659942,
+        "Spring": 79.137931,
+        "Summer": 75.332811,
+        "Winter": 68.953688
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 96.00726,
+        "200-500 W/m2": 81.146637,
+        "500-800 W/m2": 69.783198,
+        "over 800 W/m2": 64.42606
+       },
+       "by_hour": {
+        "10:00 to 15:00": 68.609272,
+        "after 15:00": 85.86262,
+        "before 10:00": 86.239496
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 75.982768,
+       "mean_width_kw": 114.113335,
+       "interval_score": 179.639566,
+       "by_season": {
+        "Autumn": 98.414986,
+        "Spring": 74.396552,
+        "Summer": 67.032106,
+        "Winter": 72.041166
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 89.927405,
+        "200-500 W/m2": 78.169791,
+        "500-800 W/m2": 70.731707,
+        "over 800 W/m2": 62.04757
+       },
+       "by_hour": {
+        "10:00 to 15:00": 68.278146,
+        "after 15:00": 82.827476,
+        "before 10:00": 79.201681
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 79.159935,
+       "mean_width_kw": 120.35939,
+       "interval_score": 178.640894,
+       "by_season": {
+        "Autumn": 98.70317,
+        "Spring": 79.224138,
+        "Summer": 70.321065,
+        "Winter": 75.128645
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 93.375681,
+        "200-500 W/m2": 79.823594,
+        "500-800 W/m2": 74.932249,
+        "over 800 W/m2": 65.563599
+       },
+       "by_hour": {
+        "10:00 to 15:00": 71.655629,
+        "after 15:00": 85.702875,
+        "before 10:00": 82.457983
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 78.621432,
+       "mean_width_kw": 108.188677,
+       "interval_score": 179.536791,
+       "by_season": {
+        "Autumn": 95.389049,
+        "Spring": 81.034483,
+        "Summer": 69.146437,
+        "Winter": 74.614065
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.827586,
+        "200-500 W/m2": 79.051819,
+        "500-800 W/m2": 71.95122,
+        "over 800 W/m2": 64.83971
+       },
+       "by_hour": {
+        "10:00 to 15:00": 70.529801,
+        "after 15:00": 84.984026,
+        "before 10:00": 83.088235
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 81.125471,
+       "mean_width_kw": 119.291731,
+       "interval_score": 182.636981,
+       "by_season": {
+        "Autumn": 90.489914,
+        "Spring": 86.206897,
+        "Summer": 68.285043,
+        "Winter": 87.993139
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 88.566243,
+        "200-500 W/m2": 59.867696,
+        "500-800 W/m2": 85.365854,
+        "over 800 W/m2": 89.348501
+       },
+       "by_hour": {
+        "10:00 to 15:00": 89.735099,
+        "after 15:00": 79.313099,
+        "before 10:00": 69.852941
+       }
+      }
+     },
+     "0.9": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 89.472267,
+       "mean_width_kw": 140.803259,
+       "interval_score": 207.906236,
+       "by_season": {
+        "Autumn": 98.270893,
+        "Spring": 90.086207,
+        "Summer": 81.28426,
+        "Winter": 95.711835
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 93.103448,
+        "200-500 W/m2": 89.966924,
+        "500-800 W/m2": 89.02439,
+        "over 800 W/m2": 85.211996
+       },
+       "by_hour": {
+        "10:00 to 15:00": 87.417219,
+        "after 15:00": 92.971246,
+        "before 10:00": 88.130252
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 87.802908,
+       "mean_width_kw": 138.054647,
+       "interval_score": 224.034887,
+       "by_season": {
+        "Autumn": 98.847262,
+        "Spring": 88.017241,
+        "Summer": 79.248238,
+        "Winter": 92.96741
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.638838,
+        "200-500 W/m2": 88.643881,
+        "500-800 W/m2": 84.95935,
+        "over 800 W/m2": 76.835574
+       },
+       "by_hour": {
+        "10:00 to 15:00": 81.721854,
+        "after 15:00": 91.693291,
+        "before 10:00": 92.331933
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 87.695207,
+       "mean_width_kw": 145.447951,
+       "interval_score": 225.470322,
+       "by_season": {
+        "Autumn": 98.414986,
+        "Spring": 88.793103,
+        "Summer": 84.416601,
+        "Winter": 79.931389
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.729583,
+        "200-500 W/m2": 90.297685,
+        "500-800 W/m2": 81.97832,
+        "over 800 W/m2": 77.042399
+       },
+       "by_hour": {
+        "10:00 to 15:00": 80.264901,
+        "after 15:00": 93.769968,
+        "before 10:00": 91.491597
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 89.391492,
+       "mean_width_kw": 223.801376,
+       "interval_score": 271.738546,
+       "by_season": {
+        "Autumn": 100.0,
+        "Spring": 87.413793,
+        "Summer": 86.765857,
+        "Winter": 86.4494
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.736842,
+        "200-500 W/m2": 91.179713,
+        "500-800 W/m2": 90.650407,
+        "over 800 W/m2": 80.661841
+       },
+       "by_hour": {
+        "10:00 to 15:00": 83.576159,
+        "after 15:00": 94.089457,
+        "before 10:00": 92.436975
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 89.391492,
+       "mean_width_kw": 223.801376,
+       "interval_score": 271.738546,
+       "by_season": {
+        "Autumn": 100.0,
+        "Spring": 87.413793,
+        "Summer": 86.765857,
+        "Winter": 86.4494
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.736842,
+        "200-500 W/m2": 91.179713,
+        "500-800 W/m2": 90.650407,
+        "over 800 W/m2": 80.661841
+       },
+       "by_hour": {
+        "10:00 to 15:00": 83.576159,
+        "after 15:00": 94.089457,
+        "before 10:00": 92.436975
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 88.529887,
+       "mean_width_kw": 140.813542,
+       "interval_score": 225.895959,
+       "by_season": {
+        "Autumn": 98.414986,
+        "Spring": 91.982759,
+        "Summer": 79.874706,
+        "Winter": 88.850772
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.640653,
+        "200-500 W/m2": 88.974642,
+        "500-800 W/m2": 84.281843,
+        "over 800 W/m2": 80.972079
+       },
+       "by_hour": {
+        "10:00 to 15:00": 84.437086,
+        "after 15:00": 90.57508,
+        "before 10:00": 92.331933
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 88.960689,
+       "mean_width_kw": 155.171349,
+       "interval_score": 229.816906,
+       "by_season": {
+        "Autumn": 95.100865,
+        "Spring": 91.724138,
+        "Summer": 80.031323,
+        "Winter": 95.711835
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 92.46824,
+        "200-500 W/m2": 75.523705,
+        "500-800 W/m2": 92.682927,
+        "over 800 W/m2": 94.725957
+       },
+       "by_hour": {
+        "10:00 to 15:00": 94.834437,
+        "after 15:00": 88.658147,
+        "before 10:00": 80.042017
+       }
+      }
+     },
+     "0.95": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 95.315024,
+       "mean_width_kw": 175.135825,
+       "interval_score": 250.481663,
+       "by_season": {
+        "Autumn": 99.135447,
+        "Spring": 96.12069,
+        "Summer": 90.837901,
+        "Winter": 98.97084
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 96.098004,
+        "200-500 W/m2": 95.148842,
+        "500-800 W/m2": 96.341463,
+        "over 800 W/m2": 93.795243
+       },
+       "by_hour": {
+        "10:00 to 15:00": 94.834437,
+        "after 15:00": 97.124601,
+        "before 10:00": 93.697479
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 93.699515,
+       "mean_width_kw": 172.077674,
+       "interval_score": 272.676697,
+       "by_season": {
+        "Autumn": 99.423631,
+        "Spring": 94.310345,
+        "Summer": 88.566954,
+        "Winter": 96.912521
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 99.546279,
+        "200-500 W/m2": 94.266814,
+        "500-800 W/m2": 92.411924,
+        "over 800 W/m2": 87.487073
+       },
+       "by_hour": {
+        "10:00 to 15:00": 89.668874,
+        "after 15:00": 96.645367,
+        "before 10:00": 96.218487
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 93.322563,
+       "mean_width_kw": 176.589785,
+       "interval_score": 281.762915,
+       "by_season": {
+        "Autumn": 99.279539,
+        "Spring": 93.362069,
+        "Summer": 92.638998,
+        "Winter": 87.650086
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 99.274047,
+        "200-500 W/m2": 95.259096,
+        "500-800 W/m2": 89.9729,
+        "over 800 W/m2": 87.280248
+       },
+       "by_hour": {
+        "10:00 to 15:00": 88.278146,
+        "after 15:00": 96.964856,
+        "before 10:00": 96.533613
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 94.911147,
+       "mean_width_kw": 379.293274,
+       "interval_score": 412.387134,
+       "by_season": {
+        "Autumn": 100.0,
+        "Spring": 92.155172,
+        "Summer": 95.066562,
+        "Winter": 93.996569
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.916515,
+        "200-500 W/m2": 96.361632,
+        "500-800 W/m2": 98.102981,
+        "over 800 W/m2": 89.968976
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.986755,
+        "after 15:00": 97.284345,
+        "before 10:00": 96.428571
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 94.911147,
+       "mean_width_kw": 379.293274,
+       "interval_score": 412.387134,
+       "by_season": {
+        "Autumn": 100.0,
+        "Spring": 92.155172,
+        "Summer": 95.066562,
+        "Winter": 93.996569
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.916515,
+        "200-500 W/m2": 96.361632,
+        "500-800 W/m2": 98.102981,
+        "over 800 W/m2": 89.968976
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.986755,
+        "after 15:00": 97.284345,
+        "before 10:00": 96.428571
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 95.315024,
+       "mean_width_kw": 181.322755,
+       "interval_score": 282.157478,
+       "by_season": {
+        "Autumn": 99.279539,
+        "Spring": 97.413793,
+        "Summer": 90.054816,
+        "Winter": 97.941681
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 99.455535,
+        "200-500 W/m2": 96.361632,
+        "500-800 W/m2": 94.173442,
+        "over 800 W/m2": 90.486039
+       },
+       "by_hour": {
+        "10:00 to 15:00": 93.046358,
+        "after 15:00": 95.766773,
+        "before 10:00": 98.319328
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 94.103393,
+       "mean_width_kw": 190.679602,
+       "interval_score": 283.162102,
+       "by_season": {
+        "Autumn": 97.838617,
+        "Spring": 94.482759,
+        "Summer": 89.584965,
+        "Winter": 98.799314
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.190563,
+        "200-500 W/m2": 86.76957,
+        "500-800 W/m2": 97.01897,
+        "over 800 W/m2": 97.518097
+       },
+       "by_hour": {
+        "10:00 to 15:00": 97.086093,
+        "after 15:00": 94.648562,
+        "before 10:00": 88.655462
+       }
+      }
+     },
+     "crps_kw": {
+      "Quantile model": 19.662687,
+      "Five networks (raw spread)": 33.790119,
+      "Single estimate (equals its MAE)": 36.628489
+     }
+    }
+   },
+   "nsrdb": {
+    "test": {
+     "0.8": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 83.832034,
+       "mean_width_kw": 142.184516,
+       "interval_score": 194.261741,
+       "by_season": {
+        "Autumn": 82.805907,
+        "Spring": 82.955576,
+        "Summer": 83.015598,
+        "Winter": 87.564767
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 79.052823,
+        "200-500 W/m2": 81.993569,
+        "500-800 W/m2": 87.334802,
+        "over 800 W/m2": 87.475915
+       },
+       "by_hour": {
+        "10:00 to 15:00": 83.512545,
+        "after 15:00": 87.137255,
+        "before 10:00": 80.252918
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 83.077697,
+       "mean_width_kw": 137.17635,
+       "interval_score": 197.10336,
+       "by_season": {
+        "Autumn": 82.383966,
+        "Spring": 81.142339,
+        "Summer": 82.409012,
+        "Winter": 87.694301
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 92.896175,
+        "200-500 W/m2": 78.135048,
+        "500-800 W/m2": 78.524229,
+        "over 800 W/m2": 81.117534
+       },
+       "by_hour": {
+        "10:00 to 15:00": 78.195938,
+        "after 15:00": 86.431373,
+        "before 10:00": 86.867704
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 80.387227,
+       "mean_width_kw": 129.694613,
+       "interval_score": 197.594994,
+       "by_season": {
+        "Autumn": 81.962025,
+        "Spring": 76.427924,
+        "Summer": 79.462738,
+        "Winter": 85.492228
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 91.43898,
+        "200-500 W/m2": 75.241158,
+        "500-800 W/m2": 75.881057,
+        "over 800 W/m2": 77.263969
+       },
+       "by_hour": {
+        "10:00 to 15:00": 74.970131,
+        "after 15:00": 84.470588,
+        "before 10:00": 84.143969
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 72.190093,
+       "mean_width_kw": 134.030807,
+       "interval_score": 189.618955,
+       "by_season": {
+        "Autumn": 76.265823,
+        "Spring": 70.172257,
+        "Summer": 71.490468,
+        "Winter": 71.11399
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 78.142077,
+        "200-500 W/m2": 73.097535,
+        "500-800 W/m2": 71.585903,
+        "over 800 W/m2": 65.606936
+       },
+       "by_hour": {
+        "10:00 to 15:00": 67.980884,
+        "after 15:00": 76.313725,
+        "before 10:00": 73.929961
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 77.571033,
+       "mean_width_kw": 141.642349,
+       "interval_score": 187.508666,
+       "by_season": {
+        "Autumn": 81.85654,
+        "Spring": 75.974615,
+        "Summer": 77.469671,
+        "Winter": 74.740933
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 86.520947,
+        "200-500 W/m2": 76.527331,
+        "500-800 W/m2": 76.431718,
+        "over 800 W/m2": 70.038536
+       },
+       "by_hour": {
+        "10:00 to 15:00": 71.804062,
+        "after 15:00": 82.666667,
+        "before 10:00": 80.642023
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 82.172492,
+       "mean_width_kw": 137.525411,
+       "interval_score": 190.002965,
+       "by_season": {
+        "Autumn": 79.64135,
+        "Spring": 82.955576,
+        "Summer": 81.282496,
+        "Winter": 85.492228
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 92.896175,
+        "200-500 W/m2": 75.026795,
+        "500-800 W/m2": 77.863436,
+        "over 800 W/m2": 81.021195
+       },
+       "by_hour": {
+        "10:00 to 15:00": 77.240143,
+        "after 15:00": 85.882353,
+        "before 10:00": 85.603113
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 83.303998,
+       "mean_width_kw": 148.662838,
+       "interval_score": 206.899232,
+       "by_season": {
+        "Autumn": 80.696203,
+        "Spring": 84.496827,
+        "Summer": 83.535529,
+        "Winter": 84.455959
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 80.874317,
+        "200-500 W/m2": 65.916399,
+        "500-800 W/m2": 87.004405,
+        "over 800 W/m2": 98.265896
+       },
+       "by_hour": {
+        "10:00 to 15:00": 89.366786,
+        "after 15:00": 81.568627,
+        "before 10:00": 75.583658
+       }
+      }
+     },
+     "0.9": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 92.506915,
+       "mean_width_kw": 182.974946,
+       "interval_score": 237.114379,
+       "by_season": {
+        "Autumn": 92.721519,
+        "Spring": 93.291024,
+        "Summer": 91.247834,
+        "Winter": 93.005181
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 90.07286,
+        "200-500 W/m2": 90.353698,
+        "500-800 W/m2": 93.942731,
+        "over 800 W/m2": 95.761079
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.696535,
+        "after 15:00": 95.215686,
+        "before 10:00": 90.466926
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 93.210963,
+       "mean_width_kw": 182.464731,
+       "interval_score": 244.742187,
+       "by_season": {
+        "Autumn": 92.194093,
+        "Spring": 93.472348,
+        "Summer": 93.674177,
+        "Winter": 93.393782
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 96.812386,
+        "200-500 W/m2": 88.6388,
+        "500-800 W/m2": 90.859031,
+        "over 800 W/m2": 95.568401
+       },
+       "by_hour": {
+        "10:00 to 15:00": 90.800478,
+        "after 15:00": 94.901961,
+        "before 10:00": 95.038911
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 89.967312,
+       "mean_width_kw": 164.342296,
+       "interval_score": 246.440089,
+       "by_season": {
+        "Autumn": 88.607595,
+        "Spring": 89.301904,
+        "Summer": 89.861352,
+        "Winter": 92.746114
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.355191,
+        "200-500 W/m2": 84.565916,
+        "500-800 W/m2": 87.555066,
+        "over 800 W/m2": 91.233141
+       },
+       "by_hour": {
+        "10:00 to 15:00": 87.037037,
+        "after 15:00": 92.156863,
+        "before 10:00": 92.023346
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 89.690722,
+       "mean_width_kw": 242.16394,
+       "interval_score": 278.174666,
+       "by_season": {
+        "Autumn": 91.772152,
+        "Spring": 85.766092,
+        "Summer": 91.594454,
+        "Winter": 89.896373
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 90.801457,
+        "200-500 W/m2": 92.604502,
+        "500-800 W/m2": 91.85022,
+        "over 800 W/m2": 84.007707
+       },
+       "by_hour": {
+        "10:00 to 15:00": 85.424134,
+        "after 15:00": 93.333333,
+        "before 10:00": 92.120623
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 89.690722,
+       "mean_width_kw": 242.16394,
+       "interval_score": 278.174666,
+       "by_season": {
+        "Autumn": 91.772152,
+        "Spring": 85.766092,
+        "Summer": 91.594454,
+        "Winter": 89.896373
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 90.801457,
+        "200-500 W/m2": 92.604502,
+        "500-800 W/m2": 91.85022,
+        "over 800 W/m2": 84.007707
+       },
+       "by_hour": {
+        "10:00 to 15:00": 85.424134,
+        "after 15:00": 93.333333,
+        "before 10:00": 92.120623
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 92.48177,
+       "mean_width_kw": 177.099936,
+       "interval_score": 229.572816,
+       "by_season": {
+        "Autumn": 91.455696,
+        "Spring": 92.928377,
+        "Summer": 92.980936,
+        "Winter": 92.357513
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.08561,
+        "200-500 W/m2": 88.317256,
+        "500-800 W/m2": 89.207048,
+        "over 800 W/m2": 94.219653
+       },
+       "by_hour": {
+        "10:00 to 15:00": 89.784946,
+        "after 15:00": 94.509804,
+        "before 10:00": 94.357977
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 91.249686,
+       "mean_width_kw": 195.526684,
+       "interval_score": 259.3201,
+       "by_season": {
+        "Autumn": 89.978903,
+        "Spring": 92.293744,
+        "Summer": 92.20104,
+        "Winter": 89.896373
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 89.526412,
+        "200-500 W/m2": 81.457663,
+        "500-800 W/m2": 94.603524,
+        "over 800 W/m2": 98.94027
+       },
+       "by_hour": {
+        "10:00 to 15:00": 93.07049,
+        "after 15:00": 91.843137,
+        "before 10:00": 87.548638
+       }
+      }
+     },
+     "0.95": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 96.37918,
+       "mean_width_kw": 222.286754,
+       "interval_score": 283.53594,
+       "by_season": {
+        "Autumn": 97.679325,
+        "Spring": 96.736174,
+        "Summer": 95.840555,
+        "Winter": 95.07772
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.901639,
+        "200-500 W/m2": 94.212219,
+        "500-800 W/m2": 96.696035,
+        "over 800 W/m2": 98.554913
+       },
+       "by_hour": {
+        "10:00 to 15:00": 94.982079,
+        "after 15:00": 98.27451,
+        "before 10:00": 96.303502
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 96.303747,
+       "mean_width_kw": 219.042411,
+       "interval_score": 297.639856,
+       "by_season": {
+        "Autumn": 97.046414,
+        "Spring": 96.192203,
+        "Summer": 96.533795,
+        "Winter": 95.207254
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.45173,
+        "200-500 W/m2": 92.818864,
+        "500-800 W/m2": 94.823789,
+        "over 800 W/m2": 98.458574
+       },
+       "by_hour": {
+        "10:00 to 15:00": 94.205496,
+        "after 15:00": 97.882353,
+        "before 10:00": 97.762646
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 94.694493,
+       "mean_width_kw": 204.736551,
+       "interval_score": 301.910424,
+       "by_season": {
+        "Autumn": 93.776371,
+        "Spring": 94.56029,
+        "Summer": 95.407279,
+        "Winter": 94.948187
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.723133,
+        "200-500 W/m2": 91.103966,
+        "500-800 W/m2": 92.290749,
+        "over 800 W/m2": 96.820809
+       },
+       "by_hour": {
+        "10:00 to 15:00": 92.353644,
+        "after 15:00": 96.313725,
+        "before 10:00": 96.498054
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 95.147096,
+       "mean_width_kw": 389.71347,
+       "interval_score": 414.353647,
+       "by_season": {
+        "Autumn": 96.835443,
+        "Spring": 91.931097,
+        "Summer": 96.707106,
+        "Winter": 95.336788
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.899818,
+        "200-500 W/m2": 98.07074,
+        "500-800 W/m2": 98.348018,
+        "over 800 W/m2": 89.980732
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.935484,
+        "after 15:00": 97.647059,
+        "before 10:00": 97.276265
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 95.147096,
+       "mean_width_kw": 389.71347,
+       "interval_score": 414.353647,
+       "by_season": {
+        "Autumn": 96.835443,
+        "Spring": 91.931097,
+        "Summer": 96.707106,
+        "Winter": 95.336788
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.899818,
+        "200-500 W/m2": 98.07074,
+        "500-800 W/m2": 98.348018,
+        "over 800 W/m2": 89.980732
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.935484,
+        "after 15:00": 97.647059,
+        "before 10:00": 97.276265
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 96.756349,
+       "mean_width_kw": 216.238153,
+       "interval_score": 276.21979,
+       "by_season": {
+        "Autumn": 96.518987,
+        "Spring": 96.826836,
+        "Summer": 97.746967,
+        "Winter": 95.466321
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.269581,
+        "200-500 W/m2": 94.533762,
+        "500-800 W/m2": 95.264317,
+        "over 800 W/m2": 98.458574
+       },
+       "by_hour": {
+        "10:00 to 15:00": 95.459976,
+        "after 15:00": 98.196078,
+        "before 10:00": 97.081712
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 95.851144,
+       "mean_width_kw": 245.903054,
+       "interval_score": 313.803383,
+       "by_season": {
+        "Autumn": 95.147679,
+        "Spring": 96.736174,
+        "Summer": 96.620451,
+        "Winter": 94.300518
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.808743,
+        "200-500 W/m2": 91.53269,
+        "500-800 W/m2": 97.577093,
+        "over 800 W/m2": 99.325626
+       },
+       "by_hour": {
+        "10:00 to 15:00": 96.117085,
+        "after 15:00": 96.705882,
+        "before 10:00": 94.357977
+       }
+      }
+     },
+     "crps_kw": {
+      "Quantile model": 22.380484,
+      "Five networks (raw spread)": 42.840054,
+      "Single estimate (equals its MAE)": 45.225912
+     }
+    },
+    "unseen": {
+     "0.8": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 80.640819,
+       "mean_width_kw": 141.927889,
+       "interval_score": 212.140103,
+       "by_season": {
+        "Autumn": 91.930836,
+        "Spring": 79.741379,
+        "Summer": 74.393109,
+        "Winter": 82.675815
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 84.392015,
+        "200-500 W/m2": 82.910695,
+        "500-800 W/m2": 81.97832,
+        "over 800 W/m2": 73.216132
+       },
+       "by_hour": {
+        "10:00 to 15:00": 75.496689,
+        "after 15:00": 84.904153,
+        "before 10:00": 83.193277
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 80.183091,
+       "mean_width_kw": 137.265856,
+       "interval_score": 222.19273,
+       "by_season": {
+        "Autumn": 93.371758,
+        "Spring": 78.448276,
+        "Summer": 75.097886,
+        "Winter": 79.073756
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 95.644283,
+        "200-500 W/m2": 78.280044,
+        "500-800 W/m2": 73.577236,
+        "over 800 W/m2": 69.389866
+       },
+       "by_hour": {
+        "10:00 to 15:00": 70.728477,
+        "after 15:00": 85.942492,
+        "before 10:00": 87.605042
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 79.240711,
+       "mean_width_kw": 141.032784,
+       "interval_score": 225.579534,
+       "by_season": {
+        "Autumn": 88.32853,
+        "Spring": 80.689655,
+        "Summer": 75.41112,
+        "Winter": 73.927959
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.91833,
+        "200-500 W/m2": 76.62624,
+        "500-800 W/m2": 72.357724,
+        "over 800 W/m2": 69.079628
+       },
+       "by_hour": {
+        "10:00 to 15:00": 69.933775,
+        "after 15:00": 85.14377,
+        "before 10:00": 86.239496
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 76.278945,
+       "mean_width_kw": 136.75415,
+       "interval_score": 217.72365,
+       "by_season": {
+        "Autumn": 95.100865,
+        "Spring": 72.586207,
+        "Summer": 68.833203,
+        "Winter": 77.530017
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 87.568058,
+        "200-500 W/m2": 80.815877,
+        "500-800 W/m2": 76.01626,
+        "over 800 W/m2": 59.358842
+       },
+       "by_hour": {
+        "10:00 to 15:00": 67.549669,
+        "after 15:00": 82.747604,
+        "before 10:00": 81.617647
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 79.159935,
+       "mean_width_kw": 144.350464,
+       "interval_score": 216.594846,
+       "by_season": {
+        "Autumn": 96.253602,
+        "Spring": 77.241379,
+        "Summer": 71.260767,
+        "Winter": 79.931389
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 90.744102,
+        "200-500 W/m2": 82.46968,
+        "500-800 W/m2": 78.99729,
+        "over 800 W/m2": 62.978283
+       },
+       "by_hour": {
+        "10:00 to 15:00": 70.529801,
+        "after 15:00": 85.942492,
+        "before 10:00": 83.928571
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 83.064082,
+       "mean_width_kw": 138.873411,
+       "interval_score": 215.017148,
+       "by_season": {
+        "Autumn": 93.083573,
+        "Spring": 85.948276,
+        "Summer": 74.471417,
+        "Winter": 84.219554
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.283122,
+        "200-500 W/m2": 78.721058,
+        "500-800 W/m2": 78.04878,
+        "over 800 W/m2": 78.179938
+       },
+       "by_hour": {
+        "10:00 to 15:00": 78.940397,
+        "after 15:00": 85.223642,
+        "before 10:00": 86.764706
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 82.848681,
+       "mean_width_kw": 147.355865,
+       "interval_score": 214.396623,
+       "by_season": {
+        "Autumn": 85.302594,
+        "Spring": 86.465517,
+        "Summer": 75.880971,
+        "Winter": 87.993139
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 85.299456,
+        "200-500 W/m2": 70.231533,
+        "500-800 W/m2": 84.552846,
+        "over 800 W/m2": 90.589452
+       },
+       "by_hour": {
+        "10:00 to 15:00": 86.357616,
+        "after 15:00": 80.511182,
+        "before 10:00": 80.357143
+       }
+      }
+     },
+     "0.9": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 89.768444,
+       "mean_width_kw": 183.0605,
+       "interval_score": 259.869468,
+       "by_season": {
+        "Autumn": 95.965418,
+        "Spring": 89.396552,
+        "Summer": 85.434612,
+        "Winter": 92.624357
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 92.196007,
+        "200-500 W/m2": 92.502756,
+        "500-800 W/m2": 91.192412,
+        "over 800 W/m2": 83.350569
+       },
+       "by_hour": {
+        "10:00 to 15:00": 84.834437,
+        "after 15:00": 93.370607,
+        "before 10:00": 92.857143
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 88.718363,
+       "mean_width_kw": 182.804696,
+       "interval_score": 272.896535,
+       "by_season": {
+        "Autumn": 97.262248,
+        "Spring": 87.844828,
+        "Summer": 83.555208,
+        "Winter": 91.595197
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.640653,
+        "200-500 W/m2": 88.092613,
+        "500-800 W/m2": 86.04336,
+        "over 800 W/m2": 81.178904
+       },
+       "by_hour": {
+        "10:00 to 15:00": 82.913907,
+        "after 15:00": 92.172524,
+        "before 10:00": 93.382353
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 89.849219,
+       "mean_width_kw": 185.04721,
+       "interval_score": 275.752159,
+       "by_season": {
+        "Autumn": 96.397695,
+        "Spring": 90.086207,
+        "Summer": 87.235709,
+        "Winter": 87.307033
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.640653,
+        "200-500 W/m2": 89.305402,
+        "500-800 W/m2": 86.449864,
+        "over 800 W/m2": 84.074457
+       },
+       "by_hour": {
+        "10:00 to 15:00": 83.97351,
+        "after 15:00": 93.769968,
+        "before 10:00": 94.012605
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 88.933764,
+       "mean_width_kw": 242.473801,
+       "interval_score": 305.29945,
+       "by_season": {
+        "Autumn": 99.135447,
+        "Spring": 84.396552,
+        "Summer": 87.235709,
+        "Winter": 89.536878
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 93.194192,
+        "200-500 W/m2": 91.06946,
+        "500-800 W/m2": 91.734417,
+        "over 800 W/m2": 79.937952
+       },
+       "by_hour": {
+        "10:00 to 15:00": 83.84106,
+        "after 15:00": 93.690096,
+        "before 10:00": 90.756303
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 88.933764,
+       "mean_width_kw": 242.473801,
+       "interval_score": 305.29945,
+       "by_season": {
+        "Autumn": 99.135447,
+        "Spring": 84.396552,
+        "Summer": 87.235709,
+        "Winter": 89.536878
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 93.194192,
+        "200-500 W/m2": 91.06946,
+        "500-800 W/m2": 91.734417,
+        "over 800 W/m2": 79.937952
+       },
+       "by_hour": {
+        "10:00 to 15:00": 83.84106,
+        "after 15:00": 93.690096,
+        "before 10:00": 90.756303
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 89.95692,
+       "mean_width_kw": 178.326125,
+       "interval_score": 272.320223,
+       "by_season": {
+        "Autumn": 97.262248,
+        "Spring": 92.068966,
+        "Summer": 83.007048,
+        "Winter": 92.281304
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 97.368421,
+        "200-500 W/m2": 86.549063,
+        "500-800 W/m2": 85.636856,
+        "over 800 W/m2": 88.004137
+       },
+       "by_hour": {
+        "10:00 to 15:00": 87.483444,
+        "after 15:00": 91.373802,
+        "before 10:00": 92.016807
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 91.545504,
+       "mean_width_kw": 193.873887,
+       "interval_score": 268.281631,
+       "by_season": {
+        "Autumn": 93.804035,
+        "Spring": 92.241379,
+        "Summer": 89.036805,
+        "Winter": 92.96741
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 91.651543,
+        "200-500 W/m2": 84.564498,
+        "500-800 W/m2": 94.03794,
+        "over 800 W/m2": 96.070321
+       },
+       "by_hour": {
+        "10:00 to 15:00": 93.642384,
+        "after 15:00": 90.814696,
+        "before 10:00": 89.180672
+       }
+      }
+     },
+     "0.95": {
+      "Conformal by output level (used by the pages)": {
+       "coverage_pct": 94.830372,
+       "mean_width_kw": 222.816992,
+       "interval_score": 309.961366,
+       "by_season": {
+        "Autumn": 98.270893,
+        "Spring": 93.362069,
+        "Summer": 93.500392,
+        "Winter": 96.569468
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 96.098004,
+        "200-500 W/m2": 96.251378,
+        "500-800 W/m2": 95.528455,
+        "over 800 W/m2": 91.520165
+       },
+       "by_hour": {
+        "10:00 to 15:00": 92.18543,
+        "after 15:00": 96.645367,
+        "before 10:00": 96.638655
+       }
+      },
+      "Conformal, one width": {
+       "coverage_pct": 94.56112,
+       "mean_width_kw": 219.404835,
+       "interval_score": 328.582275,
+       "by_season": {
+        "Autumn": 98.414986,
+        "Spring": 93.448276,
+        "Summer": 92.795615,
+        "Winter": 96.054889
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.548094,
+        "200-500 W/m2": 94.266814,
+        "500-800 W/m2": 92.95393,
+        "over 800 W/m2": 91.520165
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.059603,
+        "after 15:00": 96.565495,
+        "before 10:00": 97.478992
+       }
+      },
+      "Conformal, last 90 days": {
+       "coverage_pct": 94.668821,
+       "mean_width_kw": 224.2684,
+       "interval_score": 335.336741,
+       "by_season": {
+        "Autumn": 98.414986,
+        "Spring": 94.396552,
+        "Summer": 92.952232,
+        "Winter": 94.511149
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.638838,
+        "200-500 W/m2": 94.266814,
+        "500-800 W/m2": 92.682927,
+        "over 800 W/m2": 92.037229
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.192053,
+        "after 15:00": 96.645367,
+        "before 10:00": 97.584034
+       }
+      },
+      "Quantile model": {
+       "coverage_pct": 94.372644,
+       "mean_width_kw": 390.107147,
+       "interval_score": 432.374931,
+       "by_season": {
+        "Autumn": 99.855908,
+        "Spring": 90.517241,
+        "Summer": 94.67502,
+        "Winter": 94.854202
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.646098,
+        "200-500 W/m2": 96.692393,
+        "500-800 W/m2": 98.238482,
+        "over 800 W/m2": 88.93485
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.523179,
+        "after 15:00": 97.364217,
+        "before 10:00": 94.957983
+       }
+      },
+      "Quantile model + conformal": {
+       "coverage_pct": 94.372644,
+       "mean_width_kw": 390.107147,
+       "interval_score": 432.374931,
+       "by_season": {
+        "Autumn": 99.855908,
+        "Spring": 90.517241,
+        "Summer": 94.67502,
+        "Winter": 94.854202
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 94.646098,
+        "200-500 W/m2": 96.692393,
+        "500-800 W/m2": 98.238482,
+        "over 800 W/m2": 88.93485
+       },
+       "by_hour": {
+        "10:00 to 15:00": 91.523179,
+        "after 15:00": 97.364217,
+        "before 10:00": 94.957983
+       }
+      },
+      "Five networks, calibrated": {
+       "coverage_pct": 93.914917,
+       "mean_width_kw": 217.388658,
+       "interval_score": 331.883265,
+       "by_season": {
+        "Autumn": 98.70317,
+        "Spring": 95.258621,
+        "Summer": 89.115114,
+        "Winter": 96.054889
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 98.548094,
+        "200-500 W/m2": 91.06946,
+        "500-800 W/m2": 92.411924,
+        "over 800 W/m2": 92.450879
+       },
+       "by_hour": {
+        "10:00 to 15:00": 92.450331,
+        "after 15:00": 95.207668,
+        "before 10:00": 94.537815
+       }
+      },
+      "Dropout, calibrated": {
+       "coverage_pct": 95.422725,
+       "mean_width_kw": 243.920817,
+       "interval_score": 323.82385,
+       "by_season": {
+        "Autumn": 97.262248,
+        "Spring": 95.258621,
+        "Summer": 94.205168,
+        "Winter": 96.226415
+       },
+       "by_irradiance": {
+        "0-200 W/m2": 96.188748,
+        "200-500 W/m2": 91.620728,
+        "500-800 W/m2": 96.476965,
+        "over 800 W/m2": 97.311272
+       },
+       "by_hour": {
+        "10:00 to 15:00": 96.291391,
+        "after 15:00": 95.127796,
+        "before 10:00": 94.432773
+       }
+      }
+     },
+     "crps_kw": {
+      "Quantile model": 23.441589,
+      "Five networks (raw spread)": 40.346517,
+      "Single estimate (equals its MAE)": 45.777698
+     }
+    }
+   }
+  },
+  "levels": [
+   0.8,
+   0.9,
+   0.95
+  ],
+  "note": "Conformal coverage is only guaranteed when later hours behave like the calibration hours. Weather and plants change, so achieved coverage is measured, not assumed."
+ },
+ "manifest": {
+  "experiment_id": "E26",
+  "experiment_name": "Ranges by season, brightness and hour",
+  "run_id": "20261230T113829Z-1f2fcc92",
+  "created_at_utc": "2026-12-30T11:38:29+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E26",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "1f2fcc92ff4e2e220e66930adf4f9ee9cb9d6b573ac8b5fff35fd04ea64cb377",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 26.9,
+  "result_sha256": "4e8d9ef6c064d985caec4b05977a81e272848630dc11f644f4dc3e8aa997ad8b",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "4d0f68f9d204a1da686d0cc2b87654cc03eb75959b2d281c422c2c32c37d6a9c",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "e11a518d8e643150df4f897653f8069e4c19d0692c20a0159c58c5de32c1dd9b"
+  },
+  "experiment_code_hash": "9324429ccaf4e0ca3f613cf290b91cc8a310ab1c66857ee94c283f9504d99e94",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

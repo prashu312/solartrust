@@ -1,0 +1,169 @@
+{
+ "window": "10:00-15:00 local",
+ "source": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data.csv",
+ "days": [
+  {
+   "date": "2022-02-16",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 675.4,
+   "meter_mean_kw": 667.0
+  },
+  {
+   "date": "2022-02-17",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 679.1,
+   "meter_mean_kw": 662.7
+  },
+  {
+   "date": "2022-02-18",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 457.8,
+   "meter_mean_kw": 438.8
+  },
+  {
+   "date": "2022-02-19",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-02-20",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-02-21",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-02-26",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-02-27",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-02-28",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-03-05",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-03-06",
+   "inverters_reporting_zero": 24,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 0.0,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-03-07",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 481.1,
+   "meter_mean_kw": 478.4
+  },
+  {
+   "date": "2022-03-08",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 663.4,
+   "meter_mean_kw": 661.4
+  },
+  {
+   "date": "2022-03-09",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 688.5,
+   "meter_mean_kw": 679.5
+  },
+  {
+   "date": "2022-10-31",
+   "inverters_reporting_zero": 1,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 408.7,
+   "meter_mean_kw": 407.5
+  },
+  {
+   "date": "2022-11-01",
+   "inverters_reporting_zero": 5,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 175.1,
+   "meter_mean_kw": 101.9
+  },
+  {
+   "date": "2022-11-02",
+   "inverters_reporting_zero": 1,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 390.3,
+   "meter_mean_kw": 355.1
+  },
+  {
+   "date": "2022-11-03",
+   "inverters_reporting_zero": 1,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 513.7,
+   "meter_mean_kw": 535.1
+  },
+  {
+   "date": "2022-12-02",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 567.3,
+   "meter_mean_kw": 562.0
+  },
+  {
+   "date": "2022-12-03",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 55.9,
+   "meter_mean_kw": 0.0
+  },
+  {
+   "date": "2022-12-04",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 331.6,
+   "meter_mean_kw": 310.9
+  },
+  {
+   "date": "2022-12-05",
+   "inverters_reporting_zero": 0,
+   "inverters": 24,
+   "inverter_sum_mean_kw": 372.1,
+   "meter_mean_kw": 371.4
+  }
+ ],
+ "labels": [
+  {
+   "start": "2022-02-18",
+   "end": "2022-03-07",
+   "label": "sustained_zero_output",
+   "basis": "Meter reads zero and all 24 inverter AC channels read zero on every checked full day."
+  }
+ ],
+ "note": "The label states that output was zero at both boundaries. It does not say why (fault, planned shutdown, curtailment or grid outage)."
+}

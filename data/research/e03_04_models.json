@@ -1,0 +1,8012 @@
+{
+ "experiment": "e03_04_models",
+ "title": "All models on all sources",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 216.6,
+ "result": {
+  "rows": [
+   {
+    "model": "physics",
+    "name": "Physics only",
+    "family": "Physics only",
+    "source": "ground",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.097496,
+     "mse": 2719.168238,
+     "rmse": 52.145644,
+     "nrmse_pct": 7.386069,
+     "bias": 15.50253,
+     "median_ae": 28.986322,
+     "nmae_pct": 5.537889,
+     "explained_variance": 0.955478,
+     "r2": 0.951162,
+     "mae_seed_sd": null,
+     "single_seed_mae": 39.097496,
+     "seed_maes": [
+      39.097496
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 44.864612,
+     "mse": 3611.35387,
+     "rmse": 60.094541,
+     "nrmse_pct": 8.511975,
+     "bias": 17.651502,
+     "median_ae": 33.664023,
+     "nmae_pct": 6.354761,
+     "explained_variance": 0.938526,
+     "r2": 0.932721,
+     "mae_seed_sd": null,
+     "single_seed_mae": 44.864612,
+     "seed_maes": [
+      44.864612
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": null
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 41.492427,
+     "mse": 3772.895116,
+     "rmse": 61.423897,
+     "nrmse_pct": 8.700269,
+     "bias": 11.488941,
+     "median_ae": 28.277729,
+     "nmae_pct": 5.877114,
+     "explained_variance": 0.931025,
+     "r2": 0.928525,
+     "mae_seed_sd": null,
+     "single_seed_mae": 41.492427,
+     "seed_maes": [
+      41.492427
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": null
+    },
+    "train_seconds": 0.0
+   },
+   {
+    "model": "physics",
+    "name": "Physics only",
+    "family": "Physics only",
+    "source": "nasa",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 54.584873,
+     "mse": 5712.040281,
+     "rmse": 75.578041,
+     "nrmse_pct": 10.705105,
+     "bias": 30.579259,
+     "median_ae": 39.260957,
+     "nmae_pct": 7.731568,
+     "explained_variance": 0.914202,
+     "r2": 0.897407,
+     "mae_seed_sd": null,
+     "single_seed_mae": 54.584873,
+     "seed_maes": [
+      54.584873
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 61.031208,
+     "mse": 7122.901524,
+     "rmse": 84.397284,
+     "nrmse_pct": 11.954289,
+     "bias": 32.433093,
+     "median_ae": 42.1833,
+     "nmae_pct": 8.644647,
+     "explained_variance": 0.886899,
+     "r2": 0.867302,
+     "mae_seed_sd": null,
+     "single_seed_mae": 61.031208,
+     "seed_maes": [
+      61.031208
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": null
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 56.192958,
+     "mse": 6911.72473,
+     "rmse": 83.136783,
+     "nrmse_pct": 11.775748,
+     "bias": 22.50956,
+     "median_ae": 32.987002,
+     "nmae_pct": 7.959343,
+     "explained_variance": 0.87866,
+     "r2": 0.869061,
+     "mae_seed_sd": null,
+     "single_seed_mae": 56.192958,
+     "seed_maes": [
+      56.192958
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": null
+    },
+    "train_seconds": 0.0
+   },
+   {
+    "model": "physics",
+    "name": "Physics only",
+    "family": "Physics only",
+    "source": "nsrdb",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 47.589989,
+     "mse": 4289.770244,
+     "rmse": 65.496338,
+     "nrmse_pct": 9.277102,
+     "bias": 31.575484,
+     "median_ae": 34.109801,
+     "nmae_pct": 6.740792,
+     "explained_variance": 0.94086,
+     "r2": 0.922953,
+     "mae_seed_sd": null,
+     "single_seed_mae": 47.589989,
+     "seed_maes": [
+      47.589989
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 55.157038,
+     "mse": 5547.310592,
+     "rmse": 74.48027,
+     "nrmse_pct": 10.549613,
+     "bias": 38.79971,
+     "median_ae": 37.410906,
+     "nmae_pct": 7.812612,
+     "explained_variance": 0.9247,
+     "r2": 0.896655,
+     "mae_seed_sd": null,
+     "single_seed_mae": 55.157038,
+     "seed_maes": [
+      55.157038
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": null
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 49.063822,
+     "mse": 5534.01047,
+     "rmse": 74.39093,
+     "nrmse_pct": 10.536959,
+     "bias": 36.07444,
+     "median_ae": 28.970032,
+     "nmae_pct": 6.94955,
+     "explained_variance": 0.919815,
+     "r2": 0.895161,
+     "mae_seed_sd": null,
+     "single_seed_mae": 49.063822,
+     "seed_maes": [
+      49.063822
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": null
+    },
+    "train_seconds": 0.0
+   },
+   {
+    "model": "linear",
+    "name": "Linear regression",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 38.028673,
+     "mse": 2159.913745,
+     "rmse": 46.474872,
+     "nrmse_pct": 6.582843,
+     "bias": -3.598741,
+     "median_ae": 33.350817,
+     "nmae_pct": 5.386498,
+     "explained_variance": 0.961439,
+     "r2": 0.961206,
+     "mae_seed_sd": null,
+     "single_seed_mae": 38.028673,
+     "seed_maes": [
+      38.028673
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.008384
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.492202,
+     "mse": 3043.748794,
+     "rmse": 55.17018,
+     "nrmse_pct": 7.814473,
+     "bias": 2.102096,
+     "median_ae": 42.343534,
+     "nmae_pct": 6.443655,
+     "explained_variance": 0.943378,
+     "r2": 0.943296,
+     "mae_seed_sd": null,
+     "single_seed_mae": 45.492202,
+     "seed_maes": [
+      45.492202
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.632386,
+     "versus_physics": {
+      "difference": 0.62759,
+      "ci": [
+       -1.352694,
+       2.405835
+      ],
+      "upper_one_sided_95": 2.106563,
+      "p_value": 0.511744,
+      "standard_error": 0.958395,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.108964,
+      "p_holm": 0.987506
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 43.531357,
+     "mse": 3423.360192,
+     "rmse": 58.509488,
+     "nrmse_pct": 8.287463,
+     "bias": -7.152971,
+     "median_ae": 33.057296,
+     "nmae_pct": 6.165915,
+     "explained_variance": 0.936116,
+     "r2": 0.935146,
+     "mae_seed_sd": null,
+     "single_seed_mae": 43.531357,
+     "seed_maes": [
+      43.531357
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.031233,
+     "versus_physics": {
+      "difference": 2.03893,
+      "ci": [
+       -1.168103,
+       5.523158
+      ],
+      "upper_one_sided_95": 5.052446,
+      "p_value": 0.228886,
+      "standard_error": 1.705328,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.192836,
+      "p_holm": 0.83958
+     }
+    },
+    "train_seconds": 0.012551
+   },
+   {
+    "model": "linear",
+    "name": "Linear regression",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 60.326126,
+     "mse": 6277.283021,
+     "rmse": 79.229307,
+     "nrmse_pct": 11.222281,
+     "bias": 9.526947,
+     "median_ae": 49.817567,
+     "nmae_pct": 8.544777,
+     "explained_variance": 0.888885,
+     "r2": 0.887255,
+     "mae_seed_sd": null,
+     "single_seed_mae": 60.326126,
+     "seed_maes": [
+      60.326126
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.939916
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 69.8629,
+     "mse": 8142.145183,
+     "rmse": 90.233836,
+     "nrmse_pct": 12.780997,
+     "bias": 0.85292,
+     "median_ae": 60.211018,
+     "nmae_pct": 9.895595,
+     "explained_variance": 0.848327,
+     "r2": 0.848313,
+     "mae_seed_sd": null,
+     "single_seed_mae": 69.8629,
+     "seed_maes": [
+      69.8629
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.965049,
+     "versus_physics": {
+      "difference": 8.831692,
+      "ci": [
+       2.339065,
+       14.777089
+      ],
+      "upper_one_sided_95": 13.914877,
+      "p_value": 0.006497,
+      "standard_error": 3.236234,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.368094,
+      "p_holm": 0.071464
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 66.659602,
+     "mse": 8020.853217,
+     "rmse": 89.559216,
+     "nrmse_pct": 12.685441,
+     "bias": -8.708073,
+     "median_ae": 50.595591,
+     "nmae_pct": 9.44187,
+     "explained_variance": 0.849486,
+     "r2": 0.84805,
+     "mae_seed_sd": null,
+     "single_seed_mae": 66.659602,
+     "seed_maes": [
+      66.659602
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.996769,
+     "versus_physics": {
+      "difference": 10.466643,
+      "ci": [
+       4.772274,
+       15.494689
+      ],
+      "upper_one_sided_95": 14.616715,
+      "p_value": 0.0005,
+      "standard_error": 2.706409,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.477233,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 0.005463
+   },
+   {
+    "model": "linear",
+    "name": "Linear regression",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 50.066994,
+     "mse": 4287.662694,
+     "rmse": 65.480247,
+     "nrmse_pct": 9.274822,
+     "bias": 2.048969,
+     "median_ae": 40.80835,
+     "nmae_pct": 7.091642,
+     "explained_variance": 0.923066,
+     "r2": 0.92299,
+     "mae_seed_sd": null,
+     "single_seed_mae": 50.066994,
+     "seed_maes": [
+      50.066994
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.126223
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 59.633376,
+     "mse": 5534.331257,
+     "rmse": 74.393086,
+     "nrmse_pct": 10.537264,
+     "bias": -0.120286,
+     "median_ae": 53.717489,
+     "nmae_pct": 8.446654,
+     "explained_variance": 0.896897,
+     "r2": 0.896897,
+     "mae_seed_sd": null,
+     "single_seed_mae": 59.633376,
+     "seed_maes": [
+      59.633376
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.266784,
+     "versus_physics": {
+      "difference": 4.476338,
+      "ci": [
+       -1.457355,
+       10.102179
+      ],
+      "upper_one_sided_95": 9.338122,
+      "p_value": 0.13943,
+      "standard_error": 3.024641,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.221528,
+      "p_holm": 0.276862
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 53.84894,
+     "mse": 5519.154077,
+     "rmse": 74.291009,
+     "nrmse_pct": 10.522806,
+     "bias": -0.541762,
+     "median_ae": 38.569029,
+     "nmae_pct": 7.627329,
+     "explained_variance": 0.895448,
+     "r2": 0.895443,
+     "mae_seed_sd": null,
+     "single_seed_mae": 53.84894,
+     "seed_maes": [
+      53.84894
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 8.10447,
+     "versus_physics": {
+      "difference": 4.785117,
+      "ci": [
+       -1.164316,
+       10.27838
+      ],
+      "upper_one_sided_95": 9.362106,
+      "p_value": 0.101449,
+      "standard_error": 2.882319,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.256203,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.005409
+   },
+   {
+    "model": "ridge",
+    "name": "Ridge regression",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 38.043103,
+     "mse": 2161.440052,
+     "rmse": 46.49129,
+     "nrmse_pct": 6.585169,
+     "bias": -3.609979,
+     "median_ae": 33.330536,
+     "nmae_pct": 5.388542,
+     "explained_variance": 0.961413,
+     "r2": 0.961179,
+     "mae_seed_sd": null,
+     "single_seed_mae": 38.043103,
+     "seed_maes": [
+      38.043103
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.008384
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.522153,
+     "mse": 3047.382199,
+     "rmse": 55.2031,
+     "nrmse_pct": 7.819136,
+     "bias": 2.097514,
+     "median_ae": 42.375194,
+     "nmae_pct": 6.447897,
+     "explained_variance": 0.94331,
+     "r2": 0.943228,
+     "mae_seed_sd": null,
+     "single_seed_mae": 45.522153,
+     "seed_maes": [
+      45.522153
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.632386,
+     "versus_physics": {
+      "difference": 0.657541,
+      "ci": [
+       -1.325831,
+       2.441941
+      ],
+      "upper_one_sided_95": 2.141332,
+      "p_value": 0.493753,
+      "standard_error": 0.960572,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.111639,
+      "p_holm": 0.987506
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 43.530821,
+     "mse": 3424.028109,
+     "rmse": 58.515196,
+     "nrmse_pct": 8.288271,
+     "bias": -7.165521,
+     "median_ae": 32.948566,
+     "nmae_pct": 6.165839,
+     "explained_variance": 0.936107,
+     "r2": 0.935134,
+     "mae_seed_sd": null,
+     "single_seed_mae": 43.530821,
+     "seed_maes": [
+      43.530821
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.031233,
+     "versus_physics": {
+      "difference": 2.038394,
+      "ci": [
+       -1.169432,
+       5.522908
+      ],
+      "upper_one_sided_95": 5.055642,
+      "p_value": 0.230885,
+      "standard_error": 1.707341,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.192629,
+      "p_holm": 0.83958
+     }
+    },
+    "train_seconds": 0.005386
+   },
+   {
+    "model": "ridge",
+    "name": "Ridge regression",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 60.342375,
+     "mse": 6278.633137,
+     "rmse": 79.237826,
+     "nrmse_pct": 11.223488,
+     "bias": 9.52841,
+     "median_ae": 49.751795,
+     "nmae_pct": 8.547079,
+     "explained_variance": 0.888862,
+     "r2": 0.887231,
+     "mae_seed_sd": null,
+     "single_seed_mae": 60.342375,
+     "seed_maes": [
+      60.342375
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.986493
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 69.878542,
+     "mse": 8144.351604,
+     "rmse": 90.246061,
+     "nrmse_pct": 12.782728,
+     "bias": 0.857491,
+     "median_ae": 60.311664,
+     "nmae_pct": 9.89781,
+     "explained_variance": 0.848286,
+     "r2": 0.848272,
+     "mae_seed_sd": null,
+     "single_seed_mae": 69.878542,
+     "seed_maes": [
+      69.878542
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.965049,
+     "versus_physics": {
+      "difference": 8.847334,
+      "ci": [
+       2.350604,
+       14.797343
+      ],
+      "upper_one_sided_95": 13.936674,
+      "p_value": 0.006497,
+      "standard_error": 3.237248,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.368597,
+      "p_holm": 0.071464
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 66.659016,
+     "mse": 8019.16533,
+     "rmse": 89.549792,
+     "nrmse_pct": 12.684107,
+     "bias": -8.704446,
+     "median_ae": 50.732335,
+     "nmae_pct": 9.441787,
+     "explained_variance": 0.849517,
+     "r2": 0.848082,
+     "mae_seed_sd": null,
+     "single_seed_mae": 66.659016,
+     "seed_maes": [
+      66.659016
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.996769,
+     "versus_physics": {
+      "difference": 10.466058,
+      "ci": [
+       4.782567,
+       15.489809
+      ],
+      "upper_one_sided_95": 14.620494,
+      "p_value": 0.0005,
+      "standard_error": 2.707369,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.477171,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 0.004438
+   },
+   {
+    "model": "ridge",
+    "name": "Ridge regression",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 50.089428,
+     "mse": 4290.175799,
+     "rmse": 65.499434,
+     "nrmse_pct": 9.27754,
+     "bias": 2.042168,
+     "median_ae": 40.861348,
+     "nmae_pct": 7.09482,
+     "explained_variance": 0.92302,
+     "r2": 0.922945,
+     "mae_seed_sd": null,
+     "single_seed_mae": 50.089428,
+     "seed_maes": [
+      50.089428
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.126223
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 59.651466,
+     "mse": 5536.83852,
+     "rmse": 74.409936,
+     "nrmse_pct": 10.539651,
+     "bias": -0.105654,
+     "median_ae": 53.775877,
+     "nmae_pct": 8.449216,
+     "explained_variance": 0.89685,
+     "r2": 0.89685,
+     "mae_seed_sd": null,
+     "single_seed_mae": 59.651466,
+     "seed_maes": [
+      59.651466
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.266784,
+     "versus_physics": {
+      "difference": 4.494428,
+      "ci": [
+       -1.432596,
+       10.120852
+      ],
+      "upper_one_sided_95": 9.357295,
+      "p_value": 0.138431,
+      "standard_error": 3.024104,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.222122,
+      "p_holm": 0.276862
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 53.864655,
+     "mse": 5521.005967,
+     "rmse": 74.303472,
+     "nrmse_pct": 10.524571,
+     "bias": -0.539324,
+     "median_ae": 38.542988,
+     "nmae_pct": 7.629555,
+     "explained_variance": 0.895413,
+     "r2": 0.895408,
+     "mae_seed_sd": null,
+     "single_seed_mae": 53.864655,
+     "seed_maes": [
+      53.864655
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 8.077544,
+     "versus_physics": {
+      "difference": 4.800833,
+      "ci": [
+       -1.147016,
+       10.296935
+      ],
+      "upper_one_sided_95": 9.381355,
+      "p_value": 0.10095,
+      "standard_error": 2.88209,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.256737,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.004142
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 31.353481,
+     "mse": 1668.113801,
+     "rmse": 40.842489,
+     "nrmse_pct": 5.785055,
+     "bias": -6.630892,
+     "median_ae": 25.168752,
+     "nmae_pct": 4.441003,
+     "explained_variance": 0.970829,
+     "r2": 0.970039,
+     "mae_seed_sd": 0.059502,
+     "single_seed_mae": 31.403936,
+     "seed_maes": [
+      31.403936,
+      31.283695,
+      31.41133,
+      31.370678,
+      31.297765
+     ],
+     "ensemble": {
+      "mae": 31.324637,
+      "rmse": 40.802525,
+      "bias": -6.630892,
+      "r2": 0.970098
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 37.058513,
+     "mse": 2291.167324,
+     "rmse": 47.8661,
+     "nrmse_pct": 6.779901,
+     "bias": 1.107849,
+     "median_ae": 32.43393,
+     "nmae_pct": 5.249081,
+     "explained_variance": 0.957339,
+     "r2": 0.957316,
+     "mae_seed_sd": 0.075129,
+     "single_seed_mae": 37.177226,
+     "seed_maes": [
+      37.177226,
+      37.063665,
+      37.064415,
+      36.992362,
+      36.994896
+     ],
+     "ensemble": {
+      "mae": 37.038954,
+      "rmse": 47.830398,
+      "bias": 1.107849,
+      "r2": 0.95738
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -7.8061,
+      "ci": [
+       -10.171775,
+       -5.730775
+      ],
+      "upper_one_sided_95": -6.02249,
+      "p_value": 0.0005,
+      "standard_error": 1.155946,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.479617,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 36.098496,
+     "mse": 2732.334241,
+     "rmse": 52.271726,
+     "nrmse_pct": 7.403927,
+     "bias": -5.560983,
+     "median_ae": 25.019792,
+     "nmae_pct": 5.113101,
+     "explained_variance": 0.948823,
+     "r2": 0.948238,
+     "mae_seed_sd": 0.046737,
+     "single_seed_mae": 36.126692,
+     "seed_maes": [
+      36.126692,
+      36.092871,
+      36.037184,
+      36.159104,
+      36.076629
+     ],
+     "ensemble": {
+      "mae": 36.074651,
+      "rmse": 52.238796,
+      "bias": -5.560983,
+      "r2": 0.948303
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -5.393931,
+      "ci": [
+       -8.316514,
+       -2.20528
+      ],
+      "upper_one_sided_95": -2.656092,
+      "p_value": 0.001499,
+      "standard_error": 1.560474,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.343016,
+      "p_holm": 0.01949
+     }
+    },
+    "train_seconds": 1.0842
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 47.152133,
+     "mse": 4549.154948,
+     "rmse": 67.447334,
+     "nrmse_pct": 9.553447,
+     "bias": -5.542089,
+     "median_ae": 35.870868,
+     "nmae_pct": 6.678772,
+     "explained_variance": 0.918846,
+     "r2": 0.918294,
+     "mae_seed_sd": 0.070102,
+     "single_seed_mae": 47.13997,
+     "seed_maes": [
+      47.13997,
+      47.093764,
+      47.079669,
+      47.241337,
+      47.205927
+     ],
+     "ensemble": {
+      "mae": 47.101098,
+      "rmse": 67.379803,
+      "bias": -5.542089,
+      "r2": 0.918458
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 54.883022,
+     "mse": 5875.650236,
+     "rmse": 76.652756,
+     "nrmse_pct": 10.857331,
+     "bias": -1.007696,
+     "median_ae": 44.049432,
+     "nmae_pct": 7.773799,
+     "explained_variance": 0.890557,
+     "r2": 0.890538,
+     "mae_seed_sd": 0.079222,
+     "single_seed_mae": 54.886368,
+     "seed_maes": [
+      54.886368,
+      54.863189,
+      54.775457,
+      54.997178,
+      54.892918
+     ],
+     "ensemble": {
+      "mae": 54.85312,
+      "rmse": 76.596733,
+      "bias": -1.007696,
+      "r2": 0.890698
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -6.148186,
+      "ci": [
+       -10.661405,
+       -1.783883
+      ],
+      "upper_one_sided_95": -2.64008,
+      "p_value": 0.007496,
+      "standard_error": 2.229022,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.196613,
+      "p_holm": 0.071464
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 55.988532,
+     "mse": 5942.13116,
+     "rmse": 77.085149,
+     "nrmse_pct": 10.918576,
+     "bias": -10.843853,
+     "median_ae": 43.776565,
+     "nmae_pct": 7.930387,
+     "explained_variance": 0.889658,
+     "r2": 0.88743,
+     "mae_seed_sd": 0.054796,
+     "single_seed_mae": 56.010101,
+     "seed_maes": [
+      56.010101,
+      55.982649,
+      56.068283,
+      55.923547,
+      55.95808
+     ],
+     "ensemble": {
+      "mae": 55.950234,
+      "rmse": 77.022047,
+      "bias": -10.843853,
+      "r2": 0.887614
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -0.204426,
+      "ci": [
+       -6.168507,
+       5.66388
+      ],
+      "upper_one_sided_95": 4.899231,
+      "p_value": 0.949525,
+      "standard_error": 3.065121,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.036631,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 8.785506
+   },
+   {
+    "model": "forest",
+    "name": "Random forest",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 40.332188,
+     "mse": 3174.478574,
+     "rmse": 56.342487,
+     "nrmse_pct": 7.980522,
+     "bias": -9.366658,
+     "median_ae": 32.088971,
+     "nmae_pct": 5.712774,
+     "explained_variance": 0.94456,
+     "r2": 0.942984,
+     "mae_seed_sd": 0.059766,
+     "single_seed_mae": 40.257531,
+     "seed_maes": [
+      40.257531,
+      40.317412,
+      40.423951,
+      40.337051,
+      40.324992
+     ],
+     "ensemble": {
+      "mae": 40.298169,
+      "rmse": 56.296097,
+      "bias": -9.366658,
+      "r2": 0.943078
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.793893,
+     "mse": 3690.767121,
+     "rmse": 60.751677,
+     "nrmse_pct": 8.605053,
+     "bias": -0.150974,
+     "median_ae": 38.651693,
+     "nmae_pct": 6.486387,
+     "explained_variance": 0.931242,
+     "r2": 0.931242,
+     "mae_seed_sd": 0.033073,
+     "single_seed_mae": 45.836766,
+     "seed_maes": [
+      45.836766,
+      45.759255,
+      45.804958,
+      45.761563,
+      45.806922
+     ],
+     "ensemble": {
+      "mae": 45.770039,
+      "rmse": 60.704991,
+      "bias": -0.150974,
+      "r2": 0.931347
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -9.363145,
+      "ci": [
+       -13.732435,
+       -5.436256
+      ],
+      "upper_one_sided_95": -6.08021,
+      "p_value": 0.0005,
+      "standard_error": 2.098156,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.329224,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 45.525524,
+     "mse": 4099.771153,
+     "rmse": 64.029434,
+     "nrmse_pct": 9.069325,
+     "bias": -6.03232,
+     "median_ae": 33.971603,
+     "nmae_pct": 6.448375,
+     "explained_variance": 0.923022,
+     "r2": 0.922332,
+     "mae_seed_sd": 0.05933,
+     "single_seed_mae": 45.545976,
+     "seed_maes": [
+      45.545976,
+      45.469477,
+      45.500027,
+      45.492809,
+      45.619333
+     ],
+     "ensemble": {
+      "mae": 45.479788,
+      "rmse": 63.982794,
+      "bias": -6.03232,
+      "r2": 0.922445
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -3.538298,
+      "ci": [
+       -9.585384,
+       2.084002
+      ],
+      "upper_one_sided_95": 1.321519,
+      "p_value": 0.237881,
+      "standard_error": 2.959258,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.099991,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 1.475448
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 32.061956,
+     "mse": 1764.56577,
+     "rmse": 42.006338,
+     "nrmse_pct": 5.949906,
+     "bias": -6.737575,
+     "median_ae": 24.980399,
+     "nmae_pct": 4.541354,
+     "explained_variance": 0.969123,
+     "r2": 0.968307,
+     "mae_seed_sd": 0.144552,
+     "single_seed_mae": 32.156006,
+     "seed_maes": [
+      32.156006,
+      32.095341,
+      31.859107,
+      31.977948,
+      32.22138
+     ],
+     "ensemble": {
+      "mae": 31.938385,
+      "rmse": 41.868049,
+      "bias": -6.737575,
+      "r2": 0.968516
+     },
+     "outside_limits_before_clipping_pct": 0.642757
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 38.581804,
+     "mse": 2529.953879,
+     "rmse": 50.297766,
+     "nrmse_pct": 7.12433,
+     "bias": 0.97703,
+     "median_ae": 32.526269,
+     "nmae_pct": 5.464845,
+     "explained_variance": 0.952886,
+     "r2": 0.952867,
+     "mae_seed_sd": 0.213951,
+     "single_seed_mae": 38.665179,
+     "seed_maes": [
+      38.665179,
+      38.622384,
+      38.319514,
+      38.431725,
+      38.870219
+     ],
+     "ensemble": {
+      "mae": 38.486047,
+      "rmse": 50.170137,
+      "bias": 0.97703,
+      "r2": 0.953108
+     },
+     "outside_limits_before_clipping_pct": 0.950465,
+     "versus_physics": {
+      "difference": -6.282808,
+      "ci": [
+       -8.994976,
+       -3.905371
+      ],
+      "upper_one_sided_95": -4.302751,
+      "p_value": 0.0005,
+      "standard_error": 1.322615,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.33171,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 38.185301,
+     "mse": 2928.868876,
+     "rmse": 54.118147,
+     "nrmse_pct": 7.66546,
+     "bias": -6.727862,
+     "median_ae": 27.326496,
+     "nmae_pct": 5.408683,
+     "explained_variance": 0.945373,
+     "r2": 0.944514,
+     "mae_seed_sd": 0.24478,
+     "single_seed_mae": 38.298763,
+     "seed_maes": [
+      38.298763,
+      38.210559,
+      37.778324,
+      38.208647,
+      38.430213
+     ],
+     "ensemble": {
+      "mae": 38.092638,
+      "rmse": 54.003908,
+      "bias": -6.727862,
+      "r2": 0.94475
+     },
+     "outside_limits_before_clipping_pct": 0.651589,
+     "versus_physics": {
+      "difference": -3.307126,
+      "ci": [
+       -6.648385,
+       0.468916
+      ],
+      "upper_one_sided_95": -0.049609,
+      "p_value": 0.069465,
+      "standard_error": 1.839792,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.156248,
+      "p_holm": 0.416792
+     }
+    },
+    "train_seconds": 0.654006
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 48.564568,
+     "mse": 4774.887548,
+     "rmse": 69.100092,
+     "nrmse_pct": 9.787548,
+     "bias": -3.383971,
+     "median_ae": 35.226087,
+     "nmae_pct": 6.878834,
+     "explained_variance": 0.914447,
+     "r2": 0.914239,
+     "mae_seed_sd": 0.245247,
+     "single_seed_mae": 48.252842,
+     "seed_maes": [
+      48.252842,
+      48.805465,
+      48.352826,
+      48.688226,
+      48.723482
+     ],
+     "ensemble": {
+      "mae": 48.393166,
+      "rmse": 68.887958,
+      "bias": -3.383971,
+      "r2": 0.914766
+     },
+     "outside_limits_before_clipping_pct": 0.614811
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 55.707541,
+     "mse": 6025.471891,
+     "rmse": 77.623858,
+     "nrmse_pct": 10.994881,
+     "bias": -0.582098,
+     "median_ae": 43.673642,
+     "nmae_pct": 7.890587,
+     "explained_variance": 0.887753,
+     "r2": 0.887747,
+     "mae_seed_sd": 0.144758,
+     "single_seed_mae": 55.536417,
+     "seed_maes": [
+      55.536417,
+      55.799067,
+      55.576831,
+      55.753706,
+      55.871684
+     ],
+     "ensemble": {
+      "mae": 55.597793,
+      "rmse": 77.462549,
+      "bias": -0.582098,
+      "r2": 0.888213
+     },
+     "outside_limits_before_clipping_pct": 0.588383,
+     "versus_physics": {
+      "difference": -5.323667,
+      "ci": [
+       -9.815506,
+       -1.031346
+      ],
+      "upper_one_sided_95": -1.671462,
+      "p_value": 0.021989,
+      "standard_error": 2.241359,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.167269,
+      "p_holm": 0.110945
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 58.589011,
+     "mse": 6554.074128,
+     "rmse": 80.956929,
+     "nrmse_pct": 11.466987,
+     "bias": -13.668162,
+     "median_ae": 44.045206,
+     "nmae_pct": 8.298727,
+     "explained_variance": 0.879377,
+     "r2": 0.875837,
+     "mae_seed_sd": 0.23771,
+     "single_seed_mae": 58.970045,
+     "seed_maes": [
+      58.970045,
+      58.477465,
+      58.620883,
+      58.543137,
+      58.333522
+     ],
+     "ensemble": {
+      "mae": 58.458646,
+      "rmse": 80.785911,
+      "bias": -13.668162,
+      "r2": 0.876362
+     },
+     "outside_limits_before_clipping_pct": 0.737749,
+     "versus_physics": {
+      "difference": 2.396052,
+      "ci": [
+       -4.200843,
+       9.079675
+      ],
+      "upper_one_sided_95": 8.285337,
+      "p_value": 0.492754,
+      "standard_error": 3.435194,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.12227,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.649255
+   },
+   {
+    "model": "xgboost",
+    "name": "XGBoost",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 40.51851,
+     "mse": 3188.886226,
+     "rmse": 56.470131,
+     "nrmse_pct": 7.998602,
+     "bias": -7.673505,
+     "median_ae": 31.704845,
+     "nmae_pct": 5.739166,
+     "explained_variance": 0.943783,
+     "r2": 0.942725,
+     "mae_seed_sd": 0.074709,
+     "single_seed_mae": 40.440119,
+     "seed_maes": [
+      40.440119,
+      40.475797,
+      40.602044,
+      40.479534,
+      40.595055
+     ],
+     "ensemble": {
+      "mae": 40.396076,
+      "rmse": 56.318803,
+      "bias": -7.673505,
+      "r2": 0.943032
+     },
+     "outside_limits_before_clipping_pct": 0.652073
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 46.279701,
+     "mse": 3872.533898,
+     "rmse": 62.229432,
+     "nrmse_pct": 8.814367,
+     "bias": 0.922343,
+     "median_ae": 38.03346,
+     "nmae_pct": 6.555198,
+     "explained_variance": 0.927871,
+     "r2": 0.927855,
+     "mae_seed_sd": 0.128255,
+     "single_seed_mae": 46.173812,
+     "seed_maes": [
+      46.173812,
+      46.339139,
+      46.470856,
+      46.162394,
+      46.252302
+     ],
+     "ensemble": {
+      "mae": 46.180335,
+      "rmse": 62.084583,
+      "bias": 0.922343,
+      "r2": 0.928192
+     },
+     "outside_limits_before_clipping_pct": 0.507921,
+     "versus_physics": {
+      "difference": -8.877338,
+      "ci": [
+       -13.134596,
+       -4.937024
+      ],
+      "upper_one_sided_95": -5.591721,
+      "p_value": 0.0005,
+      "standard_error": 2.084342,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.313145,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 47.156031,
+     "mse": 4309.670937,
+     "rmse": 65.647787,
+     "nrmse_pct": 9.298553,
+     "bias": -6.021237,
+     "median_ae": 34.571602,
+     "nmae_pct": 6.679324,
+     "explained_variance": 0.919043,
+     "r2": 0.918356,
+     "mae_seed_sd": 0.063566,
+     "single_seed_mae": 47.243676,
+     "seed_maes": [
+      47.243676,
+      47.123757,
+      47.166639,
+      47.072297,
+      47.173786
+     ],
+     "ensemble": {
+      "mae": 47.046285,
+      "rmse": 65.503257,
+      "bias": -6.021237,
+      "r2": 0.918716
+     },
+     "outside_limits_before_clipping_pct": 0.678514,
+     "versus_physics": {
+      "difference": -1.907791,
+      "ci": [
+       -8.08422,
+       4.314239
+      ],
+      "upper_one_sided_95": 3.425382,
+      "p_value": 0.556222,
+      "standard_error": 3.164484,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.032755,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.694375
+   },
+   {
+    "model": "svr",
+    "name": "Support vector regression",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 32.536025,
+     "mse": 1687.386975,
+     "rmse": 41.077816,
+     "nrmse_pct": 5.818388,
+     "bias": -4.113327,
+     "median_ae": 28.053929,
+     "nmae_pct": 4.608502,
+     "explained_variance": 0.969997,
+     "r2": 0.969693,
+     "mae_seed_sd": null,
+     "single_seed_mae": 32.536025,
+     "seed_maes": [
+      32.536025
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 2.515137
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 40.63299,
+     "mse": 2655.616661,
+     "rmse": 51.532676,
+     "nrmse_pct": 7.299246,
+     "bias": 3.63741,
+     "median_ae": 34.87984,
+     "nmae_pct": 5.755381,
+     "explained_variance": 0.950773,
+     "r2": 0.950526,
+     "mae_seed_sd": null,
+     "single_seed_mae": 40.63299,
+     "seed_maes": [
+      40.63299
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 2.740759,
+     "versus_physics": {
+      "difference": -4.231622,
+      "ci": [
+       -6.352878,
+       -2.121781
+      ],
+      "upper_one_sided_95": -2.506135,
+      "p_value": 0.0005,
+      "standard_error": 1.07833,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.259379,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 37.864583,
+     "mse": 2884.815544,
+     "rmse": 53.710479,
+     "nrmse_pct": 7.607717,
+     "bias": -7.001314,
+     "median_ae": 27.059812,
+     "nmae_pct": 5.363255,
+     "explained_variance": 0.946278,
+     "r2": 0.945349,
+     "mae_seed_sd": null,
+     "single_seed_mae": 37.864583,
+     "seed_maes": [
+      37.864583
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 2.880991,
+     "versus_physics": {
+      "difference": -3.627845,
+      "ci": [
+       -7.014585,
+       0.03204
+      ],
+      "upper_one_sided_95": -0.480812,
+      "p_value": 0.042979,
+      "standard_error": 1.800477,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.188389,
+      "p_holm": 0.30085
+     }
+    },
+    "train_seconds": 2.04044
+   },
+   {
+    "model": "svr",
+    "name": "Support vector regression",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 45.458559,
+     "mse": 4295.77309,
+     "rmse": 65.542147,
+     "nrmse_pct": 9.28359,
+     "bias": -2.902356,
+     "median_ae": 34.718429,
+     "nmae_pct": 6.438889,
+     "explained_variance": 0.922996,
+     "r2": 0.922845,
+     "mae_seed_sd": null,
+     "single_seed_mae": 45.458559,
+     "seed_maes": [
+      45.458559
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 2.282254
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 55.530033,
+     "mse": 5950.487664,
+     "rmse": 77.139404,
+     "nrmse_pct": 10.926261,
+     "bias": 2.351973,
+     "median_ae": 44.626879,
+     "nmae_pct": 7.865444,
+     "explained_variance": 0.889247,
+     "r2": 0.889144,
+     "mae_seed_sd": null,
+     "single_seed_mae": 55.530033,
+     "seed_maes": [
+      55.530033
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 1.332663,
+     "versus_physics": {
+      "difference": -5.501175,
+      "ci": [
+       -10.048554,
+       -1.274683
+      ],
+      "upper_one_sided_95": -1.866683,
+      "p_value": 0.018491,
+      "standard_error": 2.242722,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.188763,
+      "p_holm": 0.110945
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 56.092573,
+     "mse": 6107.569953,
+     "rmse": 78.150943,
+     "nrmse_pct": 11.069539,
+     "bias": -7.871662,
+     "median_ae": 40.710996,
+     "nmae_pct": 7.945124,
+     "explained_variance": 0.88547,
+     "r2": 0.884296,
+     "mae_seed_sd": null,
+     "single_seed_mae": 56.092573,
+     "seed_maes": [
+      56.092573
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 0.780829,
+     "versus_physics": {
+      "difference": -0.100386,
+      "ci": [
+       -5.972306,
+       5.868944
+      ],
+      "upper_one_sided_95": 4.956728,
+      "p_value": 0.966517,
+      "standard_error": 3.028033,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.035908,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 2.899194
+   },
+   {
+    "model": "svr",
+    "name": "Support vector regression",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.229268,
+     "mse": 2959.698219,
+     "rmse": 54.403109,
+     "nrmse_pct": 7.705823,
+     "bias": -8.572248,
+     "median_ae": 32.240835,
+     "nmae_pct": 5.556554,
+     "explained_variance": 0.948161,
+     "r2": 0.946842,
+     "mae_seed_sd": null,
+     "single_seed_mae": 39.229268,
+     "seed_maes": [
+      39.229268
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 3.912436
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 47.553732,
+     "mse": 3909.388198,
+     "rmse": 62.525101,
+     "nrmse_pct": 8.856247,
+     "bias": -1.677003,
+     "median_ae": 40.872029,
+     "nmae_pct": 6.735656,
+     "explained_variance": 0.927221,
+     "r2": 0.927169,
+     "mae_seed_sd": null,
+     "single_seed_mae": 47.553732,
+     "seed_maes": [
+      47.553732
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 2.715615,
+     "versus_physics": {
+      "difference": -7.603306,
+      "ci": [
+       -12.593185,
+       -2.929906
+      ],
+      "upper_one_sided_95": -3.606447,
+      "p_value": 0.002999,
+      "standard_error": 2.467668,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.24984,
+      "p_holm": 0.014993
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 47.14338,
+     "mse": 4354.330997,
+     "rmse": 65.987355,
+     "nrmse_pct": 9.346651,
+     "bias": -5.610123,
+     "median_ae": 34.034071,
+     "nmae_pct": 6.677533,
+     "explained_variance": 0.918106,
+     "r2": 0.91751,
+     "mae_seed_sd": null,
+     "single_seed_mae": 47.14338,
+     "seed_maes": [
+      47.14338
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 2.477114,
+     "versus_physics": {
+      "difference": -1.920442,
+      "ci": [
+       -7.751054,
+       4.037649
+      ],
+      "upper_one_sided_95": 3.353939,
+      "p_value": 0.536732,
+      "standard_error": 3.063765,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.04179,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 2.808762
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 30.919392,
+     "mse": 1493.961534,
+     "rmse": 38.651523,
+     "nrmse_pct": 5.47472,
+     "bias": -1.319885,
+     "median_ae": 27.967007,
+     "nmae_pct": 4.379517,
+     "explained_variance": 0.973228,
+     "r2": 0.973167,
+     "mae_seed_sd": 0.186977,
+     "single_seed_mae": 30.948514,
+     "seed_maes": [
+      30.948514,
+      30.979781,
+      30.903888,
+      31.13965,
+      30.625125
+     ],
+     "ensemble": {
+      "mae": 30.590388,
+      "rmse": 38.30252,
+      "bias": -1.319885,
+      "r2": 0.97365
+     },
+     "outside_limits_before_clipping_pct": 3.679553
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 38.501742,
+     "mse": 2301.24895,
+     "rmse": 47.96972,
+     "nrmse_pct": 6.794578,
+     "bias": 2.212645,
+     "median_ae": 35.209802,
+     "nmae_pct": 5.453505,
+     "explained_variance": 0.957297,
+     "r2": 0.957128,
+     "mae_seed_sd": 0.629095,
+     "single_seed_mae": 38.68296,
+     "seed_maes": [
+      38.68296,
+      38.878327,
+      37.798801,
+      39.24652,
+      37.902104
+     ],
+     "ensemble": {
+      "mae": 38.208951,
+      "rmse": 47.596814,
+      "bias": 2.212645,
+      "r2": 0.957795
+     },
+     "outside_limits_before_clipping_pct": 4.068393,
+     "versus_physics": {
+      "difference": -6.36287,
+      "ci": [
+       -7.932157,
+       -5.051795
+      ],
+      "upper_one_sided_95": -5.260617,
+      "p_value": 0.0005,
+      "standard_error": 0.737778,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.527345,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 37.42535,
+     "mse": 2848.246807,
+     "rmse": 53.367541,
+     "nrmse_pct": 7.559142,
+     "bias": -4.09437,
+     "median_ae": 27.680654,
+     "nmae_pct": 5.301041,
+     "explained_variance": 0.946414,
+     "r2": 0.946042,
+     "mae_seed_sd": 0.541248,
+     "single_seed_mae": 37.524126,
+     "seed_maes": [
+      37.524126,
+      37.216481,
+      37.181084,
+      38.308207,
+      36.89685
+     ],
+     "ensemble": {
+      "mae": 37.074489,
+      "rmse": 53.082082,
+      "bias": -4.09437,
+      "r2": 0.94662
+     },
+     "outside_limits_before_clipping_pct": 2.918686,
+     "versus_physics": {
+      "difference": -4.067078,
+      "ci": [
+       -6.479306,
+       -1.497667
+      ],
+      "upper_one_sided_95": -1.842117,
+      "p_value": 0.001999,
+      "standard_error": 1.275869,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.301484,
+      "p_holm": 0.023988
+     }
+    },
+    "train_seconds": 1.873642
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 43.540118,
+     "mse": 4032.536073,
+     "rmse": 63.502055,
+     "nrmse_pct": 8.994625,
+     "bias": 3.004821,
+     "median_ae": 32.525613,
+     "nmae_pct": 6.167156,
+     "explained_variance": 0.927825,
+     "r2": 0.927573,
+     "mae_seed_sd": 0.399847,
+     "single_seed_mae": 43.711463,
+     "seed_maes": [
+      43.711463,
+      43.568758,
+      43.201578,
+      44.101901,
+      43.116889
+     ],
+     "ensemble": {
+      "mae": 43.101025,
+      "rmse": 63.108045,
+      "bias": 3.004821,
+      "r2": 0.928469
+     },
+     "outside_limits_before_clipping_pct": 3.241733
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 54.595685,
+     "mse": 5788.24962,
+     "rmse": 76.077475,
+     "nrmse_pct": 10.775846,
+     "bias": 3.709768,
+     "median_ae": 44.170846,
+     "nmae_pct": 7.7331,
+     "explained_variance": 0.892571,
+     "r2": 0.892166,
+     "mae_seed_sd": 1.06358,
+     "single_seed_mae": 54.290539,
+     "seed_maes": [
+      54.290539,
+      53.698699,
+      54.216422,
+      56.442996,
+      54.32977
+     ],
+     "ensemble": {
+      "mae": 54.288414,
+      "rmse": 75.681476,
+      "bias": 3.709768,
+      "r2": 0.893294
+     },
+     "outside_limits_before_clipping_pct": 2.197636,
+     "versus_physics": {
+      "difference": -6.435523,
+      "ci": [
+       -10.499443,
+       -2.383839
+      ],
+      "upper_one_sided_95": -3.273369,
+      "p_value": 0.002999,
+      "standard_error": 2.019925,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.240129,
+      "p_holm": 0.047976
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 55.884448,
+     "mse": 5981.157105,
+     "rmse": 77.335929,
+     "nrmse_pct": 10.954098,
+     "bias": -7.827403,
+     "median_ae": 42.52847,
+     "nmae_pct": 7.915644,
+     "explained_variance": 0.887958,
+     "r2": 0.886691,
+     "mae_seed_sd": 1.115469,
+     "single_seed_mae": 56.391029,
+     "seed_maes": [
+      56.391029,
+      54.917094,
+      54.479397,
+      57.004269,
+      56.63045
+     ],
+     "ensemble": {
+      "mae": 55.574881,
+      "rmse": 76.990905,
+      "bias": -7.827403,
+      "r2": 0.887705
+     },
+     "outside_limits_before_clipping_pct": 1.357027,
+     "versus_physics": {
+      "difference": -0.308511,
+      "ci": [
+       -5.791579,
+       5.048676
+      ],
+      "upper_one_sided_95": 4.197867,
+      "p_value": 0.906047,
+      "standard_error": 2.744649,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.02951,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 2.809138
+   },
+   {
+    "model": "mlp",
+    "name": "Neural network",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 37.963668,
+     "mse": 2883.031114,
+     "rmse": 53.690056,
+     "nrmse_pct": 7.604824,
+     "bias": -2.480877,
+     "median_ae": 30.011444,
+     "nmae_pct": 5.37729,
+     "explained_variance": 0.948407,
+     "r2": 0.948219,
+     "mae_seed_sd": 0.633906,
+     "single_seed_mae": 37.547156,
+     "seed_maes": [
+      37.547156,
+      38.2437,
+      37.282881,
+      38.900512,
+      37.844089
+     ],
+     "ensemble": {
+      "mae": 37.502441,
+      "rmse": 53.178402,
+      "bias": -2.480877,
+      "r2": 0.949208
+     },
+     "outside_limits_before_clipping_pct": 4.573824
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.038438,
+     "mse": 3463.777534,
+     "rmse": 58.853646,
+     "nrmse_pct": 8.33621,
+     "bias": 1.922098,
+     "median_ae": 38.977802,
+     "nmae_pct": 6.379382,
+     "explained_variance": 0.935701,
+     "r2": 0.935471,
+     "mae_seed_sd": 0.583359,
+     "single_seed_mae": 44.989761,
+     "seed_maes": [
+      44.989761,
+      44.851081,
+      44.196907,
+      45.709534,
+      45.444906
+     ],
+     "ensemble": {
+      "mae": 44.598006,
+      "rmse": 58.304166,
+      "bias": 1.922098,
+      "r2": 0.93667
+     },
+     "outside_limits_before_clipping_pct": 3.882323,
+     "versus_physics": {
+      "difference": -10.1186,
+      "ci": [
+       -14.25123,
+       -6.019741
+      ],
+      "upper_one_sided_95": -6.848394,
+      "p_value": 0.0005,
+      "standard_error": 2.011762,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.400067,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 43.622535,
+     "mse": 3838.977685,
+     "rmse": 61.958828,
+     "nrmse_pct": 8.776038,
+     "bias": -2.110785,
+     "median_ae": 31.955061,
+     "nmae_pct": 6.178829,
+     "explained_variance": 0.927529,
+     "r2": 0.927273,
+     "mae_seed_sd": 1.235759,
+     "single_seed_mae": 42.994699,
+     "seed_maes": [
+      42.994699,
+      42.468103,
+      42.729124,
+      45.0034,
+      44.917347
+     ],
+     "ensemble": {
+      "mae": 43.100503,
+      "rmse": 61.464587,
+      "bias": -2.110785,
+      "r2": 0.92843
+     },
+     "outside_limits_before_clipping_pct": 3.866451,
+     "versus_physics": {
+      "difference": -5.441288,
+      "ci": [
+       -10.586481,
+       -0.447208
+      ],
+      "upper_one_sided_95": -1.235687,
+      "p_value": 0.035482,
+      "standard_error": 2.568986,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.225663,
+      "p_holm": 0.567716
+     }
+    },
+    "train_seconds": 1.62244
+   },
+   {
+    "model": "elastic",
+    "name": "Elastic net",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 38.576465,
+     "mse": 2244.514523,
+     "rmse": 47.376308,
+     "nrmse_pct": 6.710525,
+     "bias": -4.186539,
+     "median_ae": 34.43378,
+     "nmae_pct": 5.464089,
+     "explained_variance": 0.960002,
+     "r2": 0.959687,
+     "mae_seed_sd": null,
+     "single_seed_mae": 38.576465,
+     "seed_maes": [
+      38.576465
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.542618
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 46.573908,
+     "mse": 3195.946686,
+     "rmse": 56.532705,
+     "nrmse_pct": 8.007465,
+     "bias": 1.830471,
+     "median_ae": 42.484745,
+     "nmae_pct": 6.596871,
+     "explained_variance": 0.940523,
+     "r2": 0.94046,
+     "mae_seed_sd": null,
+     "single_seed_mae": 46.573908,
+     "seed_maes": [
+      46.573908
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.330651,
+     "versus_physics": {
+      "difference": 1.709296,
+      "ci": [
+       -0.442353,
+       3.68608
+      ],
+      "upper_one_sided_95": 3.327065,
+      "p_value": 0.107946,
+      "standard_error": 1.052804,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.199902,
+      "p_holm": 0.323838
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 43.677557,
+     "mse": 3482.419078,
+     "rmse": 59.012025,
+     "nrmse_pct": 8.358644,
+     "bias": -7.455814,
+     "median_ae": 32.23547,
+     "nmae_pct": 6.186623,
+     "explained_variance": 0.935081,
+     "r2": 0.934028,
+     "mae_seed_sd": null,
+     "single_seed_mae": 43.677557,
+     "seed_maes": [
+      43.677557
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.654281,
+     "versus_physics": {
+      "difference": 2.185129,
+      "ci": [
+       -1.129515,
+       5.801327
+      ],
+      "upper_one_sided_95": 5.159994,
+      "p_value": 0.209895,
+      "standard_error": 1.731112,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.197377,
+      "p_holm": 0.83958
+     }
+    },
+    "train_seconds": 0.012267
+   },
+   {
+    "model": "elastic",
+    "name": "Elastic net",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 60.714757,
+     "mse": 6312.261797,
+     "rmse": 79.449744,
+     "nrmse_pct": 11.253505,
+     "bias": 9.385344,
+     "median_ae": 50.197651,
+     "nmae_pct": 8.599824,
+     "explained_variance": 0.888209,
+     "r2": 0.886627,
+     "mae_seed_sd": null,
+     "single_seed_mae": 60.714757,
+     "seed_maes": [
+      60.714757
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.800186
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 70.320452,
+     "mse": 8226.935432,
+     "rmse": 90.702455,
+     "nrmse_pct": 12.847373,
+     "bias": 0.770138,
+     "median_ae": 60.687427,
+     "nmae_pct": 9.960404,
+     "explained_variance": 0.846745,
+     "r2": 0.846734,
+     "mae_seed_sd": null,
+     "single_seed_mae": 70.320452,
+     "seed_maes": [
+      70.320452
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.91476,
+     "versus_physics": {
+      "difference": 9.289244,
+      "ci": [
+       2.715379,
+       15.354895
+      ],
+      "upper_one_sided_95": 14.498051,
+      "p_value": 0.005497,
+      "standard_error": 3.281559,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.382,
+      "p_holm": 0.065967
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 66.698865,
+     "mse": 8024.350772,
+     "rmse": 89.578741,
+     "nrmse_pct": 12.688207,
+     "bias": -8.906164,
+     "median_ae": 50.739178,
+     "nmae_pct": 9.447431,
+     "explained_variance": 0.849486,
+     "r2": 0.847983,
+     "mae_seed_sd": null,
+     "single_seed_mae": 66.698865,
+     "seed_maes": [
+      66.698865
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.727518,
+     "versus_physics": {
+      "difference": 10.505907,
+      "ci": [
+       4.79718,
+       15.617691
+      ],
+      "upper_one_sided_95": 14.755031,
+      "p_value": 0.0005,
+      "standard_error": 2.742215,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.474342,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 0.006247
+   },
+   {
+    "model": "elastic",
+    "name": "Elastic net",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 50.635816,
+     "mse": 4350.541064,
+     "rmse": 65.958631,
+     "nrmse_pct": 9.342582,
+     "bias": 2.893583,
+     "median_ae": 41.692793,
+     "nmae_pct": 7.172212,
+     "explained_variance": 0.922011,
+     "r2": 0.921861,
+     "mae_seed_sd": null,
+     "single_seed_mae": 50.635816,
+     "seed_maes": [
+      50.635816
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.986493
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 60.437102,
+     "mse": 5671.618872,
+     "rmse": 75.310151,
+     "nrmse_pct": 10.66716,
+     "bias": 0.546419,
+     "median_ae": 54.703069,
+     "nmae_pct": 8.560496,
+     "explained_variance": 0.894344,
+     "r2": 0.894339,
+     "mae_seed_sd": null,
+     "single_seed_mae": 60.437102,
+     "seed_maes": [
+      60.437102
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 7.115917,
+     "versus_physics": {
+      "difference": 5.280063,
+      "ci": [
+       -0.622915,
+       11.018783
+      ],
+      "upper_one_sided_95": 10.173066,
+      "p_value": 0.078961,
+      "standard_error": 3.029139,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.247241,
+      "p_holm": 0.236882
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 54.267024,
+     "mse": 5592.921322,
+     "rmse": 74.785836,
+     "nrmse_pct": 10.592895,
+     "bias": -0.516284,
+     "median_ae": 38.117165,
+     "nmae_pct": 7.686547,
+     "explained_variance": 0.89405,
+     "r2": 0.894045,
+     "mae_seed_sd": null,
+     "single_seed_mae": 54.267024,
+     "seed_maes": [
+      54.267024
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 8.10447,
+     "versus_physics": {
+      "difference": 5.203201,
+      "ci": [
+       -0.675167,
+       10.850508
+      ],
+      "upper_one_sided_95": 9.886355,
+      "p_value": 0.08096,
+      "standard_error": 2.894493,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.269557,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.006333
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 31.158167,
+     "mse": 1623.796339,
+     "rmse": 40.296341,
+     "nrmse_pct": 5.707697,
+     "bias": -6.401764,
+     "median_ae": 25.402534,
+     "nmae_pct": 4.413338,
+     "explained_variance": 0.971572,
+     "r2": 0.970835,
+     "mae_seed_sd": 0.04364,
+     "single_seed_mae": 31.123511,
+     "seed_maes": [
+      31.123511,
+      31.156186,
+      31.208358,
+      31.194989,
+      31.107791
+     ],
+     "ensemble": {
+      "mae": 31.146655,
+      "rmse": 40.2732,
+      "bias": -6.401764,
+      "r2": 0.970869
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 37.156533,
+     "mse": 2301.671825,
+     "rmse": 47.975722,
+     "nrmse_pct": 6.795428,
+     "bias": 1.30745,
+     "median_ae": 32.951483,
+     "nmae_pct": 5.262965,
+     "explained_variance": 0.957152,
+     "r2": 0.95712,
+     "mae_seed_sd": 0.042452,
+     "single_seed_mae": 37.14005,
+     "seed_maes": [
+      37.14005,
+      37.115673,
+      37.20722,
+      37.19644,
+      37.123284
+     ],
+     "ensemble": {
+      "mae": 37.14218,
+      "rmse": 47.955753,
+      "bias": 1.30745,
+      "r2": 0.957156
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -7.708079,
+      "ci": [
+       -10.041421,
+       -5.654566
+      ],
+      "upper_one_sided_95": -5.934277,
+      "p_value": 0.0005,
+      "standard_error": 1.138681,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.479461,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 35.592197,
+     "mse": 2672.526442,
+     "rmse": 51.696458,
+     "nrmse_pct": 7.322445,
+     "bias": -5.242183,
+     "median_ae": 24.340642,
+     "nmae_pct": 5.041388,
+     "explained_variance": 0.949891,
+     "r2": 0.949371,
+     "mae_seed_sd": 0.040137,
+     "single_seed_mae": 35.530747,
+     "seed_maes": [
+      35.530747,
+      35.605534,
+      35.631784,
+      35.575408,
+      35.617512
+     ],
+     "ensemble": {
+      "mae": 35.574106,
+      "rmse": 51.677897,
+      "bias": -5.242183,
+      "r2": 0.949407
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -5.900231,
+      "ci": [
+       -8.737889,
+       -2.806485
+      ],
+      "upper_one_sided_95": -3.270247,
+      "p_value": 0.0005,
+      "standard_error": 1.526509,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.390597,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 0.544983
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 46.740171,
+     "mse": 4457.380495,
+     "rmse": 66.76359,
+     "nrmse_pct": 9.456599,
+     "bias": -5.562126,
+     "median_ae": 35.95222,
+     "nmae_pct": 6.620421,
+     "explained_variance": 0.920498,
+     "r2": 0.919942,
+     "mae_seed_sd": 0.03782,
+     "single_seed_mae": 46.78839,
+     "seed_maes": [
+      46.78839,
+      46.742225,
+      46.705648,
+      46.700077,
+      46.764518
+     ],
+     "ensemble": {
+      "mae": 46.72051,
+      "rmse": 66.728528,
+      "bias": -5.562126,
+      "r2": 0.920026
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 55.031109,
+     "mse": 5866.871686,
+     "rmse": 76.595469,
+     "nrmse_pct": 10.849217,
+     "bias": -0.436645,
+     "median_ae": 45.231183,
+     "nmae_pct": 7.794775,
+     "explained_variance": 0.890705,
+     "r2": 0.890701,
+     "mae_seed_sd": 0.056598,
+     "single_seed_mae": 54.998118,
+     "seed_maes": [
+      54.998118,
+      54.98175,
+      54.991605,
+      55.104367,
+      55.079705
+     ],
+     "ensemble": {
+      "mae": 55.013383,
+      "rmse": 76.564267,
+      "bias": -0.436645,
+      "r2": 0.890791
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -6.000099,
+      "ci": [
+       -10.511531,
+       -1.742686
+      ],
+      "upper_one_sided_95": -2.532569,
+      "p_value": 0.008996,
+      "standard_error": 2.195596,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.196507,
+      "p_holm": 0.071464
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 55.460392,
+     "mse": 5763.399086,
+     "rmse": 75.917043,
+     "nrmse_pct": 10.753122,
+     "bias": -9.556265,
+     "median_ae": 44.22639,
+     "nmae_pct": 7.85558,
+     "explained_variance": 0.892546,
+     "r2": 0.890816,
+     "mae_seed_sd": 0.020848,
+     "single_seed_mae": 55.48913,
+     "seed_maes": [
+      55.48913,
+      55.468635,
+      55.43519,
+      55.44613,
+      55.462878
+     ],
+     "ensemble": {
+      "mae": 55.445315,
+      "rmse": 75.882907,
+      "bias": -9.556265,
+      "r2": 0.890914
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -0.732566,
+      "ci": [
+       -6.515274,
+       4.88667
+      ],
+      "upper_one_sided_95": 4.186888,
+      "p_value": 0.808596,
+      "standard_error": 2.945218,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.012366,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.614024
+   },
+   {
+    "model": "extra_trees",
+    "name": "Extra trees",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.868599,
+     "mse": 3145.34872,
+     "rmse": 56.083395,
+     "nrmse_pct": 7.943824,
+     "bias": -9.463446,
+     "median_ae": 31.864401,
+     "nmae_pct": 5.64711,
+     "explained_variance": 0.945116,
+     "r2": 0.943507,
+     "mae_seed_sd": 0.052516,
+     "single_seed_mae": 39.895727,
+     "seed_maes": [
+      39.895727,
+      39.817027,
+      39.946211,
+      39.832039,
+      39.851991
+     ],
+     "ensemble": {
+      "mae": 39.842506,
+      "rmse": 56.054621,
+      "bias": -9.463446,
+      "r2": 0.943565
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.655228,
+     "mse": 3648.226687,
+     "rmse": 60.400543,
+     "nrmse_pct": 8.555318,
+     "bias": -0.143102,
+     "median_ae": 39.368508,
+     "nmae_pct": 6.466746,
+     "explained_variance": 0.932035,
+     "r2": 0.932034,
+     "mae_seed_sd": 0.021973,
+     "single_seed_mae": 45.659777,
+     "seed_maes": [
+      45.659777,
+      45.63282,
+      45.631867,
+      45.678398,
+      45.673279
+     ],
+     "ensemble": {
+      "mae": 45.6361,
+      "rmse": 60.372352,
+      "bias": -0.143102,
+      "r2": 0.932098
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -9.50181,
+      "ci": [
+       -13.864401,
+       -5.551512
+      ],
+      "upper_one_sided_95": -6.19448,
+      "p_value": 0.0005,
+      "standard_error": 2.105325,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.339055,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 44.766314,
+     "mse": 3970.080585,
+     "rmse": 63.008544,
+     "nrmse_pct": 8.924723,
+     "bias": -5.539442,
+     "median_ae": 33.767998,
+     "nmae_pct": 6.340838,
+     "explained_variance": 0.925371,
+     "r2": 0.924789,
+     "mae_seed_sd": 0.056324,
+     "single_seed_mae": 44.852698,
+     "seed_maes": [
+      44.852698,
+      44.716191,
+      44.718982,
+      44.75747,
+      44.786229
+     ],
+     "ensemble": {
+      "mae": 44.744257,
+      "rmse": 62.981867,
+      "bias": -5.539442,
+      "r2": 0.924853
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -4.297509,
+      "ci": [
+       -10.301335,
+       1.219692
+      ],
+      "upper_one_sided_95": 0.41406,
+      "p_value": 0.134433,
+      "standard_error": 2.933156,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.131773,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.714266
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 32.045782,
+     "mse": 1791.308153,
+     "rmse": 42.323849,
+     "nrmse_pct": 5.994879,
+     "bias": -6.278018,
+     "median_ae": 24.097903,
+     "nmae_pct": 4.539063,
+     "explained_variance": 0.968535,
+     "r2": 0.967827,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 32.045782,
+     "seed_maes": [
+      32.045782,
+      32.045782,
+      32.045782,
+      32.045782,
+      32.045782
+     ],
+     "ensemble": {
+      "mae": 32.045782,
+      "rmse": 42.323849,
+      "bias": -6.278018,
+      "r2": 0.967827
+     },
+     "outside_limits_before_clipping_pct": 0.838379
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 38.394676,
+     "mse": 2535.171796,
+     "rmse": 50.35049,
+     "nrmse_pct": 7.131797,
+     "bias": 1.712378,
+     "median_ae": 31.432793,
+     "nmae_pct": 5.438339,
+     "explained_variance": 0.952825,
+     "r2": 0.95277,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 38.394676,
+     "seed_maes": [
+      38.394676,
+      38.394676,
+      38.394676,
+      38.394676,
+      38.394676
+     ],
+     "ensemble": {
+      "mae": 38.394676,
+      "rmse": 50.35049,
+      "bias": 1.712378,
+      "r2": 0.95277
+     },
+     "outside_limits_before_clipping_pct": 0.93035,
+     "versus_physics": {
+      "difference": -6.469936,
+      "ci": [
+       -9.324989,
+       -3.994468
+      ],
+      "upper_one_sided_95": -4.377785,
+      "p_value": 0.0005,
+      "standard_error": 1.365085,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.335415,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 37.26333,
+     "mse": 2851.503111,
+     "rmse": 53.399467,
+     "nrmse_pct": 7.563664,
+     "bias": -5.506966,
+     "median_ae": 26.524931,
+     "nmae_pct": 5.278092,
+     "explained_variance": 0.946554,
+     "r2": 0.94598,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 37.26333,
+     "seed_maes": [
+      37.26333,
+      37.26333,
+      37.26333,
+      37.26333,
+      37.26333
+     ],
+     "ensemble": {
+      "mae": 37.26333,
+      "rmse": 53.399467,
+      "bias": -5.506966,
+      "r2": 0.94598
+     },
+     "outside_limits_before_clipping_pct": 0.861605,
+     "versus_physics": {
+      "difference": -4.229097,
+      "ci": [
+       -7.281737,
+       -0.786579
+      ],
+      "upper_one_sided_95": -1.236788,
+      "p_value": 0.012494,
+      "standard_error": 1.684918,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.219036,
+      "p_holm": 0.112444
+     }
+    },
+    "train_seconds": 0.545082
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 49.562017,
+     "mse": 4959.710397,
+     "rmse": 70.425211,
+     "nrmse_pct": 9.975242,
+     "bias": -4.592044,
+     "median_ae": 35.283744,
+     "nmae_pct": 7.020116,
+     "explained_variance": 0.911299,
+     "r2": 0.91092,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 49.562017,
+     "seed_maes": [
+      49.562017,
+      49.562017,
+      49.562017,
+      49.562017,
+      49.562017
+     ],
+     "ensemble": {
+      "mae": 49.562017,
+      "rmse": 70.425211,
+      "bias": -4.592044,
+      "r2": 0.91092
+     },
+     "outside_limits_before_clipping_pct": 0.931532
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 56.733602,
+     "mse": 6289.752778,
+     "rmse": 79.307962,
+     "nrmse_pct": 11.233422,
+     "bias": -0.178328,
+     "median_ae": 43.819967,
+     "nmae_pct": 8.035921,
+     "explained_variance": 0.882824,
+     "r2": 0.882823,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 56.733602,
+     "seed_maes": [
+      56.733602,
+      56.733602,
+      56.733602,
+      56.733602,
+      56.733602
+     ],
+     "ensemble": {
+      "mae": 56.733602,
+      "rmse": 79.307962,
+      "bias": -0.178328,
+      "r2": 0.882823
+     },
+     "outside_limits_before_clipping_pct": 0.729193,
+     "versus_physics": {
+      "difference": -4.297605,
+      "ci": [
+       -8.879413,
+       0.118797
+      ],
+      "upper_one_sided_95": -0.513924,
+      "p_value": 0.06047,
+      "standard_error": 2.311405,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.123869,
+      "p_holm": 0.12094
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 58.472632,
+     "mse": 6575.791302,
+     "rmse": 81.091253,
+     "nrmse_pct": 11.486013,
+     "bias": -12.949128,
+     "median_ae": 43.609512,
+     "nmae_pct": 8.282243,
+     "explained_variance": 0.878602,
+     "r2": 0.875426,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 58.472632,
+     "seed_maes": [
+      58.472632,
+      58.472632,
+      58.472632,
+      58.472632,
+      58.472632
+     ],
+     "ensemble": {
+      "mae": 58.472632,
+      "rmse": 81.091253,
+      "bias": -12.949128,
+      "r2": 0.875426
+     },
+     "outside_limits_before_clipping_pct": 0.807754,
+     "versus_physics": {
+      "difference": 2.279674,
+      "ci": [
+       -4.307386,
+       8.98635
+      ],
+      "upper_one_sided_95": 8.131041,
+      "p_value": 0.514743,
+      "standard_error": 3.432058,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.119851,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.572237
+   },
+   {
+    "model": "hist_gb",
+    "name": "Histogram gradient boosting",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 41.615817,
+     "mse": 3322.184192,
+     "rmse": 57.638392,
+     "nrmse_pct": 8.164078,
+     "bias": -7.784358,
+     "median_ae": 32.004476,
+     "nmae_pct": 5.894592,
+     "explained_variance": 0.941419,
+     "r2": 0.940331,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 41.615817,
+     "seed_maes": [
+      41.615817,
+      41.615817,
+      41.615817,
+      41.615817,
+      41.615817
+     ],
+     "ensemble": {
+      "mae": 41.615817,
+      "rmse": 57.638392,
+      "bias": -7.784358,
+      "r2": 0.940331
+     },
+     "outside_limits_before_clipping_pct": 0.838379
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 47.196333,
+     "mse": 4068.745655,
+     "rmse": 63.78672,
+     "nrmse_pct": 9.034946,
+     "bias": 1.228694,
+     "median_ae": 37.841951,
+     "nmae_pct": 6.685033,
+     "explained_variance": 0.924228,
+     "r2": 0.9242,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 47.196333,
+     "seed_maes": [
+      47.196333,
+      47.196333,
+      47.196333,
+      47.196333,
+      47.196333
+     ],
+     "ensemble": {
+      "mae": 47.196333,
+      "rmse": 63.78672,
+      "bias": 1.228694,
+      "r2": 0.9242
+     },
+     "outside_limits_before_clipping_pct": 0.553181,
+     "versus_physics": {
+      "difference": -7.960706,
+      "ci": [
+       -12.481736,
+       -3.794927
+      ],
+      "upper_one_sided_95": -4.516775,
+      "p_value": 0.001,
+      "standard_error": 2.177384,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.268993,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 47.423717,
+     "mse": 4371.567738,
+     "rmse": 66.117832,
+     "nrmse_pct": 9.365132,
+     "bias": -5.652294,
+     "median_ae": 34.898276,
+     "nmae_pct": 6.71724,
+     "explained_variance": 0.917788,
+     "r2": 0.917183,
+     "mae_seed_sd": 0.0,
+     "single_seed_mae": 47.423717,
+     "seed_maes": [
+      47.423717,
+      47.423717,
+      47.423717,
+      47.423717,
+      47.423717
+     ],
+     "ensemble": {
+      "mae": 47.423717,
+      "rmse": 66.117832,
+      "bias": -5.652294,
+      "r2": 0.917183
+     },
+     "outside_limits_before_clipping_pct": 0.753904,
+     "versus_physics": {
+      "difference": -1.640106,
+      "ci": [
+       -7.721774,
+       4.334523
+      ],
+      "upper_one_sided_95": 3.404061,
+      "p_value": 0.597701,
+      "standard_error": 3.053604,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.025236,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.601031
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 32.331055,
+     "mse": 1822.851809,
+     "rmse": 42.694228,
+     "nrmse_pct": 6.047341,
+     "bias": -6.42586,
+     "median_ae": 24.861914,
+     "nmae_pct": 4.57947,
+     "explained_variance": 0.968002,
+     "r2": 0.96726,
+     "mae_seed_sd": 0.188599,
+     "single_seed_mae": 32.522285,
+     "seed_maes": [
+      32.522285,
+      32.036627,
+      32.268311,
+      32.439676,
+      32.388379
+     ],
+     "ensemble": {
+      "mae": 32.215084,
+      "rmse": 42.552666,
+      "bias": -6.42586,
+      "r2": 0.967478
+     },
+     "outside_limits_before_clipping_pct": 0.978109
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 38.402729,
+     "mse": 2530.35244,
+     "rmse": 50.30232,
+     "nrmse_pct": 7.124975,
+     "bias": 1.549165,
+     "median_ae": 31.727597,
+     "nmae_pct": 5.43948,
+     "explained_variance": 0.952905,
+     "r2": 0.95286,
+     "mae_seed_sd": 0.172656,
+     "single_seed_mae": 38.616811,
+     "seed_maes": [
+      38.616811,
+      38.213267,
+      38.258693,
+      38.531853,
+      38.393023
+     ],
+     "ensemble": {
+      "mae": 38.315864,
+      "rmse": 50.184344,
+      "bias": 1.549165,
+      "r2": 0.953081
+     },
+     "outside_limits_before_clipping_pct": 1.02087,
+     "versus_physics": {
+      "difference": -6.461883,
+      "ci": [
+       -9.29239,
+       -3.986025
+      ],
+      "upper_one_sided_95": -4.393998,
+      "p_value": 0.0005,
+      "standard_error": 1.370427,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.331133,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 38.229008,
+     "mse": 2985.940502,
+     "rmse": 54.642116,
+     "nrmse_pct": 7.739677,
+     "bias": -5.84669,
+     "median_ae": 27.07448,
+     "nmae_pct": 5.414874,
+     "explained_variance": 0.944081,
+     "r2": 0.943433,
+     "mae_seed_sd": 0.290872,
+     "single_seed_mae": 38.585794,
+     "seed_maes": [
+      38.585794,
+      37.900512,
+      38.08919,
+      38.481559,
+      38.087984
+     ],
+     "ensemble": {
+      "mae": 38.13273,
+      "rmse": 54.536953,
+      "bias": -5.84669,
+      "r2": 0.943654
+     },
+     "outside_limits_before_clipping_pct": 0.737749,
+     "versus_physics": {
+      "difference": -3.26342,
+      "ci": [
+       -6.478661,
+       0.438109
+      ],
+      "upper_one_sided_95": -0.040976,
+      "p_value": 0.071464,
+      "standard_error": 1.815889,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.15036,
+      "p_holm": 0.416792
+     }
+    },
+    "train_seconds": 0.273124
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 49.474172,
+     "mse": 5000.050013,
+     "rmse": 70.710711,
+     "nrmse_pct": 10.015681,
+     "bias": -4.25489,
+     "median_ae": 35.035753,
+     "nmae_pct": 7.007673,
+     "explained_variance": 0.910521,
+     "r2": 0.910195,
+     "mae_seed_sd": 0.213382,
+     "single_seed_mae": 49.756476,
+     "seed_maes": [
+      49.756476,
+      49.620272,
+      49.263808,
+      49.284334,
+      49.445971
+     ],
+     "ensemble": {
+      "mae": 49.290902,
+      "rmse": 70.487353,
+      "bias": -4.25489,
+      "r2": 0.910763
+     },
+     "outside_limits_before_clipping_pct": 0.884956
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 56.16515,
+     "mse": 6178.080242,
+     "rmse": 78.600636,
+     "nrmse_pct": 11.133235,
+     "bias": 0.126865,
+     "median_ae": 43.447459,
+     "nmae_pct": 7.955404,
+     "explained_variance": 0.884905,
+     "r2": 0.884904,
+     "mae_seed_sd": 0.132111,
+     "single_seed_mae": 56.193303,
+     "seed_maes": [
+      56.193303,
+      56.112838,
+      55.992017,
+      56.355575,
+      56.172017
+     ],
+     "ensemble": {
+      "mae": 56.039485,
+      "rmse": 78.421315,
+      "bias": 0.126865,
+      "r2": 0.885429
+     },
+     "outside_limits_before_clipping_pct": 0.673875,
+     "versus_physics": {
+      "difference": -4.866058,
+      "ci": [
+       -9.404437,
+       -0.456685
+      ],
+      "upper_one_sided_95": -1.158374,
+      "p_value": 0.034483,
+      "standard_error": 2.292062,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.146683,
+      "p_holm": 0.110945
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 58.507256,
+     "mse": 6601.19655,
+     "rmse": 81.247458,
+     "nrmse_pct": 11.508139,
+     "bias": -13.337272,
+     "median_ae": 43.563837,
+     "nmae_pct": 8.287147,
+     "explained_variance": 0.878315,
+     "r2": 0.874944,
+     "mae_seed_sd": 0.115964,
+     "single_seed_mae": 58.570861,
+     "seed_maes": [
+      58.570861,
+      58.358688,
+      58.639122,
+      58.416041,
+      58.551566
+     ],
+     "ensemble": {
+      "mae": 58.385986,
+      "rmse": 81.064297,
+      "bias": -13.337272,
+      "r2": 0.875508
+     },
+     "outside_limits_before_clipping_pct": 0.883145,
+     "versus_physics": {
+      "difference": 2.314297,
+      "ci": [
+       -4.318573,
+       9.073591
+      ],
+      "upper_one_sided_95": 8.193977,
+      "p_value": 0.511244,
+      "standard_error": 3.467467,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.120054,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.279638
+   },
+   {
+    "model": "lightgbm",
+    "name": "LightGBM",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 40.998084,
+     "mse": 3262.069477,
+     "rmse": 57.114229,
+     "nrmse_pct": 8.089834,
+     "bias": -7.64304,
+     "median_ae": 31.328223,
+     "nmae_pct": 5.807094,
+     "explained_variance": 0.94246,
+     "r2": 0.941411,
+     "mae_seed_sd": 0.217233,
+     "single_seed_mae": 40.615903,
+     "seed_maes": [
+      40.615903,
+      41.15515,
+      41.047487,
+      41.094644,
+      41.077234
+     ],
+     "ensemble": {
+      "mae": 40.885636,
+      "rmse": 56.957965,
+      "bias": -7.64304,
+      "r2": 0.941732
+     },
+     "outside_limits_before_clipping_pct": 0.633442
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 46.723675,
+     "mse": 3968.636968,
+     "rmse": 62.996853,
+     "nrmse_pct": 8.923067,
+     "bias": 1.138989,
+     "median_ae": 37.788697,
+     "nmae_pct": 6.618084,
+     "explained_variance": 0.926089,
+     "r2": 0.926065,
+     "mae_seed_sd": 0.184753,
+     "single_seed_mae": 46.99996,
+     "seed_maes": [
+      46.99996,
+      46.743658,
+      46.63536,
+      46.742945,
+      46.496452
+     ],
+     "ensemble": {
+      "mae": 46.629204,
+      "rmse": 62.842002,
+      "bias": 1.138989,
+      "r2": 0.926429
+     },
+     "outside_limits_before_clipping_pct": 0.538094,
+     "versus_physics": {
+      "difference": -8.433363,
+      "ci": [
+       -12.88762,
+       -4.319849
+      ],
+      "upper_one_sided_95": -5.069381,
+      "p_value": 0.0005,
+      "standard_error": 2.140689,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.29162,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 47.328542,
+     "mse": 4365.126684,
+     "rmse": 66.068993,
+     "nrmse_pct": 9.358214,
+     "bias": -6.040684,
+     "median_ae": 34.361203,
+     "nmae_pct": 6.703759,
+     "explained_variance": 0.917997,
+     "r2": 0.917305,
+     "mae_seed_sd": 0.070352,
+     "single_seed_mae": 47.289649,
+     "seed_maes": [
+      47.289649,
+      47.391091,
+      47.266032,
+      47.417647,
+      47.278291
+     ],
+     "ensemble": {
+      "mae": 47.22625,
+      "rmse": 65.918656,
+      "bias": -6.040684,
+      "r2": 0.917681
+     },
+     "outside_limits_before_clipping_pct": 0.753904,
+     "versus_physics": {
+      "difference": -1.73528,
+      "ci": [
+       -7.890349,
+       4.391028
+      ],
+      "upper_one_sided_95": 3.4225,
+      "p_value": 0.582209,
+      "standard_error": 3.111858,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.026161,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.314101
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "family": "Direct",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 31.693361,
+     "mse": 1692.747258,
+     "rmse": 41.142739,
+     "nrmse_pct": 5.827583,
+     "bias": -6.049871,
+     "median_ae": 25.575609,
+     "nmae_pct": 4.489145,
+     "explained_variance": 0.970255,
+     "r2": 0.969597,
+     "mae_seed_sd": 0.113867,
+     "single_seed_mae": 31.623599,
+     "seed_maes": [
+      31.623599,
+      31.589633,
+      31.67489,
+      31.695876,
+      31.882806
+     ],
+     "ensemble": {
+      "mae": 31.569083,
+      "rmse": 40.982912,
+      "bias": -6.049871,
+      "r2": 0.969833
+     },
+     "outside_limits_before_clipping_pct": 0.922217
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 38.491833,
+     "mse": 2516.555772,
+     "rmse": 50.164509,
+     "nrmse_pct": 7.105455,
+     "bias": 1.781609,
+     "median_ae": 33.048912,
+     "nmae_pct": 5.452101,
+     "explained_variance": 0.953176,
+     "r2": 0.953117,
+     "mae_seed_sd": 0.155123,
+     "single_seed_mae": 38.53725,
+     "seed_maes": [
+      38.53725,
+      38.549976,
+      38.246338,
+      38.663965,
+      38.461637
+     ],
+     "ensemble": {
+      "mae": 38.379682,
+      "rmse": 50.014361,
+      "bias": 1.781609,
+      "r2": 0.953399
+     },
+     "outside_limits_before_clipping_pct": 1.171737,
+     "versus_physics": {
+      "difference": -6.372779,
+      "ci": [
+       -9.081133,
+       -3.99088
+      ],
+      "upper_one_sided_95": -4.395245,
+      "p_value": 0.0005,
+      "standard_error": 1.303143,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.353232,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 37.481571,
+     "mse": 2798.673532,
+     "rmse": 52.90237,
+     "nrmse_pct": 7.493254,
+     "bias": -6.041174,
+     "median_ae": 28.014328,
+     "nmae_pct": 5.309004,
+     "explained_variance": 0.947672,
+     "r2": 0.946981,
+     "mae_seed_sd": 0.080202,
+     "single_seed_mae": 37.36803,
+     "seed_maes": [
+      37.36803,
+      37.427451,
+      37.533258,
+      37.52356,
+      37.555558
+     ],
+     "ensemble": {
+      "mae": 37.369609,
+      "rmse": 52.773599,
+      "bias": -6.041174,
+      "r2": 0.947239
+     },
+     "outside_limits_before_clipping_pct": 0.608508,
+     "versus_physics": {
+      "difference": -4.010856,
+      "ci": [
+       -7.092158,
+       -0.510191
+      ],
+      "upper_one_sided_95": -1.028405,
+      "p_value": 0.01999,
+      "standard_error": 1.700615,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.220454,
+      "p_holm": 0.15992
+     }
+    },
+    "train_seconds": 1.122609
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "family": "Direct",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 47.620564,
+     "mse": 4504.620368,
+     "rmse": 67.116303,
+     "nrmse_pct": 9.506558,
+     "bias": -3.004871,
+     "median_ae": 35.735636,
+     "nmae_pct": 6.745122,
+     "explained_variance": 0.919256,
+     "r2": 0.919094,
+     "mae_seed_sd": 0.184671,
+     "single_seed_mae": 47.651813,
+     "seed_maes": [
+      47.651813,
+      47.371921,
+      47.723737,
+      47.509678,
+      47.845671
+     ],
+     "ensemble": {
+      "mae": 47.369821,
+      "rmse": 66.85403,
+      "bias": -3.004871,
+      "r2": 0.919725
+     },
+     "outside_limits_before_clipping_pct": 0.745226
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 55.636318,
+     "mse": 5961.556866,
+     "rmse": 77.211019,
+     "nrmse_pct": 10.936405,
+     "bias": -0.909013,
+     "median_ae": 44.347165,
+     "nmae_pct": 7.880498,
+     "explained_variance": 0.888953,
+     "r2": 0.888937,
+     "mae_seed_sd": 0.063413,
+     "single_seed_mae": 55.666025,
+     "seed_maes": [
+      55.666025,
+      55.728361,
+      55.618742,
+      55.561922,
+      55.606542
+     ],
+     "ensemble": {
+      "mae": 55.471036,
+      "rmse": 76.990638,
+      "bias": -0.909013,
+      "r2": 0.889571
+     },
+     "outside_limits_before_clipping_pct": 0.849887,
+     "versus_physics": {
+      "difference": -5.39489,
+      "ci": [
+       -9.877224,
+       -0.883942
+      ],
+      "upper_one_sided_95": -1.590397,
+      "p_value": 0.022489,
+      "standard_error": 2.2684,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.17014,
+      "p_holm": 0.110945
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 58.375089,
+     "mse": 6416.007479,
+     "rmse": 80.099633,
+     "nrmse_pct": 11.345557,
+     "bias": -13.402953,
+     "median_ae": 44.267698,
+     "nmae_pct": 8.268426,
+     "explained_variance": 0.881856,
+     "r2": 0.878453,
+     "mae_seed_sd": 0.163592,
+     "single_seed_mae": 58.240939,
+     "seed_maes": [
+      58.240939,
+      58.393491,
+      58.328939,
+      58.647714,
+      58.26436
+     ],
+     "ensemble": {
+      "mae": 58.223285,
+      "rmse": 79.881192,
+      "bias": -13.402953,
+      "r2": 0.879116
+     },
+     "outside_limits_before_clipping_pct": 0.786214,
+     "versus_physics": {
+      "difference": 2.18213,
+      "ci": [
+       -4.490729,
+       8.771424
+      ],
+      "upper_one_sided_95": 7.950237,
+      "p_value": 0.536232,
+      "standard_error": 3.422084,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.115571,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 1.327224
+   },
+   {
+    "model": "catboost",
+    "name": "CatBoost",
+    "family": "Direct",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.919989,
+     "mse": 3107.049432,
+     "rmse": 55.740792,
+     "nrmse_pct": 7.895296,
+     "bias": -7.157118,
+     "median_ae": 31.862561,
+     "nmae_pct": 5.654389,
+     "explained_variance": 0.945115,
+     "r2": 0.944195,
+     "mae_seed_sd": 0.140908,
+     "single_seed_mae": 40.033394,
+     "seed_maes": [
+      40.033394,
+      39.706381,
+      39.858265,
+      40.045735,
+      39.956169
+     ],
+     "ensemble": {
+      "mae": 39.726385,
+      "rmse": 55.521478,
+      "bias": -7.157118,
+      "r2": 0.944634
+     },
+     "outside_limits_before_clipping_pct": 1.490452
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 46.127012,
+     "mse": 3803.230379,
+     "rmse": 61.670121,
+     "nrmse_pct": 8.735145,
+     "bias": 0.630903,
+     "median_ae": 38.960417,
+     "nmae_pct": 6.533571,
+     "explained_variance": 0.929154,
+     "r2": 0.929147,
+     "mae_seed_sd": 0.059063,
+     "single_seed_mae": 46.198912,
+     "seed_maes": [
+      46.198912,
+      46.035036,
+      46.127811,
+      46.144955,
+      46.128348
+     ],
+     "ensemble": {
+      "mae": 45.985649,
+      "rmse": 61.445402,
+      "bias": 0.630903,
+      "r2": 0.929663
+     },
+     "outside_limits_before_clipping_pct": 1.131506,
+     "versus_physics": {
+      "difference": -9.030026,
+      "ci": [
+       -13.357554,
+       -5.064418
+      ],
+      "upper_one_sided_95": -5.773619,
+      "p_value": 0.0005,
+      "standard_error": 2.083622,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.324992,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 46.374116,
+     "mse": 4216.758741,
+     "rmse": 64.93652,
+     "nrmse_pct": 9.197807,
+     "bias": -5.96176,
+     "median_ae": 34.185958,
+     "nmae_pct": 6.568572,
+     "explained_variance": 0.92079,
+     "r2": 0.920116,
+     "mae_seed_sd": 0.104347,
+     "single_seed_mae": 46.555772,
+     "seed_maes": [
+      46.555772,
+      46.363593,
+      46.323216,
+      46.296322,
+      46.331677
+     ],
+     "ensemble": {
+      "mae": 46.190759,
+      "rmse": 64.725547,
+      "bias": -5.96176,
+      "r2": 0.920634
+     },
+     "outside_limits_before_clipping_pct": 1.152396,
+     "versus_physics": {
+      "difference": -2.689706,
+      "ci": [
+       -8.865229,
+       3.28704
+      ],
+      "upper_one_sided_95": 2.522871,
+      "p_value": 0.395302,
+      "standard_error": 3.091226,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.06483,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 1.422437
+   },
+   {
+    "model": "hybrid_ridge",
+    "name": "Physics + ridge residual",
+    "family": "Hybrid residual",
+    "source": "ground",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 34.443258,
+     "mse": 1818.471235,
+     "rmse": 42.643537,
+     "nrmse_pct": 6.040161,
+     "bias": -3.683286,
+     "median_ae": 30.270085,
+     "nmae_pct": 4.878648,
+     "explained_variance": 0.967583,
+     "r2": 0.967339,
+     "mae_seed_sd": null,
+     "single_seed_mae": 34.443258,
+     "seed_maes": [
+      34.443258
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.008384
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 43.010884,
+     "mse": 2752.847238,
+     "rmse": 52.467583,
+     "nrmse_pct": 7.431669,
+     "bias": 0.795726,
+     "median_ae": 41.391595,
+     "nmae_pct": 6.092193,
+     "explained_variance": 0.948727,
+     "r2": 0.948715,
+     "mae_seed_sd": null,
+     "single_seed_mae": 43.010884,
+     "seed_maes": [
+      43.010884
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.179784,
+     "versus_physics": {
+      "difference": -1.853728,
+      "ci": [
+       -3.769142,
+       -0.059569
+      ],
+      "upper_one_sided_95": -0.394129,
+      "p_value": 0.050975,
+      "standard_error": 0.939345,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.099893,
+      "p_holm": 0.203898
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 40.649852,
+     "mse": 3094.715151,
+     "rmse": 55.630164,
+     "nrmse_pct": 7.879627,
+     "bias": -6.567987,
+     "median_ae": 30.903146,
+     "nmae_pct": 5.757769,
+     "explained_variance": 0.94219,
+     "r2": 0.941372,
+     "mae_seed_sd": null,
+     "single_seed_mae": 40.649852,
+     "seed_maes": [
+      40.649852
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.408185,
+     "versus_physics": {
+      "difference": -0.842576,
+      "ci": [
+       -3.703983,
+       1.992078
+      ],
+      "upper_one_sided_95": 1.695323,
+      "p_value": 0.566717,
+      "standard_error": 1.446067,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.026479,
+      "p_holm": 0.83958
+     }
+    },
+    "train_seconds": 0.004451
+   },
+   {
+    "model": "hybrid_ridge",
+    "name": "Physics + ridge residual",
+    "family": "Hybrid residual",
+    "source": "nasa",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 47.134677,
+     "mse": 4385.819903,
+     "rmse": 66.225523,
+     "nrmse_pct": 9.380386,
+     "bias": -1.689929,
+     "median_ae": 37.45497,
+     "nmae_pct": 6.6763,
+     "explained_variance": 0.921279,
+     "r2": 0.921227,
+     "mae_seed_sd": null,
+     "single_seed_mae": 47.134677,
+     "seed_maes": [
+      47.134677
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 3.959013
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 57.380684,
+     "mse": 5859.520871,
+     "rmse": 76.547507,
+     "nrmse_pct": 10.842423,
+     "bias": -1.41176,
+     "median_ae": 48.800268,
+     "nmae_pct": 8.127576,
+     "explained_variance": 0.890875,
+     "r2": 0.890838,
+     "mae_seed_sd": null,
+     "single_seed_mae": 57.380684,
+     "seed_maes": [
+      57.380684
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.833543,
+     "versus_physics": {
+      "difference": -3.650523,
+      "ci": [
+       -7.996921,
+       0.349711
+      ],
+      "upper_one_sided_95": -0.29115,
+      "p_value": 0.087956,
+      "standard_error": 2.127038,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.105906,
+      "p_holm": 0.12094
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 57.044422,
+     "mse": 5992.493331,
+     "rmse": 77.411196,
+     "nrmse_pct": 10.964759,
+     "bias": -9.553692,
+     "median_ae": 45.147167,
+     "nmae_pct": 8.079946,
+     "explained_variance": 0.888205,
+     "r2": 0.886476,
+     "mae_seed_sd": null,
+     "single_seed_mae": 57.044422,
+     "seed_maes": [
+      57.044422
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.061928,
+     "versus_physics": {
+      "difference": 0.851464,
+      "ci": [
+       -4.832377,
+       5.859212
+      ],
+      "upper_one_sided_95": 5.067453,
+      "p_value": 0.761119,
+      "standard_error": 2.694214,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": 0.076773,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.003444
+   },
+   {
+    "model": "hybrid_ridge",
+    "name": "Physics + ridge residual",
+    "family": "Hybrid residual",
+    "source": "nsrdb",
+    "seeds": 1,
+    "validation": {
+     "n": 2147.0,
+     "mae": 41.42957,
+     "mse": 3140.803097,
+     "rmse": 56.042868,
+     "nrmse_pct": 7.938083,
+     "bias": -9.177484,
+     "median_ae": 35.04972,
+     "nmae_pct": 5.868211,
+     "explained_variance": 0.945102,
+     "r2": 0.943589,
+     "mae_seed_sd": null,
+     "single_seed_mae": 41.42957,
+     "seed_maes": [
+      41.42957
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.380997
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 49.438112,
+     "mse": 3822.541366,
+     "rmse": 61.826704,
+     "nrmse_pct": 8.757324,
+     "bias": -2.018252,
+     "median_ae": 45.389771,
+     "nmae_pct": 7.002565,
+     "explained_variance": 0.928863,
+     "r2": 0.928787,
+     "mae_seed_sd": null,
+     "single_seed_mae": 49.438112,
+     "seed_maes": [
+      49.438112
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 5.833543,
+     "versus_physics": {
+      "difference": -5.718927,
+      "ci": [
+       -10.181945,
+       -1.344684
+      ],
+      "upper_one_sided_95": -2.151585,
+      "p_value": 0.010995,
+      "standard_error": 2.253829,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.180787,
+      "p_holm": 0.043978
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 46.522679,
+     "mse": 4052.007616,
+     "rmse": 63.655382,
+     "nrmse_pct": 9.016343,
+     "bias": -5.50946,
+     "median_ae": 35.7129,
+     "nmae_pct": 6.589615,
+     "explained_variance": 0.923812,
+     "r2": 0.923237,
+     "mae_seed_sd": null,
+     "single_seed_mae": 46.522679,
+     "seed_maes": [
+      46.522679
+     ],
+     "ensemble": null,
+     "outside_limits_before_clipping_pct": 6.192784,
+     "versus_physics": {
+      "difference": -2.541143,
+      "ci": [
+       -8.199216,
+       2.90216
+      ],
+      "upper_one_sided_95": 2.058416,
+      "p_value": 0.375812,
+      "standard_error": 2.850147,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.075285,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.004687
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "family": "Hybrid residual",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 30.65599,
+     "mse": 1551.629731,
+     "rmse": 39.39073,
+     "nrmse_pct": 5.579424,
+     "bias": -5.710832,
+     "median_ae": 25.817084,
+     "nmae_pct": 4.342208,
+     "explained_variance": 0.972717,
+     "r2": 0.972132,
+     "mae_seed_sd": 0.017089,
+     "single_seed_mae": 30.673242,
+     "seed_maes": [
+      30.673242,
+      30.654709,
+      30.641123,
+      30.637448,
+      30.673428
+     ],
+     "ensemble": {
+      "mae": 30.640821,
+      "rmse": 39.361301,
+      "bias": -5.710832,
+      "r2": 0.972173
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 36.397048,
+     "mse": 2172.152351,
+     "rmse": 46.606326,
+     "nrmse_pct": 6.601463,
+     "bias": 0.596409,
+     "median_ae": 31.595289,
+     "nmae_pct": 5.155389,
+     "explained_variance": 0.95954,
+     "r2": 0.959533,
+     "mae_seed_sd": 0.048583,
+     "single_seed_mae": 36.407943,
+     "seed_maes": [
+      36.407943,
+      36.407729,
+      36.437954,
+      36.312971,
+      36.418641
+     ],
+     "ensemble": {
+      "mae": 36.386683,
+      "rmse": 46.584529,
+      "bias": 0.596409,
+      "r2": 0.959571
+     },
+     "outside_limits_before_clipping_pct": 0.115665,
+     "versus_physics": {
+      "difference": -8.467565,
+      "ci": [
+       -10.980534,
+       -6.220907
+      ],
+      "upper_one_sided_95": -6.611178,
+      "p_value": 0.0005,
+      "standard_error": 1.235283,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.507004,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 35.062551,
+     "mse": 2592.573753,
+     "rmse": 50.917301,
+     "nrmse_pct": 7.212082,
+     "bias": -4.985334,
+     "median_ae": 24.482093,
+     "nmae_pct": 4.966367,
+     "explained_variance": 0.951356,
+     "r2": 0.950885,
+     "mae_seed_sd": 0.032924,
+     "single_seed_mae": 35.034664,
+     "seed_maes": [
+      35.034664,
+      35.039449,
+      35.115091,
+      35.05031,
+      35.073241
+     ],
+     "ensemble": {
+      "mae": 35.046839,
+      "rmse": 50.896208,
+      "bias": -4.985334,
+      "r2": 0.950926
+     },
+     "outside_limits_before_clipping_pct": 0.107701,
+     "versus_physics": {
+      "difference": -6.429876,
+      "ci": [
+       -9.211512,
+       -3.358939
+      ],
+      "upper_one_sided_95": -3.795739,
+      "p_value": 0.0005,
+      "standard_error": 1.507279,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.424026,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 1.137896
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "family": "Hybrid residual",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 46.380379,
+     "mse": 4404.516319,
+     "rmse": 66.366395,
+     "nrmse_pct": 9.400339,
+     "bias": -5.980925,
+     "median_ae": 36.153868,
+     "nmae_pct": 6.569459,
+     "explained_variance": 0.921534,
+     "r2": 0.920892,
+     "mae_seed_sd": 0.054958,
+     "single_seed_mae": 46.410075,
+     "seed_maes": [
+      46.410075,
+      46.33257,
+      46.46295,
+      46.3451,
+      46.351199
+     ],
+     "ensemble": {
+      "mae": 46.349148,
+      "rmse": 66.317075,
+      "bias": -5.980925,
+      "r2": 0.921009
+     },
+     "outside_limits_before_clipping_pct": 0.13973
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 54.286792,
+     "mse": 5740.641339,
+     "rmse": 75.767002,
+     "nrmse_pct": 10.73187,
+     "bias": -0.668409,
+     "median_ae": 43.561231,
+     "nmae_pct": 7.689347,
+     "explained_variance": 0.893062,
+     "r2": 0.893053,
+     "mae_seed_sd": 0.040456,
+     "single_seed_mae": 54.290419,
+     "seed_maes": [
+      54.290419,
+      54.312809,
+      54.292161,
+      54.218222,
+      54.320349
+     ],
+     "ensemble": {
+      "mae": 54.265336,
+      "rmse": 75.722057,
+      "bias": -0.668409,
+      "r2": 0.89318
+     },
+     "outside_limits_before_clipping_pct": 0.010058,
+     "versus_physics": {
+      "difference": -6.744416,
+      "ci": [
+       -11.212533,
+       -2.41451
+      ],
+      "upper_one_sided_95": -3.148828,
+      "p_value": 0.002999,
+      "standard_error": 2.186428,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.222876,
+      "p_holm": 0.047976
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 55.671127,
+     "mse": 5858.584787,
+     "rmse": 76.541335,
+     "nrmse_pct": 10.841549,
+     "bias": -10.181183,
+     "median_ae": 43.286385,
+     "nmae_pct": 7.885429,
+     "explained_variance": 0.890977,
+     "r2": 0.889013,
+     "mae_seed_sd": 0.052431,
+     "single_seed_mae": 55.693727,
+     "seed_maes": [
+      55.693727,
+      55.753479,
+      55.639532,
+      55.63716,
+      55.631737
+     ],
+     "ensemble": {
+      "mae": 55.648061,
+      "rmse": 76.492075,
+      "bias": -10.181183,
+      "r2": 0.889156
+     },
+     "outside_limits_before_clipping_pct": 0.005385,
+     "versus_physics": {
+      "difference": -0.521831,
+      "ci": [
+       -6.381304,
+       5.272436
+      ],
+      "upper_one_sided_95": 4.477766,
+      "p_value": 0.873063,
+      "standard_error": 3.017567,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.019513,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 1.377883
+   },
+   {
+    "model": "hybrid_forest",
+    "name": "Physics + random forest residual",
+    "family": "Hybrid residual",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.664128,
+     "mse": 3070.410667,
+     "rmse": 55.411235,
+     "nrmse_pct": 7.848617,
+     "bias": -9.070767,
+     "median_ae": 32.406558,
+     "nmae_pct": 5.618148,
+     "explained_variance": 0.946331,
+     "r2": 0.944853,
+     "mae_seed_sd": 0.045451,
+     "single_seed_mae": 39.718519,
+     "seed_maes": [
+      39.718519,
+      39.657589,
+      39.685971,
+      39.594958,
+      39.663606
+     ],
+     "ensemble": {
+      "mae": 39.643408,
+      "rmse": 55.37828,
+      "bias": -9.070767,
+      "r2": 0.944919
+     },
+     "outside_limits_before_clipping_pct": 0.0
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 44.803309,
+     "mse": 3534.872385,
+     "rmse": 59.454764,
+     "nrmse_pct": 8.421355,
+     "bias": 0.149078,
+     "median_ae": 38.331642,
+     "nmae_pct": 6.346078,
+     "explained_variance": 0.934147,
+     "r2": 0.934146,
+     "mae_seed_sd": 0.050665,
+     "single_seed_mae": 44.889586,
+     "seed_maes": [
+      44.889586,
+      44.766088,
+      44.769176,
+      44.804855,
+      44.786839
+     ],
+     "ensemble": {
+      "mae": 44.784954,
+      "rmse": 59.423054,
+      "bias": 0.149078,
+      "r2": 0.934216
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -10.35373,
+      "ci": [
+       -14.746664,
+       -6.29445
+      ],
+      "upper_one_sided_95": -7.072348,
+      "p_value": 0.0005,
+      "standard_error": 2.099228,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.367622,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 44.810593,
+     "mse": 3953.84537,
+     "rmse": 62.879607,
+     "nrmse_pct": 8.90646,
+     "bias": -5.310323,
+     "median_ae": 33.698872,
+     "nmae_pct": 6.347109,
+     "explained_variance": 0.925631,
+     "r2": 0.925097,
+     "mae_seed_sd": 0.028343,
+     "single_seed_mae": 44.795782,
+     "seed_maes": [
+      44.795782,
+      44.842549,
+      44.809348,
+      44.772272,
+      44.833014
+     ],
+     "ensemble": {
+      "mae": 44.788659,
+      "rmse": 62.848594,
+      "bias": -5.310323,
+      "r2": 0.925171
+     },
+     "outside_limits_before_clipping_pct": 0.0,
+     "versus_physics": {
+      "difference": -4.253229,
+      "ci": [
+       -10.018638,
+       1.175897
+      ],
+      "upper_one_sided_95": 0.509219,
+      "p_value": 0.136432,
+      "standard_error": 2.88595,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.13306,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 1.67581
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "family": "Hybrid residual",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 31.291389,
+     "mse": 1602.887319,
+     "rmse": 40.03596,
+     "nrmse_pct": 5.670816,
+     "bias": -6.096365,
+     "median_ae": 26.453955,
+     "nmae_pct": 4.432208,
+     "explained_variance": 0.971879,
+     "r2": 0.971211,
+     "mae_seed_sd": 0.131737,
+     "single_seed_mae": 31.132637,
+     "seed_maes": [
+      31.132637,
+      31.398479,
+      31.212966,
+      31.261203,
+      31.451661
+     ],
+     "ensemble": {
+      "mae": 31.252406,
+      "rmse": 39.983092,
+      "bias": -6.096365,
+      "r2": 0.971287
+     },
+     "outside_limits_before_clipping_pct": 1.313461
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 37.65604,
+     "mse": 2255.690801,
+     "rmse": 47.49403,
+     "nrmse_pct": 6.7272,
+     "bias": 0.088363,
+     "median_ae": 33.668783,
+     "nmae_pct": 5.333717,
+     "explained_variance": 0.957977,
+     "r2": 0.957977,
+     "mae_seed_sd": 0.097065,
+     "single_seed_mae": 37.661189,
+     "seed_maes": [
+      37.661189,
+      37.63285,
+      37.630893,
+      37.544298,
+      37.810971
+     ],
+     "ensemble": {
+      "mae": 37.625744,
+      "rmse": 47.447107,
+      "bias": 0.088363,
+      "r2": 0.95806
+     },
+     "outside_limits_before_clipping_pct": 2.071914,
+     "versus_physics": {
+      "difference": -7.208572,
+      "ci": [
+       -9.764718,
+       -5.049452
+      ],
+      "upper_one_sided_95": -5.383338,
+      "p_value": 0.0005,
+      "standard_error": 1.227606,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.420241,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 36.625201,
+     "mse": 2658.215159,
+     "rmse": 51.557761,
+     "nrmse_pct": 7.302799,
+     "bias": -6.138252,
+     "median_ae": 27.157368,
+     "nmae_pct": 5.187706,
+     "explained_variance": 0.950356,
+     "r2": 0.949642,
+     "mae_seed_sd": 0.065613,
+     "single_seed_mae": 36.628489,
+     "seed_maes": [
+      36.628489,
+      36.573401,
+      36.599514,
+      36.587757,
+      36.736845
+     ],
+     "ensemble": {
+      "mae": 36.602061,
+      "rmse": 51.520238,
+      "bias": -6.138252,
+      "r2": 0.949715
+     },
+     "outside_limits_before_clipping_pct": 1.453958,
+     "versus_physics": {
+      "difference": -4.867226,
+      "ci": [
+       -7.869684,
+       -1.567129
+      ],
+      "upper_one_sided_95": -2.028183,
+      "p_value": 0.004498,
+      "standard_error": 1.637091,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.286949,
+      "p_holm": 0.049475
+     }
+    },
+    "train_seconds": 0.495501
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "family": "Hybrid residual",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 46.933889,
+     "mse": 4422.168219,
+     "rmse": 66.499268,
+     "nrmse_pct": 9.41916,
+     "bias": -3.418636,
+     "median_ae": 35.247814,
+     "nmae_pct": 6.64786,
+     "explained_variance": 0.920785,
+     "r2": 0.920575,
+     "mae_seed_sd": 0.162205,
+     "single_seed_mae": 47.095679,
+     "seed_maes": [
+      47.095679,
+      46.680359,
+      47.047711,
+      46.894663,
+      46.951033
+     ],
+     "ensemble": {
+      "mae": 46.85795,
+      "rmse": 66.400268,
+      "bias": -3.418636,
+      "r2": 0.920811
+     },
+     "outside_limits_before_clipping_pct": 1.583605
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 54.244651,
+     "mse": 5654.791044,
+     "rmse": 75.19832,
+     "nrmse_pct": 10.65132,
+     "bias": -0.195578,
+     "median_ae": 43.779287,
+     "nmae_pct": 7.683378,
+     "explained_variance": 0.894653,
+     "r2": 0.894652,
+     "mae_seed_sd": 0.033901,
+     "single_seed_mae": 54.281502,
+     "seed_maes": [
+      54.281502,
+      54.203977,
+      54.214886,
+      54.253232,
+      54.269656
+     ],
+     "ensemble": {
+      "mae": 54.19001,
+      "rmse": 75.123765,
+      "bias": -0.195578,
+      "r2": 0.894861
+     },
+     "outside_limits_before_clipping_pct": 1.709832,
+     "versus_physics": {
+      "difference": -6.786557,
+      "ci": [
+       -11.08874,
+       -2.519033
+      ],
+      "upper_one_sided_95": -3.217164,
+      "p_value": 0.002999,
+      "standard_error": 2.161533,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.230618,
+      "p_holm": 0.047976
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 57.341642,
+     "mse": 6197.295748,
+     "rmse": 78.722703,
+     "nrmse_pct": 11.150524,
+     "bias": -11.929997,
+     "median_ae": 44.508097,
+     "nmae_pct": 8.122046,
+     "explained_variance": 0.885293,
+     "r2": 0.882596,
+     "mae_seed_sd": 0.115455,
+     "single_seed_mae": 57.481689,
+     "seed_maes": [
+      57.481689,
+      57.399821,
+      57.303308,
+      57.172058,
+      57.351332
+     ],
+     "ensemble": {
+      "mae": 57.269875,
+      "rmse": 78.644478,
+      "bias": -11.929997,
+      "r2": 0.88283
+     },
+     "outside_limits_before_clipping_pct": 1.513193,
+     "versus_physics": {
+      "difference": 1.148683,
+      "ci": [
+       -5.154386,
+       7.324229
+      ],
+      "upper_one_sided_95": 6.62207,
+      "p_value": 0.736132,
+      "standard_error": 3.237502,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.078755,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.467807
+   },
+   {
+    "model": "hybrid_xgboost",
+    "name": "Physics + XGBoost residual",
+    "family": "Hybrid residual",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.251777,
+     "mse": 2996.811127,
+     "rmse": 54.743065,
+     "nrmse_pct": 7.753975,
+     "bias": -8.149471,
+     "median_ae": 32.088263,
+     "nmae_pct": 5.559742,
+     "explained_variance": 0.947368,
+     "r2": 0.946175,
+     "mae_seed_sd": 0.086796,
+     "single_seed_mae": 39.29723,
+     "seed_maes": [
+      39.29723,
+      39.25201,
+      39.236397,
+      39.119636,
+      39.353613
+     ],
+     "ensemble": {
+      "mae": 39.208909,
+      "rmse": 54.687489,
+      "bias": -8.149471,
+      "r2": 0.946284
+     },
+     "outside_limits_before_clipping_pct": 1.564974
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.25234,
+     "mse": 3576.098617,
+     "rmse": 59.800228,
+     "nrmse_pct": 8.470287,
+     "bias": 0.07484,
+     "median_ae": 38.754331,
+     "nmae_pct": 6.40968,
+     "explained_variance": 0.933378,
+     "r2": 0.933378,
+     "mae_seed_sd": 0.114565,
+     "single_seed_mae": 45.225912,
+     "seed_maes": [
+      45.225912,
+      45.443996,
+      45.134829,
+      45.236305,
+      45.220657
+     ],
+     "ensemble": {
+      "mae": 45.205822,
+      "rmse": 59.741725,
+      "bias": 0.07484,
+      "r2": 0.933509
+     },
+     "outside_limits_before_clipping_pct": 1.523762,
+     "versus_physics": {
+      "difference": -9.904698,
+      "ci": [
+       -14.170422,
+       -6.069068
+      ],
+      "upper_one_sided_95": -6.713544,
+      "p_value": 0.0005,
+      "standard_error": 2.033442,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.362429,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 45.682676,
+     "mse": 4049.501382,
+     "rmse": 63.635525,
+     "nrmse_pct": 9.01353,
+     "bias": -5.962903,
+     "median_ae": 34.431881,
+     "nmae_pct": 6.470634,
+     "explained_variance": 0.923959,
+     "r2": 0.923285,
+     "mae_seed_sd": 0.203311,
+     "single_seed_mae": 45.777698,
+     "seed_maes": [
+      45.777698,
+      45.381042,
+      45.694386,
+      45.628145,
+      45.932111
+     ],
+     "ensemble": {
+      "mae": 45.628469,
+      "rmse": 63.576207,
+      "bias": -5.962903,
+      "r2": 0.923428
+     },
+     "outside_limits_before_clipping_pct": 1.308562,
+     "versus_physics": {
+      "difference": -3.381146,
+      "ci": [
+       -9.350125,
+       2.320051
+      ],
+      "upper_one_sided_95": 1.581961,
+      "p_value": 0.264368,
+      "standard_error": 2.994828,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.095517,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.523678
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "family": "Hybrid residual",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 31.413825,
+     "mse": 1642.976804,
+     "rmse": 40.533526,
+     "nrmse_pct": 5.741293,
+     "bias": -6.048368,
+     "median_ae": 25.692692,
+     "nmae_pct": 4.44955,
+     "explained_variance": 0.971148,
+     "r2": 0.970491,
+     "mae_seed_sd": 0.085271,
+     "single_seed_mae": 31.406452,
+     "seed_maes": [
+      31.406452,
+      31.425147,
+      31.355096,
+      31.33178,
+      31.550651
+     ],
+     "ensemble": {
+      "mae": 31.370755,
+      "rmse": 40.471377,
+      "bias": -6.048368,
+      "r2": 0.970582
+     },
+     "outside_limits_before_clipping_pct": 1.285515
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 37.546745,
+     "mse": 2283.094796,
+     "rmse": 47.781724,
+     "nrmse_pct": 6.76795,
+     "bias": 0.47319,
+     "median_ae": 32.882611,
+     "nmae_pct": 5.318236,
+     "explained_variance": 0.957471,
+     "r2": 0.957466,
+     "mae_seed_sd": 0.040375,
+     "single_seed_mae": 37.566365,
+     "seed_maes": [
+      37.566365,
+      37.583997,
+      37.482557,
+      37.533068,
+      37.56774
+     ],
+     "ensemble": {
+      "mae": 37.519609,
+      "rmse": 47.731853,
+      "bias": 0.47319,
+      "r2": 0.957555
+     },
+     "outside_limits_before_clipping_pct": 1.956248,
+     "versus_physics": {
+      "difference": -7.317867,
+      "ci": [
+       -9.994338,
+       -5.109489
+      ],
+      "upper_one_sided_95": -5.414196,
+      "p_value": 0.0005,
+      "standard_error": 1.2736,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.413725,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 36.640891,
+     "mse": 2696.760528,
+     "rmse": 51.930326,
+     "nrmse_pct": 7.35557,
+     "bias": -6.101341,
+     "median_ae": 26.838085,
+     "nmae_pct": 5.189928,
+     "explained_variance": 0.949617,
+     "r2": 0.948911,
+     "mae_seed_sd": 0.060277,
+     "single_seed_mae": 36.593142,
+     "seed_maes": [
+      36.593142,
+      36.635691,
+      36.576881,
+      36.724759,
+      36.673982
+     ],
+     "ensemble": {
+      "mae": 36.612153,
+      "rmse": 51.888529,
+      "bias": -6.101341,
+      "r2": 0.948994
+     },
+     "outside_limits_before_clipping_pct": 1.491653,
+     "versus_physics": {
+      "difference": -4.851536,
+      "ci": [
+       -7.903832,
+       -1.472748
+      ],
+      "upper_one_sided_95": -1.921317,
+      "p_value": 0.004498,
+      "standard_error": 1.678706,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.275357,
+      "p_holm": 0.049475
+     }
+    },
+    "train_seconds": 0.13993
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "family": "Hybrid residual",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 47.676345,
+     "mse": 4558.676232,
+     "rmse": 67.517777,
+     "nrmse_pct": 9.563424,
+     "bias": -3.846611,
+     "median_ae": 35.656131,
+     "nmae_pct": 6.753023,
+     "explained_variance": 0.91839,
+     "r2": 0.918123,
+     "mae_seed_sd": 0.144583,
+     "single_seed_mae": 47.528037,
+     "seed_maes": [
+      47.528037,
+      47.674293,
+      47.738151,
+      47.884752,
+      47.556494
+     ],
+     "ensemble": {
+      "mae": 47.590014,
+      "rmse": 67.396311,
+      "bias": -3.846611,
+      "r2": 0.918418
+     },
+     "outside_limits_before_clipping_pct": 1.928272
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 54.459368,
+     "mse": 5754.520004,
+     "rmse": 75.8584,
+     "nrmse_pct": 10.744816,
+     "bias": 0.030615,
+     "median_ae": 43.539871,
+     "nmae_pct": 7.713792,
+     "explained_variance": 0.892795,
+     "r2": 0.892794,
+     "mae_seed_sd": 0.114914,
+     "single_seed_mae": 54.526473,
+     "seed_maes": [
+      54.526473,
+      54.578954,
+      54.515962,
+      54.362433,
+      54.313019
+     ],
+     "ensemble": {
+      "mae": 54.378071,
+      "rmse": 75.762402,
+      "bias": 0.030615,
+      "r2": 0.893066
+     },
+     "outside_limits_before_clipping_pct": 1.921046,
+     "versus_physics": {
+      "difference": -6.57184,
+      "ci": [
+       -10.820465,
+       -2.343162
+      ],
+      "upper_one_sided_95": -2.991749,
+      "p_value": 0.002999,
+      "standard_error": 2.155821,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.218323,
+      "p_holm": 0.047976
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 57.161271,
+     "mse": 6174.154453,
+     "rmse": 78.575598,
+     "nrmse_pct": 11.129688,
+     "bias": -11.703611,
+     "median_ae": 43.920721,
+     "nmae_pct": 8.096497,
+     "explained_variance": 0.88563,
+     "r2": 0.883034,
+     "mae_seed_sd": 0.121705,
+     "single_seed_mae": 57.196661,
+     "seed_maes": [
+      57.196661,
+      57.306368,
+      57.200302,
+      56.97626,
+      57.126762
+     ],
+     "ensemble": {
+      "mae": 57.078037,
+      "rmse": 78.470922,
+      "bias": -11.703611,
+      "r2": 0.883346
+     },
+     "outside_limits_before_clipping_pct": 1.75552,
+     "versus_physics": {
+      "difference": 0.968313,
+      "ci": [
+       -5.374781,
+       7.253529
+      ],
+      "upper_one_sided_95": 6.482135,
+      "p_value": 0.78011,
+      "standard_error": 3.269891,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.074749,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.148147
+   },
+   {
+    "model": "hybrid_lightgbm",
+    "name": "Physics + LightGBM residual",
+    "family": "Hybrid residual",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 39.543661,
+     "mse": 3050.943237,
+     "rmse": 55.234922,
+     "nrmse_pct": 7.823643,
+     "bias": -7.85641,
+     "median_ae": 31.559841,
+     "nmae_pct": 5.601085,
+     "explained_variance": 0.946313,
+     "r2": 0.945203,
+     "mae_seed_sd": 0.15845,
+     "single_seed_mae": 39.783286,
+     "seed_maes": [
+      39.783286,
+      39.617831,
+      39.466578,
+      39.383198,
+      39.467413
+     ],
+     "ensemble": {
+      "mae": 39.476914,
+      "rmse": 55.165238,
+      "bias": -7.85641,
+      "r2": 0.945342
+     },
+     "outside_limits_before_clipping_pct": 1.387983
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.260966,
+     "mse": 3620.148048,
+     "rmse": 60.167538,
+     "nrmse_pct": 8.522314,
+     "bias": 0.354453,
+     "median_ae": 38.160937,
+     "nmae_pct": 6.410902,
+     "explained_variance": 0.93256,
+     "r2": 0.932557,
+     "mae_seed_sd": 0.098959,
+     "single_seed_mae": 45.350367,
+     "seed_maes": [
+      45.350367,
+      45.274994,
+      45.314568,
+      45.093626,
+      45.271276
+     ],
+     "ensemble": {
+      "mae": 45.218521,
+      "rmse": 60.099706,
+      "bias": 0.354453,
+      "r2": 0.93271
+     },
+     "outside_limits_before_clipping_pct": 1.498617,
+     "versus_physics": {
+      "difference": -9.896072,
+      "ci": [
+       -14.19235,
+       -5.896249
+      ],
+      "upper_one_sided_95": -6.652623,
+      "p_value": 0.0005,
+      "standard_error": 2.080003,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.355536,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 45.830507,
+     "mse": 4103.569313,
+     "rmse": 64.059048,
+     "nrmse_pct": 9.073519,
+     "bias": -5.862856,
+     "median_ae": 33.934064,
+     "nmae_pct": 6.491573,
+     "explained_variance": 0.922912,
+     "r2": 0.92226,
+     "mae_seed_sd": 0.094096,
+     "single_seed_mae": 45.910277,
+     "seed_maes": [
+      45.910277,
+      45.891277,
+      45.811917,
+      45.863283,
+      45.675781
+     ],
+     "ensemble": {
+      "mae": 45.770341,
+      "rmse": 63.991126,
+      "bias": -5.862856,
+      "r2": 0.922425
+     },
+     "outside_limits_before_clipping_pct": 1.362412,
+     "versus_physics": {
+      "difference": -3.233315,
+      "ci": [
+       -9.241702,
+       2.655532
+      ],
+      "upper_one_sided_95": 1.791373,
+      "p_value": 0.295852,
+      "standard_error": 3.040263,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.086087,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 0.169927
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "family": "Hybrid residual",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 30.321305,
+     "mse": 1464.166989,
+     "rmse": 38.261004,
+     "nrmse_pct": 5.419406,
+     "bias": 0.356124,
+     "median_ae": 26.412329,
+     "nmae_pct": 4.294802,
+     "explained_variance": 0.973717,
+     "r2": 0.973702,
+     "mae_seed_sd": 0.506474,
+     "single_seed_mae": 29.8934,
+     "seed_maes": [
+      29.8934,
+      30.409914,
+      29.737241,
+      30.599023,
+      30.966946
+     ],
+     "ensemble": {
+      "mae": 29.859337,
+      "rmse": 37.717868,
+      "bias": 0.356124,
+      "r2": 0.974448
+     },
+     "outside_limits_before_clipping_pct": 2.766651
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 37.286352,
+     "mse": 2185.414193,
+     "rmse": 46.742439,
+     "nrmse_pct": 6.620742,
+     "bias": 3.389676,
+     "median_ae": 34.068627,
+     "nmae_pct": 5.281353,
+     "explained_variance": 0.95954,
+     "r2": 0.959286,
+     "mae_seed_sd": 1.011618,
+     "single_seed_mae": 37.174563,
+     "seed_maes": [
+      37.174563,
+      37.560541,
+      35.670629,
+      37.601207,
+      38.424821
+     ],
+     "ensemble": {
+      "mae": 36.91654,
+      "rmse": 46.2381,
+      "bias": 3.389676,
+      "r2": 0.96017
+     },
+     "outside_limits_before_clipping_pct": 2.977118,
+     "versus_physics": {
+      "difference": -7.57826,
+      "ci": [
+       -9.173645,
+       -6.261714
+      ],
+      "upper_one_sided_95": -6.485961,
+      "p_value": 0.0005,
+      "standard_error": 0.751936,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.631206,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 36.715654,
+     "mse": 2754.73777,
+     "rmse": 52.485207,
+     "nrmse_pct": 7.434165,
+     "bias": -3.438404,
+     "median_ae": 27.246889,
+     "nmae_pct": 5.200518,
+     "explained_variance": 0.948077,
+     "r2": 0.947813,
+     "mae_seed_sd": 0.410411,
+     "single_seed_mae": 37.074765,
+     "seed_maes": [
+      37.074765,
+      36.287732,
+      36.391686,
+      37.211692,
+      36.612395
+     ],
+     "ensemble": {
+      "mae": 36.32224,
+      "rmse": 52.067803,
+      "bias": -3.438404,
+      "r2": 0.948641
+     },
+     "outside_limits_before_clipping_pct": 2.057081,
+     "versus_physics": {
+      "difference": -4.776773,
+      "ci": [
+       -7.248916,
+       -2.231525
+      ],
+      "upper_one_sided_95": -2.601826,
+      "p_value": 0.0005,
+      "standard_error": 1.291437,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.365372,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 1.516919
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "family": "Hybrid residual",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 44.318703,
+     "mse": 4080.311084,
+     "rmse": 63.875151,
+     "nrmse_pct": 9.047472,
+     "bias": 1.388404,
+     "median_ae": 33.296993,
+     "nmae_pct": 6.277437,
+     "explained_variance": 0.926867,
+     "r2": 0.926715,
+     "mae_seed_sd": 0.656853,
+     "single_seed_mae": 45.238873,
+     "seed_maes": [
+      45.238873,
+      44.594596,
+      44.22128,
+      44.077605,
+      43.461163
+     ],
+     "ensemble": {
+      "mae": 43.975149,
+      "rmse": 63.383517,
+      "bias": 1.388404,
+      "r2": 0.927843
+     },
+     "outside_limits_before_clipping_pct": 2.878435
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 54.926734,
+     "mse": 5719.058186,
+     "rmse": 75.624188,
+     "nrmse_pct": 10.711641,
+     "bias": 2.099228,
+     "median_ae": 45.108864,
+     "nmae_pct": 7.779991,
+     "explained_variance": 0.893626,
+     "r2": 0.893455,
+     "mae_seed_sd": 0.559976,
+     "single_seed_mae": 55.550028,
+     "seed_maes": [
+      55.550028,
+      55.239694,
+      54.83243,
+      54.955493,
+      54.056026
+     ],
+     "ensemble": {
+      "mae": 54.58398,
+      "rmse": 75.14579,
+      "bias": 2.099228,
+      "r2": 0.8948
+     },
+     "outside_limits_before_clipping_pct": 2.946945,
+     "versus_physics": {
+      "difference": -6.104474,
+      "ci": [
+       -10.458018,
+       -1.885394
+      ],
+      "upper_one_sided_95": -2.744042,
+      "p_value": 0.006497,
+      "standard_error": 2.146728,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.212131,
+      "p_holm": 0.071464
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 56.656023,
+     "mse": 6000.315369,
+     "rmse": 77.4595,
+     "nrmse_pct": 10.971601,
+     "bias": -8.806309,
+     "median_ae": 44.450944,
+     "nmae_pct": 8.024932,
+     "explained_variance": 0.887876,
+     "r2": 0.886328,
+     "mae_seed_sd": 0.860117,
+     "single_seed_mae": 56.557976,
+     "seed_maes": [
+      56.557976,
+      57.308275,
+      56.335658,
+      57.633221,
+      55.444986
+     ],
+     "ensemble": {
+      "mae": 56.30033,
+      "rmse": 76.921553,
+      "bias": -8.806309,
+      "r2": 0.887907
+     },
+     "outside_limits_before_clipping_pct": 2.062466,
+     "versus_physics": {
+      "difference": 0.463065,
+      "ci": [
+       -5.521816,
+       5.960341
+      ],
+      "upper_one_sided_95": 5.094033,
+      "p_value": 0.875562,
+      "standard_error": 2.901167,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.062086,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 2.045838
+   },
+   {
+    "model": "hybrid_mlp",
+    "name": "Physics + neural residual",
+    "family": "Hybrid residual",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 38.276848,
+     "mse": 2797.994162,
+     "rmse": 52.895133,
+     "nrmse_pct": 7.492228,
+     "bias": -3.898173,
+     "median_ae": 31.462968,
+     "nmae_pct": 5.42165,
+     "explained_variance": 0.950101,
+     "r2": 0.949746,
+     "mae_seed_sd": 0.634314,
+     "single_seed_mae": 37.756095,
+     "seed_maes": [
+      37.756095,
+      38.294765,
+      37.672774,
+      39.254793,
+      38.405814
+     ],
+     "ensemble": {
+      "mae": 37.938882,
+      "rmse": 52.450663,
+      "bias": -3.898173,
+      "r2": 0.950589
+     },
+     "outside_limits_before_clipping_pct": 5.626456
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.899017,
+     "mse": 3523.595038,
+     "rmse": 59.355622,
+     "nrmse_pct": 8.407312,
+     "bias": 0.965852,
+     "median_ae": 40.282753,
+     "nmae_pct": 6.501277,
+     "explained_variance": 0.934418,
+     "r2": 0.934356,
+     "mae_seed_sd": 0.986309,
+     "single_seed_mae": 45.21543,
+     "seed_maes": [
+      45.21543,
+      45.810133,
+      45.052247,
+      47.541717,
+      45.875557
+     ],
+     "ensemble": {
+      "mae": 45.599443,
+      "rmse": 58.959191,
+      "bias": 0.965852,
+      "r2": 0.935239
+     },
+     "outside_limits_before_clipping_pct": 5.109379,
+     "versus_physics": {
+      "difference": -9.258022,
+      "ci": [
+       -13.382245,
+       -5.240158
+      ],
+      "upper_one_sided_95": -6.041092,
+      "p_value": 0.0005,
+      "standard_error": 2.028661,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.354898,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 44.344477,
+     "mse": 3885.347677,
+     "rmse": 62.327698,
+     "nrmse_pct": 8.828286,
+     "bias": -1.7963,
+     "median_ae": 33.243143,
+     "nmae_pct": 6.281087,
+     "explained_variance": 0.926543,
+     "r2": 0.926394,
+     "mae_seed_sd": 0.771561,
+     "single_seed_mae": 43.397629,
+     "seed_maes": [
+      43.397629,
+      44.283728,
+      43.843105,
+      45.312447,
+      44.885473
+     ],
+     "ensemble": {
+      "mae": 43.903616,
+      "rmse": 61.904145,
+      "bias": -1.7963,
+      "r2": 0.927403
+     },
+     "outside_limits_before_clipping_pct": 4.862682,
+     "versus_physics": {
+      "difference": -4.719346,
+      "ci": [
+       -9.910639,
+       0.277068
+      ],
+      "upper_one_sided_95": -0.480081,
+      "p_value": 0.069465,
+      "standard_error": 2.58838,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.18972,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 1.291877
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "family": "Physics-regularized",
+    "source": "ground",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 30.629256,
+     "mse": 1483.867452,
+     "rmse": 38.520302,
+     "nrmse_pct": 5.456133,
+     "bias": -0.777337,
+     "median_ae": 27.072045,
+     "nmae_pct": 4.338422,
+     "explained_variance": 0.97343,
+     "r2": 0.973349,
+     "mae_seed_sd": 0.196105,
+     "single_seed_mae": 30.898066,
+     "seed_maes": [
+      30.898066,
+      30.633919,
+      30.363867,
+      30.69966,
+      30.550769
+     ],
+     "ensemble": {
+      "mae": 30.326546,
+      "rmse": 38.100909,
+      "bias": -0.777337,
+      "r2": 0.973927
+     },
+     "outside_limits_before_clipping_pct": 1.937587
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 37.857377,
+     "mse": 2242.209224,
+     "rmse": 47.348969,
+     "nrmse_pct": 6.706653,
+     "bias": 3.047105,
+     "median_ae": 34.633024,
+     "nmae_pct": 5.362235,
+     "explained_variance": 0.958467,
+     "r2": 0.958228,
+     "mae_seed_sd": 0.510221,
+     "single_seed_mae": 38.620182,
+     "seed_maes": [
+      38.620182,
+      37.64074,
+      37.255702,
+      38.041569,
+      37.728693
+     ],
+     "ensemble": {
+      "mae": 37.630496,
+      "rmse": 46.98734,
+      "bias": 3.047105,
+      "r2": 0.958869
+     },
+     "outside_limits_before_clipping_pct": 2.278099,
+     "versus_physics": {
+      "difference": -7.007235,
+      "ci": [
+       -8.510784,
+       -5.767452
+      ],
+      "upper_one_sided_95": -5.969988,
+      "p_value": 0.0005,
+      "standard_error": 0.697353,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.630563,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 36.563001,
+     "mse": 2770.059375,
+     "rmse": 52.630952,
+     "nrmse_pct": 7.454809,
+     "bias": -3.450303,
+     "median_ae": 26.194462,
+     "nmae_pct": 5.178895,
+     "explained_variance": 0.947806,
+     "r2": 0.947523,
+     "mae_seed_sd": 0.531881,
+     "single_seed_mae": 36.748715,
+     "seed_maes": [
+      36.748715,
+      37.343897,
+      36.092733,
+      36.5822,
+      36.04746
+     ],
+     "ensemble": {
+      "mae": 36.222188,
+      "rmse": 52.343266,
+      "bias": -3.450303,
+      "r2": 0.948096
+     },
+     "outside_limits_before_clipping_pct": 1.583199,
+     "versus_physics": {
+      "difference": -4.929427,
+      "ci": [
+       -7.30381,
+       -2.431529
+      ],
+      "upper_one_sided_95": -2.772929,
+      "p_value": 0.0005,
+      "standard_error": 1.253067,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.397226,
+      "p_holm": 0.008496
+     }
+    },
+    "train_seconds": 2.264052
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "family": "Physics-regularized",
+    "source": "nasa",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 44.099087,
+     "mse": 4065.229509,
+     "rmse": 63.758024,
+     "nrmse_pct": 9.030882,
+     "bias": 0.682952,
+     "median_ae": 33.139393,
+     "nmae_pct": 6.24633,
+     "explained_variance": 0.927032,
+     "r2": 0.926985,
+     "mae_seed_sd": 0.479128,
+     "single_seed_mae": 44.392816,
+     "seed_maes": [
+      44.392816,
+      43.288002,
+      44.407317,
+      44.03447,
+      44.372832
+     ],
+     "ensemble": {
+      "mae": 43.757861,
+      "rmse": 63.290539,
+      "bias": 0.682952,
+      "r2": 0.928055
+     },
+     "outside_limits_before_clipping_pct": 2.682813
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 53.841398,
+     "mse": 5576.066315,
+     "rmse": 74.671859,
+     "nrmse_pct": 10.576751,
+     "bias": 2.665893,
+     "median_ae": 43.953909,
+     "nmae_pct": 7.62626,
+     "explained_variance": 0.896523,
+     "r2": 0.896119,
+     "mae_seed_sd": 0.297405,
+     "single_seed_mae": 53.827634,
+     "seed_maes": [
+      53.827634,
+      53.358199,
+      53.911877,
+      54.164678,
+      53.944601
+     ],
+     "ensemble": {
+      "mae": 53.564389,
+      "rmse": 74.148502,
+      "bias": 2.665893,
+      "r2": 0.897573
+     },
+     "outside_limits_before_clipping_pct": 2.152376,
+     "versus_physics": {
+      "difference": -7.18981,
+      "ci": [
+       -11.230294,
+       -3.298324
+      ],
+      "upper_one_sided_95": -3.968122,
+      "p_value": 0.001,
+      "standard_error": 1.995769,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.278945,
+      "p_holm": 0.016992
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 55.976884,
+     "mse": 5960.576905,
+     "rmse": 77.202684,
+     "nrmse_pct": 10.935224,
+     "bias": -9.138948,
+     "median_ae": 43.077883,
+     "nmae_pct": 7.928737,
+     "explained_variance": 0.888845,
+     "r2": 0.88708,
+     "mae_seed_sd": 0.955494,
+     "single_seed_mae": 57.119932,
+     "seed_maes": [
+      57.119932,
+      55.355162,
+      55.48394,
+      55.036579,
+      56.888808
+     ],
+     "ensemble": {
+      "mae": 55.65845,
+      "rmse": 76.628968,
+      "bias": -9.138948,
+      "r2": 0.888758
+     },
+     "outside_limits_before_clipping_pct": 1.701669,
+     "versus_physics": {
+      "difference": -0.216074,
+      "ci": [
+       -5.793297,
+       5.06045
+      ],
+      "upper_one_sided_95": 4.284497,
+      "p_value": 0.929035,
+      "standard_error": 2.758424,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": 0.029655,
+      "p_holm": 1.0
+     }
+    },
+    "train_seconds": 3.557915
+   },
+   {
+    "model": "physics_mlp",
+    "name": "Physics-regularized neural network",
+    "family": "Physics-regularized",
+    "source": "nsrdb",
+    "seeds": 5,
+    "validation": {
+     "n": 2147.0,
+     "mae": 37.911157,
+     "mse": 2800.757976,
+     "rmse": 52.921774,
+     "nrmse_pct": 7.496002,
+     "bias": -0.340328,
+     "median_ae": 31.110304,
+     "nmae_pct": 5.369852,
+     "explained_variance": 0.949769,
+     "r2": 0.949696,
+     "mae_seed_sd": 0.424243,
+     "single_seed_mae": 37.574928,
+     "seed_maes": [
+      37.574928,
+      38.325681,
+      38.293059,
+      37.378315,
+      37.983801
+     ],
+     "ensemble": {
+      "mae": 37.660476,
+      "rmse": 52.620687,
+      "bias": -0.340328,
+      "r2": 0.950268
+     },
+     "outside_limits_before_clipping_pct": 3.530508
+    },
+    "test": {
+     "n": 3977.0,
+     "mae": 45.725711,
+     "mse": 3510.316063,
+     "rmse": 59.243331,
+     "nrmse_pct": 8.391407,
+     "bias": 3.662182,
+     "median_ae": 40.076337,
+     "nmae_pct": 6.47673,
+     "explained_variance": 0.934979,
+     "r2": 0.934604,
+     "mae_seed_sd": 0.552038,
+     "single_seed_mae": 44.97255,
+     "seed_maes": [
+      44.97255,
+      45.847199,
+      46.0527,
+      45.386306,
+      46.369802
+     ],
+     "ensemble": {
+      "mae": 45.497811,
+      "rmse": 58.943186,
+      "bias": 3.662182,
+      "r2": 0.935275
+     },
+     "outside_limits_before_clipping_pct": 2.896656,
+     "versus_physics": {
+      "difference": -9.431327,
+      "ci": [
+       -13.364637,
+       -5.604698
+      ],
+      "upper_one_sided_95": -6.326062,
+      "p_value": 0.0005,
+      "standard_error": 1.941339,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.384311,
+      "p_holm": 0.008496
+     }
+    },
+    "unseen": {
+     "n": 3714.0,
+     "mae": 43.318536,
+     "mse": 3856.457469,
+     "rmse": 62.098252,
+     "nrmse_pct": 8.795786,
+     "bias": 0.709444,
+     "median_ae": 31.497576,
+     "nmae_pct": 6.13577,
+     "explained_variance": 0.927079,
+     "r2": 0.926942,
+     "mae_seed_sd": 0.236353,
+     "single_seed_mae": 43.50476,
+     "seed_maes": [
+      43.50476,
+      43.482102,
+      43.45156,
+      42.959301,
+      43.194957
+     ],
+     "ensemble": {
+      "mae": 42.976872,
+      "rmse": 61.798126,
+      "bias": 0.709444,
+      "r2": 0.927651
+     },
+     "outside_limits_before_clipping_pct": 2.703285,
+     "versus_physics": {
+      "difference": -5.745287,
+      "ci": [
+       -10.753389,
+       -0.927178
+      ],
+      "upper_one_sided_95": -1.648182,
+      "p_value": 0.022489,
+      "standard_error": 2.507309,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       1
+      ],
+      "effect_size_daily": -0.247374,
+      "p_holm": 0.382309
+     }
+    },
+    "train_seconds": 2.330423
+   }
+  ],
+  "best_on_validation": {
+   "ground": "hybrid_mlp",
+   "nasa": "mlp",
+   "nsrdb": "physics_mlp"
+  },
+  "paired": {
+   "hybrid_xgboost vs xgboost": {
+    "question": "Does adding physics help XGBoost?",
+    "ground": {
+     "test": {
+      "difference": -0.925764,
+      "ci": [
+       -1.866997,
+       -0.005259
+      ],
+      "upper_one_sided_95": -0.130648,
+      "p_value": 0.051974,
+      "standard_error": 0.486257,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.127911
+     },
+     "unseen": {
+      "difference": -1.5601,
+      "ci": [
+       -2.644958,
+       -0.654059
+      ],
+      "upper_one_sided_95": -0.763539,
+      "p_value": 0.002499,
+      "standard_error": 0.513154,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.285747
+     }
+    },
+    "nasa": {
+     "test": {
+      "difference": -1.46289,
+      "ci": [
+       -2.187254,
+       -0.773333
+      ],
+      "upper_one_sided_95": -0.85963,
+      "p_value": 0.0005,
+      "standard_error": 0.35837,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.247027
+     },
+     "unseen": {
+      "difference": -1.247369,
+      "ci": [
+       -2.268209,
+       -0.307062
+      ],
+      "upper_one_sided_95": -0.496223,
+      "p_value": 0.010995,
+      "standard_error": 0.501066,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.237006
+     }
+    },
+    "nsrdb": {
+     "test": {
+      "difference": -1.027361,
+      "ci": [
+       -1.701262,
+       -0.304459
+      ],
+      "upper_one_sided_95": -0.410199,
+      "p_value": 0.005997,
+      "standard_error": 0.360498,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.157771
+     },
+     "unseen": {
+      "difference": -1.473355,
+      "ci": [
+       -2.376043,
+       -0.743381
+      ],
+      "upper_one_sided_95": -0.85099,
+      "p_value": 0.001,
+      "standard_error": 0.41213,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.314005
+     }
+    }
+   },
+   "hybrid_forest vs forest": {
+    "question": "Does adding physics help a random forest?",
+    "ground": {
+     "test": {
+      "difference": -0.661465,
+      "ci": [
+       -1.273745,
+       -0.014644
+      ],
+      "upper_one_sided_95": -0.118995,
+      "p_value": 0.041979,
+      "standard_error": 0.321631,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.122238
+     },
+     "unseen": {
+      "difference": -1.035945,
+      "ci": [
+       -1.618188,
+       -0.465092
+      ],
+      "upper_one_sided_95": -0.543455,
+      "p_value": 0.001999,
+      "standard_error": 0.300355,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.256655
+     }
+    },
+    "nasa": {
+     "test": {
+      "difference": -0.59623,
+      "ci": [
+       -1.139256,
+       0.039201
+      ],
+      "upper_one_sided_95": -0.043292,
+      "p_value": 0.048476,
+      "standard_error": 0.29607,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.136384
+     },
+     "unseen": {
+      "difference": -0.317405,
+      "ci": [
+       -0.994739,
+       0.344644
+      ],
+      "upper_one_sided_95": 0.233556,
+      "p_value": 0.336332,
+      "standard_error": 0.338301,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.094182
+     }
+    },
+    "nsrdb": {
+     "test": {
+      "difference": -0.990584,
+      "ci": [
+       -1.438537,
+       -0.546665
+      ],
+      "upper_one_sided_95": -0.608586,
+      "p_value": 0.0005,
+      "standard_error": 0.227231,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.235358
+     },
+     "unseen": {
+      "difference": -0.714931,
+      "ci": [
+       -1.360863,
+       -0.022313
+      ],
+      "upper_one_sided_95": -0.154723,
+      "p_value": 0.037981,
+      "standard_error": 0.335385,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.17119
+     }
+    }
+   },
+   "hybrid_ridge vs ridge": {
+    "question": "Does adding physics help ridge regression?",
+    "ground": {
+     "test": {
+      "difference": -2.511269,
+      "ci": [
+       -3.192361,
+       -1.729913
+      ],
+      "upper_one_sided_95": -1.862542,
+      "p_value": 0.0005,
+      "standard_error": 0.37456,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.448727
+     },
+     "unseen": {
+      "difference": -2.88097,
+      "ci": [
+       -3.89338,
+       -1.940208
+      ],
+      "upper_one_sided_95": -2.075598,
+      "p_value": 0.0005,
+      "standard_error": 0.50356,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.601624
+     }
+    },
+    "nasa": {
+     "test": {
+      "difference": -12.497857,
+      "ci": [
+       -16.536889,
+       -8.089644
+      ],
+      "upper_one_sided_95": -8.701216,
+      "p_value": 0.0005,
+      "standard_error": 2.161151,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.639303
+     },
+     "unseen": {
+      "difference": -9.614594,
+      "ci": [
+       -13.247567,
+       -5.391849
+      ],
+      "upper_one_sided_95": -5.924032,
+      "p_value": 0.0005,
+      "standard_error": 1.976299,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.570473
+     }
+    },
+    "nsrdb": {
+     "test": {
+      "difference": -10.213354,
+      "ci": [
+       -13.593802,
+       -6.567979
+      ],
+      "upper_one_sided_95": -7.079176,
+      "p_value": 0.0005,
+      "standard_error": 1.772729,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.600208
+     },
+     "unseen": {
+      "difference": -7.341976,
+      "ci": [
+       -10.527387,
+       -3.708332
+      ],
+      "upper_one_sided_95": -4.057175,
+      "p_value": 0.0005,
+      "standard_error": 1.736417,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       1,
+       1
+      ],
+      "effect_size_daily": -0.508929
+     }
+    }
+   },
+   "hybrid_lightgbm vs lightgbm": {
+    "question": "Does adding physics help LightGBM?",
+    "ground": {
+     "test": {
+      "difference": -0.855984,
+      "ci": [
+       -1.626932,
+       -0.080248
+      ],
+      "upper_one_sided_95": -0.220023,
+      "p_value": 0.030985,
+      "standard_error": 0.393082,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.143647
+     },
+     "unseen": {
+      "difference": -1.588117,
+      "ci": [
+       -2.544971,
+       -0.707643
+      ],
+      "upper_one_sided_95": -0.841124,
+      "p_value": 0.001,
+      "standard_error": 0.475934,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.300494
+     }
+    },
+    "nasa": {
+     "test": {
+      "difference": -1.705782,
+      "ci": [
+       -2.448514,
+       -0.94971
+      ],
+      "upper_one_sided_95": -1.059847,
+      "p_value": 0.0005,
+      "standard_error": 0.388029,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.269974
+     },
+     "unseen": {
+      "difference": -1.345985,
+      "ci": [
+       -2.432837,
+       -0.375644
+      ],
+      "upper_one_sided_95": -0.549725,
+      "p_value": 0.010995,
+      "standard_error": 0.525032,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.246252
+     }
+    },
+    "nsrdb": {
+     "test": {
+      "difference": -1.462709,
+      "ci": [
+       -2.122164,
+       -0.749009
+      ],
+      "upper_one_sided_95": -0.857655,
+      "p_value": 0.0005,
+      "standard_error": 0.352281,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.262624
+     },
+     "unseen": {
+      "difference": -1.498035,
+      "ci": [
+       -2.264203,
+       -0.840868
+      ],
+      "upper_one_sided_95": -0.935462,
+      "p_value": 0.0005,
+      "standard_error": 0.365068,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.325069
+     }
+    }
+   },
+   "hybrid_mlp vs mlp": {
+    "question": "Does residual learning help the neural network?",
+    "ground": {
+     "test": {
+      "difference": -1.21539,
+      "ci": [
+       -1.720894,
+       -0.786107
+      ],
+      "upper_one_sided_95": -0.849434,
+      "p_value": 0.0005,
+      "standard_error": 0.235547,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.46041
+     },
+     "unseen": {
+      "difference": -0.709696,
+      "ci": [
+       -1.138351,
+       -0.295405
+      ],
+      "upper_one_sided_95": -0.354395,
+      "p_value": 0.001,
+      "standard_error": 0.218526,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.324039
+     }
+    },
+    "nasa": {
+     "test": {
+      "difference": 0.331049,
+      "ci": [
+       -0.193473,
+       0.857667
+      ],
+      "upper_one_sided_95": 0.773782,
+      "p_value": 0.24038,
+      "standard_error": 0.273866,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": 0.119056
+     },
+     "unseen": {
+      "difference": 0.771576,
+      "ci": [
+       0.101559,
+       1.36184
+      ],
+      "upper_one_sided_95": 1.243047,
+      "p_value": 0.013993,
+      "standard_error": 0.31629,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": 0.221718
+     }
+    },
+    "nsrdb": {
+     "test": {
+      "difference": 0.860579,
+      "ci": [
+       0.479399,
+       1.20971
+      ],
+      "upper_one_sided_95": 1.164889,
+      "p_value": 0.0005,
+      "standard_error": 0.188609,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": 0.333225
+     },
+     "unseen": {
+      "difference": 0.721942,
+      "ci": [
+       0.299484,
+       1.16418
+      ],
+      "upper_one_sided_95": 1.078511,
+      "p_value": 0.001499,
+      "standard_error": 0.219786,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": 0.249212
+     }
+    }
+   },
+   "physics_mlp vs mlp": {
+    "question": "Do physics penalties help the neural network?",
+    "ground": {
+     "test": {
+      "difference": -0.644365,
+      "ci": [
+       -0.917794,
+       -0.366222
+      ],
+      "upper_one_sided_95": -0.412129,
+      "p_value": 0.0005,
+      "standard_error": 0.140811,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.340972
+     },
+     "unseen": {
+      "difference": -0.862349,
+      "ci": [
+       -1.252923,
+       -0.492656
+      ],
+      "upper_one_sided_95": -0.548938,
+      "p_value": 0.0005,
+      "standard_error": 0.19508,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.475067
+     }
+    },
+    "nasa": {
+     "test": {
+      "difference": -0.754287,
+      "ci": [
+       -1.274642,
+       -0.209972
+      ],
+      "upper_one_sided_95": -0.292942,
+      "p_value": 0.005997,
+      "standard_error": 0.271169,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.200936
+     },
+     "unseen": {
+      "difference": 0.092437,
+      "ci": [
+       -0.439407,
+       0.665002
+      ],
+      "upper_one_sided_95": 0.576681,
+      "p_value": 0.750125,
+      "standard_error": 0.2861,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": 0.002691
+     }
+    },
+    "nsrdb": {
+     "test": {
+      "difference": 0.687273,
+      "ci": [
+       0.314896,
+       0.988564
+      ],
+      "upper_one_sided_95": 0.937653,
+      "p_value": 0.0005,
+      "standard_error": 0.173611,
+      "hours": 3977,
+      "days": 365,
+      "observed_days": 337,
+      "block_days": 7,
+      "blocks": 53,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": 0.280983
+     },
+     "unseen": {
+      "difference": -0.303999,
+      "ci": [
+       -0.774658,
+       0.139098
+      ],
+      "upper_one_sided_95": 0.058243,
+      "p_value": 0.191904,
+      "standard_error": 0.233348,
+      "hours": 3714,
+      "days": 304,
+      "observed_days": 303,
+      "block_days": 7,
+      "blocks": 44,
+      "resamples": 2000,
+      "covers": "time",
+      "seeds": [
+       5,
+       5
+      ],
+      "effect_size_daily": -0.075521
+     }
+    }
+   }
+  },
+  "hours": {
+   "validation": 2147,
+   "test": 3977,
+   "unseen": 3714
+  },
+  "coverage": {
+   "test": {
+    "calendar_days": 365,
+    "complete_days": 234,
+    "partial_days": 103,
+    "days_without_match": 28,
+    "daylight_hours": 4441,
+    "matched_hours": 3977,
+    "strict_hours": 2596,
+    "hours_excluded": 464,
+    "coverage_pct": 89.551903,
+    "by_season_pct": {
+     "Autumn": 93.768546,
+     "Spring": 91.687448,
+     "Summer": 88.429119,
+     "Winter": 83.73102
+    },
+    "missing_by_source_hours": {
+     "meter": 0,
+     "ground": 464,
+     "nasa": 0,
+     "nsrdb": 0
+    }
+   },
+   "unseen": {
+    "calendar_days": 304,
+    "complete_days": 209,
+    "partial_days": 94,
+    "days_without_match": 1,
+    "daylight_hours": 3830,
+    "matched_hours": 3714,
+    "strict_hours": 3244,
+    "hours_excluded": 116,
+    "coverage_pct": 96.971279,
+    "by_season_pct": {
+     "Autumn": 97.609001,
+     "Spring": 96.505824,
+     "Summer": 97.854406,
+     "Winter": 95.261438
+    },
+    "missing_by_source_hours": {
+     "meter": 14,
+     "ground": 102,
+     "nasa": 0,
+     "nsrdb": 0
+    }
+   }
+  },
+  "nrmse_denominator_kw": 706.0,
+  "seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "estimand": "Expected loss over random seeds: for every hour, the mean of the seeds' absolute errors. Intervals cover variation over time (7-day calendar blocks). single_seed and ensemble are different quantities."
+ },
+ "manifest": {
+  "experiment_id": "E03",
+  "experiment_name": "All models on all sources",
+  "run_id": "20261230T115921Z-746b33a5",
+  "created_at_utc": "2026-12-30T11:59:21+00:00",
+  "git_commit": "c0fd893f8eaaef5936a4bda49f9d2146b87c5082",
+  "git_dirty": false,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E03",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "746b33a59be6abebc3fc2db20dfa344676ab581f9956946070b5550852b497ea",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 216.6,
+  "result_sha256": "943b7f8bc7f85eb8992207c1f1b1a9bf1754138cc8c0a9ea72c5081a4870b68b",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "422632ad0191c2d2c5ec15b00222b4d69aa091cee33c4b31746c3ef87bd6361e",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "dcb0a6ec6b3d6995d0f1b1a02c4c87ab273ec28700a8cdc0507bb16e40c45de7",
+   "predictions.csv.gz": "fa9abdb84bb02fb07dd0afe5a24b5bfc04de31fc4baa51c2294fbad4aa4c36cb"
+  },
+  "experiment_code_hash": "3ac1dddfaeaa612dfb87ae9b7e597feea64f379d389ed8e0690b897e88566b3f",
+  "experiment_code_hash_note": "calculated afterwards from commit c0fd893f, whose code matches source_code_hash"
+ }
+}

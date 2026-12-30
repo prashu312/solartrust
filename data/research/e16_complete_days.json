@@ -1,0 +1,954 @@
+{
+ "experiment": "e16_complete_days",
+ "title": "Complete against partial days",
+ "code_version": "1.0.0+f911d08e4c",
+ "dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+ "split": {
+  "train": [
+   "2019-01-01",
+   "2021-01-01"
+  ],
+  "validation": [
+   "2021-01-01",
+   "2021-07-01"
+  ],
+  "calibration": [
+   "2021-07-01",
+   "2022-01-01"
+  ],
+  "test": [
+   "2022-01-01",
+   "2023-01-01"
+  ],
+  "unseen": [
+   "2023-01-01",
+   "2023-11-01"
+  ]
+ },
+ "seconds": 2.0,
+ "result": {
+  "cohorts": {
+   "all": "All matched daylight hours",
+   "strict": "Without provider-filled samples",
+   "complete": "Complete days only",
+   "cov90": "Days with at least 90% coverage",
+   "cov80": "Days with at least 80% coverage"
+  },
+  "results": {
+   "all": {
+    "test": {
+     "hours": 3977,
+     "days": 337,
+     "nsrdb": {
+      "ground_mae": 36.397048,
+      "satellite_mae": 45.725711,
+      "extra_error": {
+       "difference": 9.328664,
+       "ci": [
+        6.119636,
+        12.35488
+       ],
+       "upper_one_sided_95": 11.78771,
+       "p_value": 0.0005,
+       "standard_error": 1.586393,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 36.397048,
+      "satellite_mae": 53.841398,
+      "extra_error": {
+       "difference": 17.44435,
+       "ci": [
+        12.806771,
+        21.883314
+       ],
+       "upper_one_sided_95": 21.036016,
+       "p_value": 0.0005,
+       "standard_error": 2.287383,
+       "hours": 3977,
+       "days": 365,
+       "observed_days": 337,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    },
+    "unseen": {
+     "hours": 3714,
+     "days": 303,
+     "nsrdb": {
+      "ground_mae": 35.062551,
+      "satellite_mae": 43.318536,
+      "extra_error": {
+       "difference": 8.255985,
+       "ci": [
+        5.416877,
+        11.0982
+       ],
+       "upper_one_sided_95": 10.505572,
+       "p_value": 0.0005,
+       "standard_error": 1.427767,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 35.062551,
+      "satellite_mae": 55.976884,
+      "extra_error": {
+       "difference": 20.914333,
+       "ci": [
+        16.575346,
+        25.507072
+       ],
+       "upper_one_sided_95": 24.728171,
+       "p_value": 0.0005,
+       "standard_error": 2.362321,
+       "hours": 3714,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    }
+   },
+   "strict": {
+    "test": {
+     "hours": 2596,
+     "days": 319,
+     "nsrdb": {
+      "ground_mae": 38.003664,
+      "satellite_mae": 44.59905,
+      "extra_error": {
+       "difference": 6.595385,
+       "ci": [
+        3.316893,
+        9.896939
+       ],
+       "upper_one_sided_95": 9.261848,
+       "p_value": 0.001,
+       "standard_error": 1.671002,
+       "hours": 2596,
+       "days": 365,
+       "observed_days": 319,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 38.003664,
+      "satellite_mae": 52.39585,
+      "extra_error": {
+       "difference": 14.392186,
+       "ci": [
+        8.743177,
+        19.718545
+       ],
+       "upper_one_sided_95": 18.773194,
+       "p_value": 0.0005,
+       "standard_error": 2.742744,
+       "hours": 2596,
+       "days": 365,
+       "observed_days": 319,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    },
+    "unseen": {
+     "hours": 3244,
+     "days": 303,
+     "nsrdb": {
+      "ground_mae": 37.227722,
+      "satellite_mae": 45.684636,
+      "extra_error": {
+       "difference": 8.456914,
+       "ci": [
+        5.361253,
+        11.575188
+       ],
+       "upper_one_sided_95": 10.881144,
+       "p_value": 0.0005,
+       "standard_error": 1.560615,
+       "hours": 3244,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 37.227722,
+      "satellite_mae": 59.105515,
+      "extra_error": {
+       "difference": 21.877793,
+       "ci": [
+        16.925643,
+        27.308916
+       ],
+       "upper_one_sided_95": 26.380883,
+       "p_value": 0.0005,
+       "standard_error": 2.675659,
+       "hours": 3244,
+       "days": 304,
+       "observed_days": 303,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    }
+   },
+   "complete": {
+    "test": {
+     "hours": 2884,
+     "days": 234,
+     "nsrdb": {
+      "ground_mae": 35.925816,
+      "satellite_mae": 45.68325,
+      "extra_error": {
+       "difference": 9.757434,
+       "ci": [
+        6.275041,
+        13.291583
+       ],
+       "upper_one_sided_95": 12.716506,
+       "p_value": 0.0005,
+       "standard_error": 1.782831,
+       "hours": 2884,
+       "days": 365,
+       "observed_days": 234,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 35.925816,
+      "satellite_mae": 51.60608,
+      "extra_error": {
+       "difference": 15.680264,
+       "ci": [
+        10.896362,
+        20.468099
+       ],
+       "upper_one_sided_95": 19.755004,
+       "p_value": 0.0005,
+       "standard_error": 2.425658,
+       "hours": 2884,
+       "days": 365,
+       "observed_days": 234,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    },
+    "unseen": {
+     "hours": 2692,
+     "days": 209,
+     "nsrdb": {
+      "ground_mae": 38.914544,
+      "satellite_mae": 44.071369,
+      "extra_error": {
+       "difference": 5.156824,
+       "ci": [
+        2.488927,
+        7.730278
+       ],
+       "upper_one_sided_95": 7.335792,
+       "p_value": 0.001,
+       "standard_error": 1.37819,
+       "hours": 2692,
+       "days": 304,
+       "observed_days": 209,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 38.914544,
+      "satellite_mae": 55.138767,
+      "extra_error": {
+       "difference": 16.224223,
+       "ci": [
+        11.797324,
+        20.881505
+       ],
+       "upper_one_sided_95": 20.228671,
+       "p_value": 0.0005,
+       "standard_error": 2.34184,
+       "hours": 2692,
+       "days": 304,
+       "observed_days": 209,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    }
+   },
+   "cov90": {
+    "test": {
+     "hours": 3880,
+     "days": 326,
+     "nsrdb": {
+      "ground_mae": 36.066421,
+      "satellite_mae": 45.503143,
+      "extra_error": {
+       "difference": 9.436722,
+       "ci": [
+        6.170003,
+        12.497092
+       ],
+       "upper_one_sided_95": 11.939373,
+       "p_value": 0.0005,
+       "standard_error": 1.613109,
+       "hours": 3880,
+       "days": 365,
+       "observed_days": 326,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 36.066421,
+      "satellite_mae": 53.698333,
+      "extra_error": {
+       "difference": 17.631912,
+       "ci": [
+        12.899702,
+        22.179109
+       ],
+       "upper_one_sided_95": 21.256495,
+       "p_value": 0.0005,
+       "standard_error": 2.309725,
+       "hours": 3880,
+       "days": 365,
+       "observed_days": 326,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    },
+    "unseen": {
+     "hours": 3676,
+     "days": 299,
+     "nsrdb": {
+      "ground_mae": 35.081534,
+      "satellite_mae": 42.91645,
+      "extra_error": {
+       "difference": 7.834916,
+       "ci": [
+        5.212403,
+        10.309122
+       ],
+       "upper_one_sided_95": 9.803785,
+       "p_value": 0.0005,
+       "standard_error": 1.291358,
+       "hours": 3676,
+       "days": 304,
+       "observed_days": 299,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 35.081534,
+      "satellite_mae": 55.914784,
+      "extra_error": {
+       "difference": 20.83325,
+       "ci": [
+        16.544245,
+        25.445287
+       ],
+       "upper_one_sided_95": 24.645501,
+       "p_value": 0.0005,
+       "standard_error": 2.335974,
+       "hours": 3676,
+       "days": 304,
+       "observed_days": 299,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    }
+   },
+   "cov80": {
+    "test": {
+     "hours": 3931,
+     "days": 331,
+     "nsrdb": {
+      "ground_mae": 36.12259,
+      "satellite_mae": 45.439241,
+      "extra_error": {
+       "difference": 9.31665,
+       "ci": [
+        6.10921,
+        12.353726
+       ],
+       "upper_one_sided_95": 11.780105,
+       "p_value": 0.0005,
+       "standard_error": 1.600211,
+       "hours": 3931,
+       "days": 365,
+       "observed_days": 331,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 36.12259,
+      "satellite_mae": 53.528852,
+      "extra_error": {
+       "difference": 17.406262,
+       "ci": [
+        12.692236,
+        21.925647
+       ],
+       "upper_one_sided_95": 21.020733,
+       "p_value": 0.0005,
+       "standard_error": 2.307458,
+       "hours": 3931,
+       "days": 365,
+       "observed_days": 331,
+       "block_days": 7,
+       "blocks": 53,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    },
+    "unseen": {
+     "hours": 3706,
+     "days": 302,
+     "nsrdb": {
+      "ground_mae": 35.045246,
+      "satellite_mae": 43.353772,
+      "extra_error": {
+       "difference": 8.308526,
+       "ci": [
+        5.451792,
+        11.136953
+       ],
+       "upper_one_sided_95": 10.53462,
+       "p_value": 0.0005,
+       "standard_error": 1.432989,
+       "hours": 3706,
+       "days": 304,
+       "observed_days": 302,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": true
+     },
+     "nasa": {
+      "ground_mae": 35.045246,
+      "satellite_mae": 56.034323,
+      "extra_error": {
+       "difference": 20.989077,
+       "ci": [
+        16.599088,
+        25.592314
+       ],
+       "upper_one_sided_95": 24.824932,
+       "p_value": 0.0005,
+       "standard_error": 2.357453,
+       "hours": 3706,
+       "days": 304,
+       "observed_days": 302,
+       "block_days": 7,
+       "blocks": 44,
+       "resamples": 2000,
+       "covers": "time",
+       "seeds": [
+        5,
+        5
+       ]
+      },
+      "non_inferior": false
+     }
+    }
+   }
+  },
+  "coverage": {
+   "test": {
+    "calendar_days": 365,
+    "complete_days": 234,
+    "partial_days": 103,
+    "days_without_match": 28,
+    "daylight_hours": 4441,
+    "matched_hours": 3977,
+    "strict_hours": 2596,
+    "hours_excluded": 464,
+    "coverage_pct": 89.551903,
+    "by_season_pct": {
+     "Autumn": 93.768546,
+     "Spring": 91.687448,
+     "Summer": 88.429119,
+     "Winter": 83.73102
+    },
+    "missing_by_source_hours": {
+     "meter": 0,
+     "ground": 464,
+     "nasa": 0,
+     "nsrdb": 0
+    }
+   },
+   "unseen": {
+    "calendar_days": 304,
+    "complete_days": 209,
+    "partial_days": 94,
+    "days_without_match": 1,
+    "daylight_hours": 3830,
+    "matched_hours": 3714,
+    "strict_hours": 3244,
+    "hours_excluded": 116,
+    "coverage_pct": 96.971279,
+    "by_season_pct": {
+     "Autumn": 97.609001,
+     "Spring": 96.505824,
+     "Summer": 97.854406,
+     "Winter": 95.261438
+    },
+    "missing_by_source_hours": {
+     "meter": 14,
+     "ground": 102,
+     "nasa": 0,
+     "nsrdb": 0
+    }
+   }
+  },
+  "missingness": {
+   "test": {
+    "sun": {
+     "complete_days_mean": 528.429305,
+     "incomplete_days_mean": 481.044755,
+     "standardized_difference": -0.361317
+    },
+    "clear": {
+     "complete_days_mean": 0.915932,
+     "incomplete_days_mean": 0.850024,
+     "standardized_difference": -0.379878
+    },
+    "temp": {
+     "complete_days_mean": 22.427627,
+     "incomplete_days_mean": 19.681856,
+     "standardized_difference": -0.310484
+    },
+    "meter": {
+     "complete_days_mean": 334.387027,
+     "incomplete_days_mean": 261.866303,
+     "standardized_difference": -0.640021
+    }
+   },
+   "unseen": {
+    "sun": {
+     "complete_days_mean": 536.293674,
+     "incomplete_days_mean": 421.57635,
+     "standardized_difference": -0.786556
+    },
+    "clear": {
+     "complete_days_mean": 0.913719,
+     "incomplete_days_mean": 0.768742,
+     "standardized_difference": -0.704032
+    },
+    "temp": {
+     "complete_days_mean": 22.192325,
+     "incomplete_days_mean": 18.394894,
+     "standardized_difference": -0.42206
+    },
+    "meter": {
+     "complete_days_mean": 338.992981,
+     "incomplete_days_mean": 278.573459,
+     "standardized_difference": -0.576615
+    }
+   }
+  },
+  "daily_energy": {
+   "test": {
+    "complete_days": 234,
+    "mean_daily_energy_kwh": 4106.377093,
+    "mae_kwh": {
+     "ground": 401.03434,
+     "nasa": 507.416982,
+     "nsrdb": 462.134502
+    }
+   },
+   "unseen": {
+    "complete_days": 209,
+    "mean_daily_energy_kwh": 4338.008803,
+    "mae_kwh": {
+     "ground": 456.16733,
+     "nasa": 565.665315,
+     "nsrdb": 461.828155
+    }
+   }
+  },
+  "note": "A standardized difference beyond about 0.2 means that incomplete days are not like complete ones, so missing data cannot be treated as random."
+ },
+ "manifest": {
+  "experiment_id": "E16",
+  "experiment_name": "Complete against partial days",
+  "run_id": "20261230T113523Z-7b5256d3",
+  "created_at_utc": "2026-12-30T11:35:23+00:00",
+  "git_commit": "8bed356f9f3e7998c19820f03f01def2d67382a0",
+  "git_dirty": true,
+  "source_code_hash": "81015d73c363b505bc9666361605b4e767185aa10c681355348d81e64af0a1e7",
+  "program_version": "1.0.0+f911d08e4c",
+  "dataset_version": "PVDAQ 2107, 2019-2023",
+  "primary_dataset_sha256": "8bb84a84c6b26efee9d0fb4cb0fbad1557f5e438dcdda99b7e07d87dea342c94",
+  "holdout_dataset_sha256": "a491820212ff6f50468a54382d2a02708c225c0c7fc510ec834c3183bd1d0b69",
+  "blind_dataset_sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+  "processed_dataset_sha256": "b4b05b498929f240a071be191b1c0b74d5c5474e62ff3f729c889402ffb69785",
+  "feature_schema_hash": "4f07542a2203bed4478d72a1b53b7302e5dd5c654a5b6e81ec024d0169bcfee4",
+  "configuration": {
+   "experiment": "E16",
+   "split": {
+    "train": [
+     "2019-01-01",
+     "2021-01-01"
+    ],
+    "validation": [
+     "2021-01-01",
+     "2021-07-01"
+    ],
+    "calibration": [
+     "2021-07-01",
+     "2022-01-01"
+    ],
+    "test": [
+     "2022-01-01",
+     "2023-01-01"
+    ],
+    "unseen": [
+     "2023-01-01",
+     "2023-11-01"
+    ]
+   },
+   "exclusion": "neutral",
+   "seeds": [
+    20240611,
+    1,
+    2,
+    3,
+    4
+   ],
+   "defaults": {
+    "ridge": {
+     "alpha": 1.0
+    },
+    "hybrid_ridge": {
+     "alpha": 1.0
+    },
+    "forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.6
+    },
+    "hybrid_forest": {
+     "n_estimators": 200,
+     "min_samples_leaf": 8,
+     "max_features": 0.5
+    },
+    "xgboost": {
+     "n_estimators": 400,
+     "max_depth": 5,
+     "learning_rate": 0.04,
+     "min_child_weight": 10,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_xgboost": {
+     "n_estimators": 300,
+     "max_depth": 4,
+     "learning_rate": 0.04,
+     "min_child_weight": 20,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "elastic": {
+     "alpha": 0.001,
+     "l1_ratio": 0.5
+    },
+    "extra_trees": {
+     "n_estimators": 200,
+     "min_samples_leaf": 5,
+     "max_features": 0.8
+    },
+    "hist_gb": {
+     "max_iter": 300,
+     "learning_rate": 0.05,
+     "max_leaf_nodes": 31,
+     "min_samples_leaf": 30,
+     "l2_regularization": 1.0
+    },
+    "lightgbm": {
+     "n_estimators": 400,
+     "num_leaves": 31,
+     "learning_rate": 0.04,
+     "min_child_samples": 30,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 2.0
+    },
+    "hybrid_lightgbm": {
+     "n_estimators": 300,
+     "num_leaves": 15,
+     "learning_rate": 0.04,
+     "min_child_samples": 40,
+     "subsample": 0.8,
+     "colsample_bytree": 0.8,
+     "reg_lambda": 4.0
+    },
+    "catboost": {
+     "iterations": 500,
+     "depth": 6,
+     "learning_rate": 0.05,
+     "l2_leaf_reg": 3.0
+    },
+    "hybrid_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "svr": {
+     "C": 3.0,
+     "epsilon": 0.04,
+     "gamma": "scale"
+    },
+    "mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.0,
+     "w_nonneg": 0.0,
+     "w_capacity": 0.0,
+     "w_night": 0.0
+    },
+    "physics_mlp": {
+     "hidden": 64,
+     "layers": 2,
+     "epochs": 80,
+     "lr": 0.002,
+     "batch": 256,
+     "dropout": 0.0,
+     "patience": 12,
+     "w_physics": 0.1,
+     "w_nonneg": 1.0,
+     "w_capacity": 1.0,
+     "w_night": 0.1
+    }
+   },
+   "ac_limit_kw": 706.0,
+   "site": "Site(latitude=38.996306, longitude=-122.134111, dc_kwp=892.8, ac_limit_kw=706.0, tilt=25, azimuth=180, mounting='open_rack', gamma_pdc=-0.0044, inverter_efficiency=0.96, albedo=0.2, altitude=60.0, losses=(('availability', 0.0), ('connections', 0.5), ('lid', 1.5), ('mismatch', 2.0), ('nameplate', 1.0), ('shading', 1.0), ('soiling', 2.0), ('wiring', 2.0)), transposition='haydavies', decomposition='erbs', cell_model='sapm')"
+  },
+  "configuration_hash": "7b5256d34dfbb161d67ff6cdda59fcfd60737b762e36216d15dafafa57b51167",
+  "protocol_version": "2",
+  "random_seeds": [
+   20240611,
+   1,
+   2,
+   3,
+   4
+  ],
+  "training_period": {
+   "from": "2019-01-01",
+   "to": "2021-01-01"
+  },
+  "validation_period": {
+   "from": "2021-01-01",
+   "to": "2021-07-01"
+  },
+  "calibration_period": {
+   "from": "2021-07-01",
+   "to": "2022-01-01"
+  },
+  "test_period": {
+   "from": "2022-01-01",
+   "to": "2023-01-01"
+  },
+  "holdout_period": {
+   "from": "2023-01-01",
+   "to": "2023-11-01"
+  },
+  "python_version": "3.12.16",
+  "dependency_versions": {
+   "numpy": "2.5.5",
+   "pandas": "2.3.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.10.0",
+   "xgboost": "3.5.0",
+   "lightgbm": "4.7.0",
+   "catboost": "1.2.10",
+   "torch": "2.16.0",
+   "pvlib": "0.16.2",
+   "statsmodels": "0.15.0",
+   "river": "0.27.0",
+   "optuna": "5.1.0"
+  },
+  "operating_system": "Windows 11",
+  "cpu_information": "AMD64, 12 logical processors",
+  "gpu_information": "none used",
+  "thread_count": 4,
+  "runtime_seconds": 2.0,
+  "result_sha256": "6f67a7f153f6b5ce8658bb18815be4dd5c9edc1183f825f8942dd1256041d089",
+  "status": "succeeded",
+  "artifact_checksums": {
+   "configuration.json": "412817b95852e6662e5c8cc2a3ddb99d1696fee8c0a6303ebeb12dcf4533fba0",
+   "environment.json": "3384f8d950eef9f7317666786ce9eb370693965c7fba6dd1cf045701187f27e5",
+   "metrics.json": "cea5c2cba0964c6a5ed6b3c969966790e0d1ef847ad02880bbd0862772a74f76"
+  },
+  "experiment_code_hash": "92113d3c4f6e23d590f3ad976b3561c55cb19cb689116c58150b48a7598813ee",
+  "experiment_code_hash_note": "calculated afterwards from commit 8bed356f, whose code matches source_code_hash"
+ }
+}

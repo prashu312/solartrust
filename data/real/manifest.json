@@ -1,0 +1,85 @@
+{
+  "case_id": "pvdaq-2107-nsrdb-2019-2022",
+  "title": "PVDAQ system 2107, Arbuckle, California, 2019-2022",
+  "retrieved_at": "2026-12-25T15:51:56+00:00",
+  "site": {
+    "site_id": "PVDAQ system 2107 / site 7211 (FSA_1, 'Farm Solar Array')",
+    "latitude": 38.996306,
+    "longitude": -122.134111,
+    "coordinate_precision": "Six decimals as published by PVDAQ; treated as the array location, not independently surveyed.",
+    "timezone": "America/Los_Angeles",
+    "dc_kwp": 892.8,
+    "dc_kwp_basis": "24 arrays x 120 x Hyundai HiS-M310TI 310 W (metadata file; the published total is 893.0)",
+    "ac_limit_kw": 706,
+    "ac_limit_basis": "Highest plausible 15-min meter mean in 2017-2018, before the study period. Nameplate is 24 x ABB TRIO-27.6 = 662.4 kW, but the meter repeatedly plateaus near 706 kW. Sensitivity to 662.4 kW is reported in docs/model_evaluation.json.",
+    "tilt_deg": 25,
+    "azimuth_deg": 180,
+    "mounting": "Fixed-tilt ground mount (Schletter)",
+    "module": "Hyundai HiS-M310TI, Pmax coefficient -0.44 %/degC (CEC module database bundled with pvlib)"
+  },
+  "meter": {
+    "product": "PVDAQ, 2023 Solar Data Prize subset, revenue-grade AC output meter 149578",
+    "measurement_boundary": "Whole-site AC output at the revenue-grade meter (downstream of all 24 inverters). Not a single inverter. Whether station loads are netted is not documented.",
+    "unit": "kW, interval average (metadata: raw_units kw, aggregation_type avg)",
+    "resolution_minutes": 15,
+    "time_convention": "Local prevailing Pacific time including daylight saving, confirmed by the one-hour shift in the daily energy centroid on 2019-03-10 and 2019-11-03 and by the missing 02:00 hour in March. The label is treated as the interval START. PVDAQ does not document this; on 322 clear days the start convention gave an RMSE of 62.5 kW against 78.5 kW for the end convention (scripts/check_time_convention.py).",
+    "known_defects": "The repeated 01:00 hour each November appears once and is ambiguous, so those four night rows are rejected. Site metadata contains conflicting first-timestamp values (2017-01-01, 2017-11-01, 2018-12-15); the study starts in 2019.",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Deline, C., Perry, K., Deceglie, M., Muller, M., Sekulic, W., Jordan, D. (2021). Photovoltaic Data Acquisition (PVDAQ) Public Datasets. OEDI. https://doi.org/10.25984/1846021",
+    "changes_made": "Row subset 2019-2022 only; labels and values are verbatim."
+  },
+  "satellite": {
+    "product": "NSRDB v4.0.0, aggregated GOES product (Physical Solar Model)",
+    "kind": "Satellite-derived estimate (irradiance). Air temperature and wind speed in the same file are MERRA-2 reanalysis. Neither is a ground measurement.",
+    "url_pattern": "s3://nrel-pds-nsrdb/GOES/aggregated/v4.0.0/nsrdb_{year}.h5",
+    "distance_to_site_km": 1.6,
+    "spatial_resolution": "about 4 km",
+    "resolution_minutes": 30,
+    "time_convention": "UTC time stamps, treated as instantaneous samples. An interval mean is the average of the samples at its start and end. The official documentation pages could not be read automatically during preparation, so this is an assumption consistent with the clear-day alignment test.",
+    "variables": "GHI, DNI, DHI, clear-sky GHI (W/m2), air temperature (degC), wind speed (m/s), fill flag (0 = not filled)",
+    "licence": "CC BY 3.0 US",
+    "licence_url": "https://registry.opendata.aws/nrel-pds-nsrdb/",
+    "citation": "Sengupta, M. et al. (2018). The National Solar Radiation Data Base (NSRDB). Renewable and Sustainable Energy Reviews 89, 51-60.",
+    "changes_made": "One pixel, seven variables, scale factors applied.",
+    "pixel": {
+      "gid": 141369,
+      "latitude": 39.01,
+      "longitude": -122.14,
+      "elevation_m": 101
+    }
+  },
+  "overlap": {
+    "start": "2019-01-01",
+    "end": "2022-12-31"
+  },
+  "independence": "No provider-modelled PV output is used anywhere. The on-site POA sensor and the inverter channels are not model inputs.",
+  "upstream_files": {
+    "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_meter_15m_data.csv": {
+      "sha256": "7f6c7cf80aae5dd8dd3687a7df95e35d03ffdc5bc0848256a1d76147bce9eb47",
+      "bytes": 6319525
+    },
+    "https://oedi-data-lake.s3.amazonaws.com/pvdaq/2023-solar-data-prize/2107_OEDI/metadata/2107_system_metadata.json": {
+      "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5",
+      "bytes": 64652
+    }
+  },
+  "files": {
+    "data/real/inverter_crosscheck.json": {
+      "sha256": "bbae925139ad7544dc5a647b190acc045148f9a4dbd071b4cc1fedf590718dc3",
+      "bytes": 3924
+    },
+    "data/real/nsrdb_v4_gid141369_2019_2022.csv.gz": {
+      "sha256": "1d3f5c3926070a185c4de9e01cadff3a7c29adae8965c7c8567e96bbc76efd64",
+      "bytes": 653038
+    },
+    "data/real/pvdaq_2107_metadata.json": {
+      "sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5",
+      "bytes": 64652
+    },
+    "data/real/pvdaq_2107_meter_2019_2022.csv.gz": {
+      "sha256": "cc8e08b1cf01cff8b76b33618447552b3d0183da9d50a2b8b08ea3ebdbf0c966",
+      "bytes": 561039
+    }
+  }
+}

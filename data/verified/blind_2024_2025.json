@@ -1,0 +1,94 @@
+{
+ "meter_label_2025": "plant time",
+ "meter_overlap": {
+  "plant time": {
+   "labels": 15206,
+   "equal_pct": 100.0,
+   "mean_difference": 0.0
+  },
+  "UTC": {
+   "labels": 15209,
+   "equal_pct": 0.02,
+   "mean_difference": 345.3096
+  }
+ },
+ "irradiance_overlap": {
+  "labels": 42873,
+  "equal_pct": 100.0,
+  "mean_difference": 0.0
+ },
+ "temperature_overlap": {
+  "labels": 29164,
+  "equal_pct": 90.62,
+  "mean_difference": 0.4805
+ },
+ "wind_overlap": {
+  "labels": 26411,
+  "equal_pct": 100.0,
+  "mean_difference": 0.0
+ },
+ "raw_ranges": {
+  "temperature_2024": [
+   31.1,
+   105.6
+  ],
+  "temperature_2025": [
+   28.5,
+   105.6
+  ]
+ },
+ "irradiance_every_15_min_from": "2024-11-02",
+ "days_by_sampling": {
+  "5 min": 305,
+  "15 min": 424
+ },
+ "sha256": "e33274d32f0785c0d00abc5cc0502707a06dffe185ee4e9d55bdc49caa4d47f8",
+ "pixel": [
+  39.0099983215332,
+  -122.13999938964844,
+  101
+ ],
+ "acceptance": {
+  "hours": 17520,
+  "actual_ac_kw": 17515,
+  "ground_poa_wm2": 13230,
+  "ground_temp_c": 17506,
+  "ground_wind_ms": 16817,
+  "nasa_ghi_wh_m2": 17520,
+  "nsrdb_ghi_wm2": 17520,
+  "matched": 12632,
+  "strict": 10994,
+  "sunny": 8433,
+  "sunny_matched": 8094,
+  "zero_ac_sunny": 0,
+  "over_nominal": 370,
+  "years": {
+   "2024": {
+    "hours": 8784,
+    "meter": 8781,
+    "poa": 5221,
+    "matched": 4624,
+    "strict": 4040
+   },
+   "2025": {
+    "hours": 8736,
+    "meter": 8734,
+    "poa": 8009,
+    "matched": 8008,
+    "strict": 6954
+   }
+  }
+ },
+ "files": {
+  "2107_environment_15m_data_2025.csv": "0459cbea5f75a8fa5515ed2fb9a45639d4e1fabd56421661e3b377343fcec83c",
+  "2107_environment_data_2024.csv": "6e66f9a75ad879d7f0444ba108b352920a7e6458c6a6b9dcb74e6828c47977bd",
+  "2107_irradiance_15m_data_2025.csv": "c32cb8948d13645b10c05322ad32f7b61195b9e08d0ef0d6b673cea105cd4544",
+  "2107_irradiance_data_2024.csv": "fd5acea27608b348b98d0e57d6e8a16f75031cfd6813f7a23caf15211caaec29",
+  "2107_meter_15m_data_2024.csv": "bdef5026a5715f5a2b114580dd767a02bf35c4986bbffe496c4b89e85789eb98",
+  "2107_meter_15m_data_2025.csv": "20fe6e7124bcd65715e69df0d8f5776019632c776cbe39fecb0d65908d9b14ff",
+  "nasa_2024.json": "ac218d4b29d4eade5f4d9732878f476dfd68ea5fd12e44b7c6be213f97fd16fb",
+  "nasa_2025.json": "93396098a267be1d20151c0a6b5e7d413f9ef702581be56382980dc90d0c6772",
+  "nasa_2026.json": "fcf1724e1e7ce61797912d1d5823f6a373bb23bb85093a254684133775f5b92f"
+ },
+ "protocol": "docs/RESEARCH_PROTOCOL.md, version 2"
+}
